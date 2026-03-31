@@ -1,5 +1,6 @@
 import { Button } from "@/shared/button/button";
 import { Link } from "@/shared/link/link";
+import { Logo } from "@/shared/logo/logo";
 
 const Home = () => {
 	return (
@@ -9,6 +10,8 @@ const Home = () => {
 			</Button>
 
 			<Link href="https://google.com">Google</Link>
+
+			<Logo />
 		</div>
 	);
 };
