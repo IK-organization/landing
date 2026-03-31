@@ -1,6 +1,6 @@
 export interface ButtonProps extends React.ComponentProps<"button"> {
-  variant?: ButtonVariant;
-  size?: ButtonSize;
+	variant?: ButtonVariant;
+	size?: ButtonSize;
 }
 
 export type ButtonVariant = "primary" | "outline";
