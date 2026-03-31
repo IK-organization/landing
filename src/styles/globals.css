@@ -1,1 +1,22 @@
 @import "tailwindcss";
+
+:root {
+  --color-main-gradient: linear-gradient(180deg, #702dff, #a77eff);
+  --color-secondary-gradient: linear-gradient(180deg, #702dff33, #a77eff33);
+}
+
+@theme {
+  --color-gray: #909090;
+  --color-primary: #702dff;
+  --color-primary-light: #a77eff;
+  --color-dark: #141414;
+  --color-light: #ffffff;
+}
+
+@utility bg-main-gradient {
+  background-image: var(--color-main-gradient);
+}
+
+@utility bg-secondary-gradient {
+  background-image: var(--color-secondary-gradient);
+}
