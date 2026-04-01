@@ -9,11 +9,11 @@ export const MainSection = () => {
 		<div
 			className={cn(
 				"relative pt-10 flex justify-center h-72",
-				"xs:pt-12 xs:h-104",
-				"sm:pt-16 sm:h-120",
-				"md:h-144",
-				"lg:pt-24 lg:h-164",
-				"xl:pt-32 xl:h-196",
+				"xs:pt-12 xs:h-96",
+				"sm:pt-16 sm:h-104",
+				"md:h-112",
+				"lg:pt-24 lg:h-148",
+				"xl:pt-32 xl:h-168",
 			)}
 		>
 			<MainSectionContent />
