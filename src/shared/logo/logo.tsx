@@ -256,8 +256,8 @@ export const Logo = (props: React.ComponentProps<"svg">) => {
 					gradientUnits="userSpaceOnUse"
 					gradientTransform="translate(29.92 25.44) rotate(90) scale(25.44 23.97)"
 				>
-					<stop stop-color="#A77EFF" />
-					<stop offset="1" stop-color="#702DFF" />
+					<stop stopColor="#A77EFF" />
+					<stop offset="1" stopColor="#702DFF" />
 				</radialGradient>
 			</defs>
 		</svg>

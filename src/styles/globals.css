@@ -6,6 +6,9 @@
 }
 
 @theme {
+	--breakpoint-xs: 30rem;
+	--breakpoint-2xl: 120rem;
+
 	--color-gray: #909090;
 	--color-primary: #702dff;
 	--color-primary-light: #a77eff;
