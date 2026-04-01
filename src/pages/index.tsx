@@ -1,5 +1,6 @@
 import { Header } from "@/layout/header/header";
 import { MainSection } from "@/sections/main/main-section";
+import { ProblemsSection } from "@/sections/problems/problems-section";
 
 const Home = () => {
 	return (
@@ -7,6 +8,7 @@ const Home = () => {
 			<Header />
 
 			<MainSection />
+			<ProblemsSection />
 		</div>
 	);
 };
