@@ -4,10 +4,11 @@ import { Link } from "@/shared/link/link";
 import { Logo } from "@/shared/logo/logo";
 import { cn } from "@/styles/classname";
 import { BurgerMenu } from "@/shared/burger-menu/burger-menu";
+import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
 
 export const Header = () => {
 	return (
-		<div
+		<ContentWrapper
 			className={cn(
 				"items-center justify-between flex",
 				"sm:grid sm:grid-cols-[1fr_auto_auto] sm:gap-6",
@@ -32,6 +33,6 @@ export const Header = () => {
 			</div>
 
 			<BurgerMenu />
-		</div>
+		</ContentWrapper>
 	);
 };
