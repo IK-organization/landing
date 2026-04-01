@@ -3,7 +3,7 @@ import { MainSection } from "@/sections/main/main-section";
 
 const Home = () => {
 	return (
-		<div>
+		<div className="overflow-x-hidden max-w-screen">
 			<Header />
 
 			<MainSection />

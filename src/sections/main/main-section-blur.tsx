@@ -1,9 +1,43 @@
+import { cn } from "@/styles/classname";
+
 export const MainSectionBlur = () => {
 	return (
-		<div className="absolute top-10 left-1/2 -translate-x-1/2 w-xl -z-3">
-			<div className="absolute size-144 bg-primary blur-[282px] rounded-full top-0 translate-x-60" />
+		<>
+			<MainSectionBlurItem
+				className={cn(
+					"top-0 left-0",
+					"xs:left-12",
+					"sm:left-1/2 sm:translate-x-[calc(-50%-50px)]",
+					"lg:translate-x-[calc(-50%-120px)] lg:top-12",
+					"xl:translate-x-[calc(-50%-200px)]",
+				)}
+			/>
 
-			<div className="absolute size-144 bg-primary blur-[282px] rounded-full top-20 -translate-x-60" />
-		</div>
+			<MainSectionBlurItem
+				className={cn(
+					"top-2 right-0",
+					"xs:right-12",
+					"sm:left-1/2 sm:right-none sm:translate-x-[calc(-50%+50px)]",
+					"lg:translate-x-[calc(-50%+120px)] lg:top-16",
+					"xl:translate-x-[calc(-50%+200px)]",
+				)}
+			/>
+		</>
+	);
+};
+
+const MainSectionBlurItem = ({ className, ...props }: React.ComponentProps<"div">) => {
+	return (
+		<div
+			{...props}
+			className={cn(
+				"absolute size-60 bg-primary blur-[80px] rounded-full -z-3",
+				"xs:size-72 xs:blur-[100px]",
+				"sm:size-96 sm:blur-[180px]",
+				"lg:size-120 lg:blur-[240px]",
+				"xl:size-144 xl:blur-[280px]",
+				className,
+			)}
+		/>
 	);
 };

@@ -11,7 +11,7 @@ export const Button = (props: ButtonProps) => {
 				["bg-primary text-light"]: variant === "primary",
 				["text-dark bg-secondary-gradient border-primary border"]: variant === "outline",
 				["h-8 px-9 text-sm"]: size === "sm",
-				["h-16 px-24 text-2xl"]: size === "lg",
+				["h-8 px-9 text-sm lg:h-16 lg:px-24 lg:text-2xl"]: size === "lg",
 			})}
 		/>
 	);

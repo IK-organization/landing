@@ -1,9 +1,23 @@
+import { cn } from "@/styles/classname";
+
 export const MainSectionProcessors = () => {
 	return (
 		<>
-			<MainSectionFirstProcessor className="absolute left-0 top-20" />
+			<MainSectionFirstProcessor
+				className={cn(
+					"absolute top-20 hidden",
+					"md:block md:h-80 md:w-72 md:-left-12",
+					"xl:h-120 xl:w-xl xl:-left-36",
+				)}
+			/>
 
-			<MainSectionSecondProcessor className="absolute right-0 top-30" />
+			<MainSectionSecondProcessor
+				className={cn(
+					"absolute top-30 hidden",
+					"md:block md:h-80 md:w-72 md:-right-12",
+					"xl:h-120 xl:w-xl xl:-right-36",
+				)}
+			/>
 		</>
 	);
 };

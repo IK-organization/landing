@@ -1,7 +1,15 @@
+import { cn } from "@/styles/classname";
+
 export const MainSectionHeart = () => {
 	return (
 		<svg
-			className="absolute top-8 -z-1"
+			className={cn(
+				"absolute -z-1 w-80 h-66 top-0",
+				"xs:w-96 xs:h-80",
+				"sm:w-126 sm:h-102",
+				"lg:w-150 lg:h-124 lg:top-4",
+				"xl:top-8 xl:w-180 xl:h-150",
+			)}
 			width="709"
 			height="603"
 			viewBox="0 0 709 603"
