@@ -5,6 +5,8 @@ import { Logo } from "@/shared/logo/logo";
 import { cn } from "@/styles/classname";
 import { BurgerMenu } from "@/shared/burger-menu/burger-menu";
 import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
+import NextLink from "next/link";
+import { PLATFORM_DOMAIN } from "@/constants/links";
 
 export const Header = () => {
 	return (
@@ -27,8 +29,13 @@ export const Header = () => {
 
 			<div className={cn(" justify-end hidden", "xs:flex")}>
 				<div className="flex items-center gap-2">
-					<Button>Sign in</Button>
-					<Button variant="outline">Try for free</Button>
+					<NextLink href={`${PLATFORM_DOMAIN}/login`}>
+						<Button>Sign in</Button>
+					</NextLink>
+
+					<NextLink href={`${PLATFORM_DOMAIN}/register`}>
+						<Button variant="outline">Try for free</Button>
+					</NextLink>
 				</div>
 			</div>
 
