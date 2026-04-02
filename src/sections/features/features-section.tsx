@@ -1,12 +1,14 @@
+import { cn } from "@/styles/classname";
 import { FeatureItem } from "./feature-item";
 import { FEATURES_LIST } from "./features.config";
+import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
 
 export const FeaturesSection = () => {
 	return (
-		<div className="space-y-8">
-			{FEATURES_LIST.map((feature) => (
-				<FeatureItem {...feature} key={feature.title} />
+		<ContentWrapper className={cn("space-y-8", "xs:space-y-10", "sm:space-y-16")}>
+			{FEATURES_LIST.map((feature, index) => (
+				<FeatureItem {...feature} reverse={index % 2 === 0} key={feature.title} />
 			))}
-		</div>
+		</ContentWrapper>
 	);
 };
