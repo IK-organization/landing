@@ -12,7 +12,7 @@ export const GoalCard = ({ title, progress, tags, progressValues }: GoalCardProp
 				<div className="flex items-center justify-between gap-2">
 					<p className="text-3xl text-light truncate">{title}</p>
 
-					<div className="flex items-center gap-1.5">
+					<div className="flex items-center gap-1.5 cursor-pointer">
 						<Trash2Icon className="text-light" />
 						<PencilIcon className="text-light" />
 					</div>

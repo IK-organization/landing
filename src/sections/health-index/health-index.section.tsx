@@ -1,10 +1,17 @@
 import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
 import { HealthIndexContent } from "./health-index-content";
 import { HealthIndexCards } from "./health-index-cards";
+import { cn } from "@/styles/classname";
 
 export const HealthIndexSection = () => {
 	return (
-		<ContentWrapper className="space-y-5">
+		<ContentWrapper
+			className={cn(
+				"flex flex-col gap-5 items-center justify-center",
+				"xl:flex-row-reverse xl:gap-8 xl:items-start",
+				"2xl:gap-32",
+			)}
+		>
 			<HealthIndexContent />
 
 			<HealthIndexCards />

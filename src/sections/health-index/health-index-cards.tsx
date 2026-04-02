@@ -3,10 +3,11 @@ import { GOAL, HEALTH_INDEX, HEALTH_INDEX_LABEL, HEALTH_INDEX_VALUES, SYSTEM_REP
 import { HealthIndexCard } from "@/shared/health-index-card/health-index-card";
 import { GoalCard } from "@/shared/goal-card/goal-card";
 import { SystemReportCard } from "@/shared/system-report-card/system-report-card";
+import { cn } from "@/styles/classname";
 
 export const HealthIndexCards = () => {
 	return (
-		<div className="grid grid-cols-1 gap-3">
+		<div className={cn("grid grid-cols-1 gap-3 w-full", "sm:grid-cols-2", "lg:max-w-2xl")}>
 			<HealthIndexChart healthIndex={HEALTH_INDEX} healthIndexValues={HEALTH_INDEX_VALUES} />
 			<HealthIndexCard healthIndex={HEALTH_INDEX} label={HEALTH_INDEX_LABEL} />
 			<GoalCard {...GOAL} />
