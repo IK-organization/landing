@@ -14,6 +14,8 @@
 	--color-primary-light: #a77eff;
 	--color-dark: #141414;
 	--color-light: #ffffff;
+	--color-success: #37c756;
+	--color-destructive: #ff6a6c;
 }
 
 @utility bg-main-gradient {
