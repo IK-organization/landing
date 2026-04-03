@@ -3,11 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import { BurgerMenuContentProps, BurgerMenuTriggerProps } from "./burger-menu.props";
 import { cn } from "@/styles/classname";
-import { LINKS } from "@/constants/layout";
+import { LINKS } from "@/shared/constants/layout";
 import { Link } from "../link/link";
 import { Button } from "../button/button";
 import NextLink from "next/link";
-import { PLATFORM_DOMAIN } from "@/constants/links";
+import { PLATFORM_DOMAIN } from "@/shared/constants/links";
 
 export const BurgerMenu = () => {
 	const [isOpen, setIsOpen] = useState(false);

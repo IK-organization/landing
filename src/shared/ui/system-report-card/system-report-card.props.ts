@@ -1,4 +1,4 @@
-import { Label } from "@/types/label";
+import { Label } from "@/shared/types/label";
 
 export interface SystemReportCardProps {
 	title: string;

@@ -1,10 +1,6 @@
 import { cn } from "@/styles/classname";
-import { FeatureItem as FeatureItemType } from "./features.types";
 import Image from "next/image";
-
-export interface FeatureItemProps extends FeatureItemType {
-	reverse?: boolean;
-}
+import { FeatureItemProps } from "./feature-item.props";
 
 export const FeatureItem = ({ image, title, content, reverse }: FeatureItemProps) => {
 	return (

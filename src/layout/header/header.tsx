@@ -1,12 +1,12 @@
-import { LINKS } from "@/constants/layout";
-import { Button } from "@/shared/button/button";
-import { Link } from "@/shared/link/link";
-import { Logo } from "@/shared/logo/logo";
+import { LINKS } from "@/shared/constants/layout";
+import { Button } from "@/shared/ui/button/button";
+import { Link } from "@/shared/ui/link/link";
+import { Logo } from "@/shared/ui/logo/logo";
 import { cn } from "@/styles/classname";
-import { BurgerMenu } from "@/shared/burger-menu/burger-menu";
-import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
+import { BurgerMenu } from "@/shared/ui/burger-menu/burger-menu";
+import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
 import NextLink from "next/link";
-import { PLATFORM_DOMAIN } from "@/constants/links";
+import { PLATFORM_DOMAIN } from "@/shared/constants/links";
 
 export const Header = () => {
 	return (

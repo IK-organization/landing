@@ -1,8 +1,8 @@
-import { HealthIndexChart } from "@/shared/health-index-chart/health-index-chart";
-import { GOAL, HEALTH_INDEX, HEALTH_INDEX_LABEL, HEALTH_INDEX_VALUES, SYSTEM_REPORT } from "./health-index.config";
-import { HealthIndexCard } from "@/shared/health-index-card/health-index-card";
-import { GoalCard } from "@/shared/goal-card/goal-card";
-import { SystemReportCard } from "@/shared/system-report-card/system-report-card";
+import { HealthIndexChart } from "@/shared/ui/health-index-chart/health-index-chart";
+import { GOAL, HEALTH_INDEX, HEALTH_INDEX_LABEL, HEALTH_INDEX_VALUES, SYSTEM_REPORT } from "../health-index.config";
+import { HealthIndexCard } from "@/shared/ui/health-index-card/health-index-card";
+import { GoalCard } from "@/shared/ui/goal-card/goal-card";
+import { SystemReportCard } from "@/shared/ui/system-report-card/system-report-card";
 import { cn } from "@/styles/classname";
 
 export const HealthIndexCards = () => {

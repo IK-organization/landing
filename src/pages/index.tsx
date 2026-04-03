@@ -1,8 +1,8 @@
 import { Header } from "@/layout/header/header";
-import { FeaturesSection } from "@/sections/features/features-section";
-import { HealthIndexSection } from "@/sections/health-index/health-index.section";
-import { MainSection } from "@/sections/main/main-section";
-import { ProblemsSection } from "@/sections/problems/problems-section";
+import { FeaturesSection } from "@/sections/features";
+import { HealthIndexSection } from "@/sections/health-index";
+import { MainSection } from "@/sections/main";
+import { ProblemsSection } from "@/sections/problems";
 
 const Home = () => {
 	return (

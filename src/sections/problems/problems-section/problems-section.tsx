@@ -1,6 +1,6 @@
-import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
-import { PROBLEMS_LIST } from "./problems.config";
-import { ProblemItem } from "./problem-item";
+import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
+import { PROBLEMS_LIST } from "../problems.config";
+import { ProblemItem } from "../problem-item/problem-item";
 import { cn } from "@/styles/classname";
 
 export const ProblemsSection = () => {

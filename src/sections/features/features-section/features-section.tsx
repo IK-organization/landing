@@ -1,7 +1,7 @@
 import { cn } from "@/styles/classname";
-import { FeatureItem } from "./feature-item";
-import { FEATURES_LIST } from "./features.config";
-import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
+import { FeatureItem } from "../feature-item/feature-item";
+import { FEATURES_LIST } from "../features.config";
+import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
 
 export const FeaturesSection = () => {
 	return (

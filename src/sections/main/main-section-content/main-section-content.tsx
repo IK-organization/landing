@@ -1,5 +1,5 @@
-import { PLATFORM_DOMAIN } from "@/constants/links";
-import { Button } from "@/shared/button/button";
+import { PLATFORM_DOMAIN } from "@/shared/constants/links";
+import { Button } from "@/shared/ui/button/button";
 import { cn } from "@/styles/classname";
 import Link from "next/link";
 

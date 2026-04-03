@@ -1,5 +1,5 @@
 import { cn } from "@/styles/classname";
-import { Label } from "@/types/label";
+import { Label } from "@/shared/types/label";
 
 export const ProgressLabel = ({ text, direction }: Label) => {
 	return (

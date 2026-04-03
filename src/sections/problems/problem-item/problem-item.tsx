@@ -1,5 +1,5 @@
 import { cn } from "@/styles/classname";
-import { ProblemItem as ProblemItemType } from "./problems.types";
+import { ProblemItem as ProblemItemType } from "../problems.types";
 
 export const ProblemItem = ({ title, subtitle, content }: ProblemItemType) => {
 	return (

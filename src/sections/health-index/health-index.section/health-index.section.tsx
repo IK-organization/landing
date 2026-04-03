@@ -1,6 +1,6 @@
-import { ContentWrapper } from "@/shared/content-wrapper/content-wrapper";
-import { HealthIndexContent } from "./health-index-content";
-import { HealthIndexCards } from "./health-index-cards";
+import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
+import { HealthIndexContent } from "../health-index-content/health-index-content";
+import { HealthIndexCards } from "../health-index-cards/health-index-cards";
 import { cn } from "@/styles/classname";
 
 export const HealthIndexSection = () => {
