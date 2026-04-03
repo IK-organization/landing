@@ -1,10 +1,12 @@
+import { cn } from "@/styles/classname";
+
 export const FaqBackground = () => {
 	return (
 		<svg
-			className="absolute top-0 left-0 w-full -z-1 opacity-50"
-			width="1280"
-			height="851"
-			viewBox="0 300 980 700"
+			className={cn("absolute top-0 left-0 w-full -z-1 opacity-50 hidden h-auto", "xs:block")}
+			width="600"
+			height="200"
+			viewBox="0 300 600 200"
 			fill="none"
 			xmlns="http://www.w3.org/2000/svg"
 		>
