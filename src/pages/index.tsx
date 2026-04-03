@@ -1,4 +1,5 @@
 import { Header } from "@/layout/header/header";
+import { FaqSection } from "@/sections/faq";
 import { FeaturesSection } from "@/sections/features";
 import { HealthIndexSection } from "@/sections/health-index";
 import { MainSection } from "@/sections/main";
@@ -13,6 +14,7 @@ const Home = () => {
 			<ProblemsSection />
 			<FeaturesSection />
 			<HealthIndexSection />
+			<FaqSection />
 		</div>
 	);
 };
