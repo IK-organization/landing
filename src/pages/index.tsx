@@ -4,6 +4,7 @@ import { FeaturesSection } from "@/sections/features";
 import { HealthIndexSection } from "@/sections/health-index";
 import { MainSection } from "@/sections/main";
 import { ProblemsSection } from "@/sections/problems";
+import { SecuritySection } from "@/sections/security";
 
 const Home = () => {
 	return (
@@ -15,6 +16,7 @@ const Home = () => {
 			<FeaturesSection />
 			<HealthIndexSection />
 			<FaqSection />
+			<SecuritySection />
 		</div>
 	);
 };
