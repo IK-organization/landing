@@ -1,3 +1,4 @@
+import { Footer } from "@/layout/footer/footer";
 import { Header } from "@/layout/header/header";
 import { FaqSection } from "@/sections/faq";
 import { FeaturesSection } from "@/sections/features";
@@ -19,6 +20,8 @@ const Home = () => {
 			<FaqSection />
 			<SecuritySection />
 			<GetStartedSection />
+
+			<Footer />
 		</div>
 	);
 };
