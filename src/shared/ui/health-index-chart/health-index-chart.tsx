@@ -1,8 +1,10 @@
 "use client";
 
-import { Chart } from "../chart/chart";
+import dynamic from "next/dynamic";
 import { getHealthIndexChartOptions } from "./health-index-chart.options";
 import { HealthIndexChartProps } from "./health-index-chart.props";
+
+const Chart = dynamic(() => import("../chart/chart").then((module) => module.Chart), { ssr: false });
 
 export const HealthIndexChart = ({ healthIndex, healthIndexValues }: HealthIndexChartProps) => {
 	return (

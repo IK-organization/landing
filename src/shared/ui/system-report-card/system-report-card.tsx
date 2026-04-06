@@ -1,9 +1,11 @@
 "use client";
 
-import { Chart } from "../chart/chart";
+import dynamic from "next/dynamic";
 import { ProgressLabel } from "../progress-label/progress-label";
 import { getSystemReportCardChartOptions } from "./system-report-card-chart.options";
 import { SystemReportCardProps } from "./system-report-card.props";
+
+const Chart = dynamic(() => import("../chart/chart").then((module) => module.Chart), { ssr: false });
 
 export const SystemReportCard = ({ title, progress, label, progressValues }: SystemReportCardProps) => {
 	return (

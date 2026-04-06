@@ -2,8 +2,10 @@
 
 import { PencilIcon, Trash2Icon } from "lucide-react";
 import { GoalCardProps } from "./goal-card.props";
-import { Chart } from "../chart/chart";
 import { getGoalCardChartOptions } from "./goal-card-chart.options";
+import dynamic from "next/dynamic";
+
+const Chart = dynamic(() => import("../chart/chart").then((module) => module.Chart), { ssr: false });
 
 export const GoalCard = ({ title, progress, tags, progressValues }: GoalCardProps) => {
 	return (

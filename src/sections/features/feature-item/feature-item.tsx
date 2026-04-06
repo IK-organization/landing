@@ -1,5 +1,4 @@
 import { cn } from "@/styles/classname";
-import Image from "next/image";
 import { FeatureItemProps } from "./feature-item.props";
 
 export const FeatureItem = ({ image, title, content, reverse }: FeatureItemProps) => {
@@ -18,8 +17,8 @@ export const FeatureItem = ({ image, title, content, reverse }: FeatureItemProps
 						"xl:w-84 xl:p-4 xl:rounded-3xl",
 					)}
 				>
-					<div className={cn("w-full rounded-lg bg-light", "xl:rounded-2xl")}>
-						<Image className="!static" src={image} alt={title} fill />
+					<div className={cn("w-full rounded-lg relative h-full bg-light", "xl:rounded-2xl")}>
+						<img className="h-full w-full" src={image} alt={title} />
 					</div>
 				</div>
 
