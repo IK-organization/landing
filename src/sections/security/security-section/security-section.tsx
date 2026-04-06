@@ -1,3 +1,12 @@
+import { SecuritySectionContent } from "../security-section-content/security-section-content";
+import { SecuritySectionProcessors } from "../security-section-processors/security-section-processors";
+
 export const SecuritySection = () => {
-	return <div></div>;
+	return (
+		<div className="relative flex items-center justify-center">
+			<SecuritySectionContent />
+
+			<SecuritySectionProcessors />
+		</div>
+	);
 };

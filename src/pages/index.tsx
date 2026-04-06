@@ -8,7 +8,7 @@ import { SecuritySection } from "@/sections/security";
 
 const Home = () => {
 	return (
-		<div className="overflow-x-hidden max-w-screen space-y-12">
+		<div className="overflow-x-hidden max-w-screen">
 			<Header />
 
 			<MainSection />
