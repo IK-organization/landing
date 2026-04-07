@@ -1,24 +1,38 @@
 import { cn } from "@/styles/classname";
 import { FeatureItemProps } from "./feature-item.props";
 
-export const FeatureItem = ({ image, title, content, reverse }: FeatureItemProps) => {
+export const FeatureItem = ({ title, text, content: Content, reverse }: FeatureItemProps) => {
 	return (
 		<div
 			className={cn("flex flex-col items-center gap-4", "lg:flex-row lg:gap-16", {
 				["lg:flex-row-reverse"]: reverse,
 			})}
 		>
+			<div className={cn("space-y-3 max-w-2xs", "xs:max-w-sm", "sm:space-y-5 sm:max-w-xl", "lg:flex-1")}>
+				<p className={cn("text-primary font-bold text-center", "xs:text-2xl", "lg:text-left", "xl:text-4xl")}>
+					{title}
+				</p>
+
+				<div className={cn("text-center", "lg:text-left")}>
+					{text.map((item) => (
+						<p className={cn("text-sm text-dark", "xs:text-base", "xl:text-xl")} key={item}>
+							{item}
+						</p>
+					))}
+				</div>
+			</div>
+
 			<div className={cn("relative w-full flex justify-center", "lg:flex-1")}>
 				<div
 					className={cn(
 						"w-36 p-2 bg-secondary-gradient rounded-xl",
 						"xs:w-52",
 						"lg:w-56",
-						"xl:w-84 xl:p-4 xl:rounded-3xl",
+						"xl:w-96 xl:p-4 xl:rounded-3xl",
 					)}
 				>
-					<div className={cn("w-full rounded-lg relative h-full bg-light", "xl:rounded-2xl")}>
-						<img className="h-full w-full" src={image} alt={title} />
+					<div className={cn("w-full rounded-lg overflow-hidden", "xl:rounded-2xl")}>
+						<Content />
 					</div>
 				</div>
 
@@ -30,20 +44,6 @@ export const FeatureItem = ({ image, title, content, reverse }: FeatureItemProps
 						"xl:w-164 xl:h-96",
 					)}
 				/>
-			</div>
-
-			<div className={cn("space-y-3 max-w-2xs", "xs:max-w-sm", "sm:space-y-5 sm:max-w-xl", "lg:flex-1")}>
-				<p className={cn("text-primary font-bold text-center", "xs:text-2xl", "lg:text-left", "xl:text-3xl")}>
-					{title}
-				</p>
-
-				<div className={cn("text-center", "lg:text-left")}>
-					{content.map((item) => (
-						<p className={cn("text-sm text-dark", "xs:text-base", "xl:text-2xl")} key={item}>
-							{item}
-						</p>
-					))}
-				</div>
 			</div>
 		</div>
 	);

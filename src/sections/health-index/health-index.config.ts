@@ -1,4 +1,4 @@
-import { formatMonth, subMonths } from "./health-index.lib";
+import { formatMonth, subMonths } from "../../shared/utils/date.utils";
 
 export const HEALTH_INDEX = 96;
 

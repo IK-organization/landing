@@ -7,7 +7,7 @@ export const FeaturesSection = () => {
 	return (
 		<ContentWrapper className={cn("space-y-8", "xs:space-y-10", "sm:space-y-16")}>
 			{FEATURES_LIST.map((feature, index) => (
-				<FeatureItem {...feature} reverse={index % 2 === 0} key={feature.title} />
+				<FeatureItem {...feature} reverse={index % 2 === 1} key={feature.title} />
 			))}
 		</ContentWrapper>
 	);

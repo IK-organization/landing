@@ -13,13 +13,15 @@ const Home = () => {
 		<div className="overflow-x-hidden max-w-screen">
 			<Header />
 
-			<MainSection />
-			<ProblemsSection />
-			<FeaturesSection />
-			<HealthIndexSection />
-			<FaqSection />
-			<SecuritySection />
-			<GetStartedSection />
+			<div className="space-y-24">
+				<MainSection />
+				<ProblemsSection />
+				<FeaturesSection />
+				<HealthIndexSection />
+				<FaqSection />
+				<SecuritySection />
+				<GetStartedSection />
+			</div>
 
 			<Footer />
 		</div>

@@ -12,7 +12,8 @@ export const Header = () => {
 	return (
 		<ContentWrapper
 			className={cn(
-				"items-center justify-between flex",
+				"items-center justify-between flex py-5",
+				"xs:py-6",
 				"sm:grid sm:grid-cols-[1fr_auto_auto] sm:gap-6",
 				"xl:grid-cols-[1fr_auto_1fr]",
 			)}
