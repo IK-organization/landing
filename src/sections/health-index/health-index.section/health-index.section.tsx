@@ -8,7 +8,7 @@ export const HealthIndexSection = () => {
 		<ContentWrapper
 			className={cn(
 				"flex flex-col gap-5 items-center justify-center",
-				"xl:flex-row-reverse xl:gap-8 xl:items-start",
+				"xl:flex-row-reverse xl:gap-8",
 				"2xl:gap-32",
 			)}
 		>

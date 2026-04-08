@@ -1,17 +1,16 @@
-import { HealthIndexChart } from "@/shared/ui/health-index-chart/health-index-chart";
-import { GOAL, HEALTH_INDEX, HEALTH_INDEX_LABEL, HEALTH_INDEX_VALUES, SYSTEM_REPORT } from "../health-index.config";
-import { HealthIndexCard } from "@/shared/ui/health-index-card/health-index-card";
-import { GoalCard } from "@/shared/ui/goal-card/goal-card";
-import { SystemReportCard } from "@/shared/ui/system-report-card/system-report-card";
 import { cn } from "@/styles/classname";
+import { HealthIndexChartCard } from "../health-index-chart-card/health-index-chart-card";
+import { HealthIndexProgressCard } from "../health-index-progress-card/health-index-progress-card";
+import { HealthIndexGoalCard } from "../health-index-goal-card/health-index-goal-card";
+import { HealthIndexReportCard } from "../health-index-report-card/health-index-report-card";
 
 export const HealthIndexCards = () => {
 	return (
-		<div className={cn("grid grid-cols-1 gap-3 w-full", "sm:grid-cols-2", "lg:max-w-2xl")}>
-			<HealthIndexChart healthIndex={HEALTH_INDEX} healthIndexValues={HEALTH_INDEX_VALUES} />
-			<HealthIndexCard healthIndex={HEALTH_INDEX} label={HEALTH_INDEX_LABEL} />
-			<GoalCard {...GOAL} />
-			<SystemReportCard {...SYSTEM_REPORT} />
+		<div className={cn("grid grid-cols-1  gap-3 w-full", "sm:grid-cols-2 sm:grid-rows-2", "lg:max-w-2xl")}>
+			<HealthIndexChartCard />
+			<HealthIndexProgressCard />
+			<HealthIndexGoalCard />
+			<HealthIndexReportCard />
 		</div>
 	);
 };

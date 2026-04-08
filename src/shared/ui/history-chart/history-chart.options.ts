@@ -1,15 +1,19 @@
 import { IterationItem } from "@/shared/types/chart";
 import { Options } from "highcharts";
 
-export const getHistoryChartOptions = (iterations: IterationItem[]): Options => ({
-	chart: {
+export const getHistoryChartOptions = (iterations: IterationItem[], valuesOnly: boolean = false): Options => {
+	const options: Options = {};
+
+	options.chart = {
 		backgroundColor: "transparent",
 		className: "cursor-help",
 		height: 192,
 		reflow: true,
-	},
-	plotOptions: {
+	};
+
+	options.plotOptions = {
 		series: {
+			pointPlacement: "on",
 			marker: {
 				enabled: false,
 				states: {
@@ -19,45 +23,25 @@ export const getHistoryChartOptions = (iterations: IterationItem[]): Options => 
 				},
 			},
 		},
-	},
-	title: {
+	};
+
+	options.title = {
 		text: "",
-	},
-	credits: {
+	};
+
+	options.credits = {
 		enabled: false,
-	},
-	tooltip: {
+	};
+
+	options.tooltip = {
 		enabled: false,
-	},
-	legend: {
+	};
+
+	options.legend = {
 		enabled: false,
-	},
-	xAxis: {
-		lineWidth: 0,
-		categories: iterations.map(({ period }) => period),
-		labels: {
-			style: {
-				color: "#ffffff",
-				fontWeight: "500",
-			},
-		},
-	},
-	yAxis: {
-		gridLineDashStyle: "Dash",
-		gridLineColor: "#8D57FF",
-		tickAmount: 3,
-		max: 100,
-		title: {
-			text: "",
-		},
-		labels: {
-			style: {
-				color: "#ffffff",
-				fontWeight: "500",
-			},
-		},
-	},
-	series: [
+	};
+
+	options.series = [
 		{
 			data: iterations.map(({ value }) => value),
 			lineWidth: 3,
@@ -76,5 +60,59 @@ export const getHistoryChartOptions = (iterations: IterationItem[]): Options => 
 				],
 			},
 		},
-	],
-});
+	];
+
+	if (valuesOnly) {
+		options.xAxis = {
+			lineWidth: 0,
+			tickWidth: 0,
+			labels: {
+				enabled: false,
+			},
+		};
+
+		options.yAxis = {
+			max: 100,
+			gridLineColor: "transparent",
+			title: {
+				text: "",
+			},
+			labels: {
+				enabled: false,
+			},
+		};
+	} else {
+		options.xAxis = {
+			minPadding: 10,
+			maxPadding: 10,
+			startOnTick: false,
+			endOnTick: false,
+			lineWidth: 0,
+			categories: iterations.map(({ period }) => period),
+			labels: {
+				style: {
+					color: "#ffffff",
+					fontWeight: "500",
+				},
+			},
+		};
+
+		options.yAxis = {
+			gridLineDashStyle: "Dash",
+			gridLineColor: "#8D57FF",
+			tickAmount: 3,
+			max: 100,
+			title: {
+				text: "",
+			},
+			labels: {
+				style: {
+					color: "#ffffff",
+					fontWeight: "500",
+				},
+			},
+		};
+	}
+
+	return options;
+};
