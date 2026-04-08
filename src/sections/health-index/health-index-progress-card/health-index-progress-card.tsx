@@ -1,6 +1,6 @@
 import { ProgressLabel } from "@/shared/ui/progress-label/progress-label";
-import { HEALTH_INDEX, HEALTH_INDEX_LABEL } from "../health-index.config";
 import { ProgressChart } from "@/shared/ui/progress-chart/progress-chart";
+import { HEALTH_INDEX, HEALTH_INDEX_LABEL } from "@/shared/constants/user";
 
 export const HealthIndexProgressCard = () => {
 	return (
