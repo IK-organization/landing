@@ -21,7 +21,7 @@ export const HealthIndexGoalCard = () => {
 					<p className="text-light">{new Date().getFullYear()}</p>
 				</div>
 
-				<div className="px-5 py-1 rounded-full bg-success">
+				<div className="px-5 py-1 rounded-full bg-warning">
 					<p className="text-light">Important</p>
 				</div>
 			</div>
