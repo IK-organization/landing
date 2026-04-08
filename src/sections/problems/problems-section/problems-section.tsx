@@ -5,10 +5,18 @@ import { cn } from "@/styles/classname";
 
 export const ProblemsSection = () => {
 	return (
-		<ContentWrapper className="space-y-8">
-			<p className="text-5xl font-bold text-center">The problem</p>
+		<ContentWrapper className={cn("flex flex-col gap-5 items-center", "sm:gap-6", "lg:gap-8")}>
+			<p className={cn("text-2xl font-bold text-center", "xs:text-4xl", "md:text-5xl")}>The problem</p>
 
-			<div className={cn("grid grid-cols-1 gap-3", "md:grid-cols-3", "xl:grid-cols-lg xl:gap-5")}>
+			<div
+				className={cn(
+					"grid grid-cols-1 gap-3",
+					"xs:max-w-xs",
+					"sm:max-w-sm",
+					"md:grid-cols-3 md:max-w-full",
+					"xl:grid-cols-lg xl:gap-5",
+				)}
+			>
 				{PROBLEMS_LIST.map((problem) => (
 					<ProblemItem {...problem} key={problem.title} />
 				))}
