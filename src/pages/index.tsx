@@ -7,13 +7,14 @@ import { HealthIndexSection } from "@/sections/health-index";
 import { MainSection } from "@/sections/main";
 import { ProblemsSection } from "@/sections/problems";
 import { SecuritySection } from "@/sections/security";
+import { cn } from "@/styles/classname";
 
 const Home = () => {
 	return (
 		<div>
 			<Header />
 
-			<div className="space-y-24">
+			<div className={cn("space-y-10", "sm:space-y-14", "lg:space-y-24")}>
 				<MainSection />
 				<ProblemsSection />
 				<FeaturesSection />
