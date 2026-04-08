@@ -11,17 +11,17 @@ import { cn } from "@/styles/classname";
 
 const Home = () => {
 	return (
-		<div>
+		<div className={cn("space-y-5", "sm:space-y-6")}>
 			<Header />
 
 			<div className={cn("space-y-10", "sm:space-y-14", "lg:space-y-24")}>
 				<MainSection />
-				<ProblemsSection />
-				<FeaturesSection />
-				<HealthIndexSection />
-				<FaqSection />
-				<SecuritySection />
-				<GetStartedSection />
+				{/* <ProblemsSection /> */}
+				{/* <FeaturesSection /> */}
+				{/* <HealthIndexSection /> */}
+				{/* <FaqSection /> */}
+				{/* <SecuritySection /> */}
+				{/* <GetStartedSection /> */}
 			</div>
 
 			<Footer />

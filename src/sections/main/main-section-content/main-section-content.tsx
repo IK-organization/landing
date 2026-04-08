@@ -7,23 +7,33 @@ import Link from "next/link";
 
 export const MainSectionContent = () => {
 	return (
-		<div className="w-176 relative flex justify-center">
+		<div
+			className={cn(
+				"w-72 relative flex justify-center",
+				"xs:w-104",
+				"sm:w-124",
+				"md:w-xl",
+				"lg:w-2xl",
+				"xl:w-176",
+			)}
+		>
 			<HeartIcon className="w-full" pathId="main-heart" pathColor={<WhiteGradient id="main-heart" />} />
 
-			<div className="absolute flex flex-col gap-9 items-center px-8 top-28">
-				<div className="space-y-6 text-center">
-					<p
-						className={cn(
-							"text-2xl/6 font-bold  text-light ",
-							"xs:text-4xl",
-							"sm:text-5xl ",
-							"xl:text-6xl",
-						)}
-					>
+			<div
+				className={cn(
+					"absolute flex flex-col gap-3 items-center px-8 top-8",
+					"xs:top-14 xs:gap-6",
+					"sm:top-16 sm:gap-8",
+					"md:top-24",
+					"xl:top-28 xl:gap-10",
+				)}
+			>
+				<div className={cn("space-y-2 text-center", "xs:space-y-3", "sm:space-y-6")}>
+					<p className={cn("text-2xl/6 font-bold text-light", "xs:text-4xl", "sm:text-5xl", "lg:text-6xl")}>
 						Turn health data into clarity
 					</p>
 
-					<p className={cn("text-sm/4 text-light", " xs:text-base", "sm:text-xl")}>
+					<p className={cn("text-sm/4 text-light", "xs:text-base", "md:text-xl")}>
 						A structured way to see your health as a whole — not as scattered numbers.
 					</p>
 				</div>
@@ -34,27 +44,4 @@ export const MainSectionContent = () => {
 			</div>
 		</div>
 	);
-
-	// return (
-	// 	<div className={cn("w-60 flex flex-col items-center", "xs:w-72", "sm:w-96", "xl:w-140", "xl:w-xl")}>
-	// 		<p
-	// 			className={cn(
-	// 				"text-2xl/6 font-bold mb-3 text-light text-center",
-	// 				"xs:text-4xl",
-	// 				"sm:text-5xl sm:mb-6",
-	// 				"xl:text-6xl",
-	// 			)}
-	// 		>
-	// 			Turn health data into clarity
-	// 		</p>
-
-	// 		<p className={cn("text-sm/4 mb-3 text-light text-center", "xs:mb-4 xs:text-base", "sm:text-xl sm:mb-9")}>
-	// 			A structured way to see your health as a whole — not as scattered numbers.
-	// 		</p>
-
-	// 		<Link href={`${PLATFORM_DOMAIN}/register`}>
-	// 			<Button size="lg">Get started</Button>
-	// 		</Link>
-	// 	</div>
-	// );
 };
