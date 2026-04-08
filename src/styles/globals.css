@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@layer base {
+	body {
+		overflow-x: hidden;
+	}
+}
+
 :root {
 	--color-main-gradient: linear-gradient(180deg, #702dff, #a77eff);
 	--color-secondary-gradient: linear-gradient(180deg, #702dff33, #a77eff33);
