@@ -1,9 +1,18 @@
 import { USER } from "@/shared/constants/user";
 import { Logo } from "@/shared/ui/logo/logo";
+import { cn } from "@/styles/classname";
 
 export const FeatureContentWrapper = ({ children }: React.PropsWithChildren) => {
 	return (
-		<div className="w-full p-4 bg-light space-y-8">
+		<div
+			className={cn(
+				"p-4 w-full bg-light space-y-8 [zoom:0.33]",
+				"xs:[zoom:0.5]",
+				"sm:[zoom:0.625]",
+				"lg:[zoom:0.75]",
+				"xl:[zoom:1]",
+			)}
+		>
 			<div className="flex items-center justify-between">
 				<Logo className="size-12" />
 
@@ -20,7 +29,7 @@ export const FeatureContentWrapper = ({ children }: React.PropsWithChildren) => 
 					</div>
 				</div>
 
-				<div className="size-12 rounded-full bg-secondary-gradient flex items-center flex-col gap-0.75 justify-center">
+				<div className="size-12 rounded-full bg-secondary-gradient flex items-center flex-col gap-1 justify-center">
 					<span className="h-0.5 bg-primary w-5" />
 					<span className="h-0.5 bg-primary w-5" />
 					<span className="h-0.5 bg-primary w-5" />

@@ -4,18 +4,18 @@ import { FeatureItemProps } from "./feature-item.props";
 export const FeatureItem = ({ title, text, content: Content, reverse }: FeatureItemProps) => {
 	return (
 		<div
-			className={cn("flex flex-col items-center gap-4", "lg:flex-row lg:gap-16", {
+			className={cn("flex flex-col items-center gap-8", "lg:flex-row lg:gap-16", {
 				["lg:flex-row-reverse"]: reverse,
 			})}
 		>
-			<div className={cn("space-y-3 max-w-2xs", "xs:max-w-sm", "sm:space-y-5 sm:max-w-xl", "lg:flex-1")}>
-				<p className={cn("text-primary font-bold text-center", "xs:text-2xl", "lg:text-left", "xl:text-4xl")}>
+			<div className={cn("space-y-3 max-w-4/5", "sm:space-y-5 sm:max-w-xl", "lg:flex-1")}>
+				<p className={cn("text-primary font-bold text-center text-2xl", "lg:text-left", "xl:text-4xl")}>
 					{title}
 				</p>
 
 				<div className={cn("text-center", "lg:text-left")}>
 					{text.map((item) => (
-						<p className={cn("text-sm text-dark", "xs:text-base", "xl:text-xl")} key={item}>
+						<p className={cn("text-sm text-dark", "md:text-base", "xl:text-xl")} key={item}>
 							{item}
 						</p>
 					))}

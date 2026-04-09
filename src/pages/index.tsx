@@ -17,7 +17,7 @@ const Home = () => {
 			<div className={cn("space-y-10", "sm:space-y-14", "lg:space-y-24")}>
 				<MainSection />
 				<ProblemsSection />
-				{/* <FeaturesSection /> */}
+				<FeaturesSection />
 				{/* <HealthIndexSection /> */}
 				{/* <FaqSection /> */}
 				{/* <SecuritySection /> */}
