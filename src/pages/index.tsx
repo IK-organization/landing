@@ -21,7 +21,7 @@ const Home = () => {
 				<HealthIndexSection />
 				<FaqSection />
 				<SecuritySection />
-				{/* <GetStartedSection /> */}
+				<GetStartedSection />
 			</div>
 
 			<Footer />
