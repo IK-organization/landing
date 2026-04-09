@@ -3,7 +3,7 @@ import { Options } from "highcharts";
 export const getProgressChartOptions = (progress: number): Options => ({
 	chart: {
 		backgroundColor: "transparent",
-		height: 192,
+		height: "auto",
 		margin: 0,
 	},
 	plotOptions: {

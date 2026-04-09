@@ -6,7 +6,14 @@ import { HealthIndexReportCard } from "../health-index-report-card/health-index-
 
 export const HealthIndexCards = () => {
 	return (
-		<div className={cn("grid grid-cols-1  gap-3 w-full", "sm:grid-cols-2 sm:grid-rows-2", "lg:max-w-2xl")}>
+		<div
+			className={cn(
+				"grid grid-cols-1 gap-3 w-full",
+				"xs:max-w-xs",
+				"sm:grid-cols-2 sm:grid-rows-2 sm:max-w-full",
+				"lg:max-w-2xl",
+			)}
+		>
 			<HealthIndexChartCard />
 			<HealthIndexProgressCard />
 			<HealthIndexGoalCard />

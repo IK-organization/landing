@@ -4,12 +4,12 @@ import { Label } from "@/shared/types/label";
 export const ProgressLabel = ({ text, direction }: Label) => {
 	return (
 		<div
-			className={cn("flex items-center gap-1 px-3 py-0.5 rounded-full", {
+			className={cn("flex items-center gap-1 px-2 py-0.5 rounded-full", "xl:px-3", {
 				["bg-success"]: direction === "up",
 				["bg-destructive"]: direction === "down",
 			})}
 		>
-			<p className="text-sm text-light">{text}</p>
+			<p className={cn("text-xs text-light", "xl:text-sm")}>{text}</p>
 
 			<ProgressLabelArrow
 				className={cn({

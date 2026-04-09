@@ -18,7 +18,7 @@ const Home = () => {
 				<MainSection />
 				<ProblemsSection />
 				<FeaturesSection />
-				{/* <HealthIndexSection /> */}
+				<HealthIndexSection />
 				{/* <FaqSection /> */}
 				{/* <SecuritySection /> */}
 				{/* <GetStartedSection /> */}

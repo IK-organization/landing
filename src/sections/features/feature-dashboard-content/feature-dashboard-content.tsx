@@ -17,7 +17,10 @@ export const FeatureDashboardContent = () => {
 					<ProgressLabel {...HEALTH_INDEX_LABEL} />
 				</div>
 
-				<ProgressChart progress={HEALTH_INDEX} />
+				<ProgressChart
+					progress={HEALTH_INDEX}
+					label={() => <p className="text-6xl font-bold text-light absolute">{HEALTH_INDEX}</p>}
+				/>
 
 				<Link href={`${PLATFORM_DOMAIN}/register`}>
 					<Button size="md" variant="secondary">
