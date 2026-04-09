@@ -3,7 +3,7 @@
 import { SvgPathProps } from "@/shared/types/svg";
 import { motion } from "framer-motion";
 
-export const HeartIcon = ({ pathId, pathColor, ...props }: SvgPathProps) => {
+export const HeartIcon = ({ pathId, pathColor, animationDuration = 3, ...props }: SvgPathProps) => {
 	const pathProps = {
 		stroke: `url(#${pathId})`,
 		strokeWidth: "3",
@@ -15,7 +15,7 @@ export const HeartIcon = ({ pathId, pathColor, ...props }: SvgPathProps) => {
 			pathLength: 1,
 		},
 		transition: {
-			duration: 3,
+			duration: animationDuration,
 			repeatType: "reverse",
 			ease: "easeInOut",
 		},
@@ -51,7 +51,7 @@ export const HeartIcon = ({ pathId, pathColor, ...props }: SvgPathProps) => {
 					duration: 0.6,
 					times: [0, 0.2, 0.6, 1],
 					ease: "easeOut",
-					delay: 3,
+					delay: animationDuration,
 				}}
 				viewport={{
 					once: true,

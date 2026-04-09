@@ -9,6 +9,7 @@ export const SecuritySectionContent = () => {
 				className="w-full h-auto"
 				pathId="security-heart"
 				pathColor={<PrimaryGradient id="security-heart" />}
+				animationDuration={2}
 			/>
 
 			<div
