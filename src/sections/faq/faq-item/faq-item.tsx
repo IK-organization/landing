@@ -9,9 +9,12 @@ export const FaqItem = ({ question, answer }: FaqItemType) => {
 	const [isOpen, setIsOpen] = useState(false);
 
 	return (
-		<div className="px-6 py-3 w-fill bg-primary rounded-2xl cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
+		<div
+			className={cn("px-4 py-3 w-fill bg-primary rounded-2xl cursor-pointer", "xl:px-6")}
+			onClick={() => setIsOpen(!isOpen)}
+		>
 			<div className="flex items-center justify-between">
-				<p className={cn("text-light font-bold", "xs:text-xl")}>{question}</p>
+				<p className={cn("text-light font-bold", "lg:text-lg")}>{question}</p>
 
 				<ChevronDownIcon
 					className={cn("size-6 shrink-0 text-light transition-transform ease-in-out duration-300", {
@@ -26,7 +29,7 @@ export const FaqItem = ({ question, answer }: FaqItemType) => {
 				})}
 			>
 				<div className="min-h-0 overflow-hidden">
-					<p className="text-light pt-4">{answer}</p>
+					<p className={cn("text-light pt-2 text-sm", "lg:pt-4 lg:text-base")}>{answer}</p>
 				</div>
 			</div>
 		</div>
