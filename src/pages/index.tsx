@@ -20,7 +20,7 @@ const Home = () => {
 				<FeaturesSection />
 				<HealthIndexSection />
 				<FaqSection />
-				{/* <SecuritySection /> */}
+				<SecuritySection />
 				{/* <GetStartedSection /> */}
 			</div>
 
