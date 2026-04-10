@@ -30,12 +30,10 @@ export const Header = () => {
 
 			<div className={cn(" justify-end hidden", "xs:flex")}>
 				<div className="flex items-center gap-2">
-					<NextLink href={`${PLATFORM_DOMAIN}/login`}>
-						<Button>Sign in</Button>
-					</NextLink>
+					<Button variant="outline">🇬🇧 English</Button>
 
 					<NextLink href={`${PLATFORM_DOMAIN}/register`}>
-						<Button variant="outline">Try for free</Button>
+						<Button>Try for free</Button>
 					</NextLink>
 				</div>
 			</div>
