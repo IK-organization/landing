@@ -1,3 +1,5 @@
+"use client";
+
 import { cn } from "@/styles/classname";
 import { Chart } from "../chart/chart";
 import { getProgressChartOptions } from "./progress-chart.options";

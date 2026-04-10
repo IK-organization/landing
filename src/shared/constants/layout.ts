@@ -1,26 +1,26 @@
-export const LINKS = [
+export const NAV_LINKS = [
 	{
-		label: "Home",
+		labelKey: "home",
 		href: "#home",
 	},
 	{
-		label: "The problem",
+		labelKey: "problem",
 		href: "#problem",
 	},
 	{
-		label: "Features",
+		labelKey: "features",
 		href: "#features",
 	},
 	{
-		label: "Health index",
+		labelKey: "healthIndex",
 		href: "#health-index",
 	},
 	{
-		label: "FAQ",
+		labelKey: "faq",
 		href: "#faq",
 	},
 	{
-		label: "Security",
+		labelKey: "security",
 		href: "#security",
 	},
 ];

@@ -1,3 +1,5 @@
+"use client";
+
 import { cn } from "@/styles/classname";
 import { HealthIndexChartCard } from "../health-index-chart-card/health-index-chart-card";
 import { HealthIndexProgressCard } from "../health-index-progress-card/health-index-progress-card";

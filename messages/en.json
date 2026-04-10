@@ -1,0 +1,178 @@
+{
+	"sections": {
+		"main": {
+			"title": "Turn health data into clarity",
+			"description": "A structured way to see your health as a whole — not as scattered numbers.",
+			"actions": {
+				"getStarted": "Get started"
+			}
+		},
+		"problems": {
+			"title": "The problem",
+			"items": [
+				{
+					"title": "Fragmentation",
+					"content": "Health data comes from different sources and lives in isolation. It's hard to see how everything fits together."
+				},
+				{
+					"title": "Lack of context",
+					"content": "Single metrics don't explain how you're actually doing. Trends and relationships are easy to miss."
+				},
+				{
+					"title": "Unclear decisions",
+					"content": "Without context, it's hard to know what matters or what to focus on next."
+				}
+			]
+		},
+		"features": {
+			"items": [
+				{
+					"title": "A structured system for understanding health",
+					"text": [
+						"We built a platform that brings health signals together into one connected system — instead of treating them as isolated metrics.",
+						"By analyzing data in context, the system reveals patterns, trends, and relationships that individual numbers can't show on their own.",
+						"This creates a clear foundation for understanding what's changing and what truly matters over time."
+					],
+					"dashboard": {
+						"title": "Your health index",
+						"actions": {
+							"reports": "Reports"
+						}
+					}
+				},
+				{
+					"title": "One system. One clear picture",
+					"text": [
+						"Health data is collected, organized, and analyzed as a whole — not as separate inputs.",
+						"Context turns raw metrics into insight, helping you move from uncertainty to clarity without information overload."
+					],
+					"report": {
+						"title": "Reports",
+						"chartTitle": "Your health index"
+					}
+				},
+				{
+					"title": "Structure before insight",
+					"text": [
+						"Instead of adding more data, we focused on structure.",
+						"Our system connects health signals into a single, coherent view — making it easier to understand changes, track progress, and build clarity over time.",
+						"This structure is what everything else is built on."
+					],
+					"info": {
+						"title": "Fill in details",
+						"cards": [
+							{
+								"title": "Food",
+								"text": "1680kcal"
+							},
+							{
+								"title": "Water",
+								"text": "1.76L"
+							},
+							{
+								"title": "Sleep",
+								"text": "8h 30m"
+							}
+						]
+					}
+				}
+			]
+		},
+		"healthIndex": {
+			"title": "Health index",
+			"description": [
+				"We connect health signals into one clear view — making it easier to understand change and track progress over time. Everything else is built on this structure.",
+				"Your health works as a system. The Health Index brings signals together to show what's changing and what matters.",
+				"One system connects health signals into a single, coherent view. Clarity comes from structure."
+			],
+			"cards": {
+				"chartTitle": "Your health index",
+				"goal": {
+					"important": "Important"
+				},
+				"report": {
+					"label": "+3% in 1 week"
+				}
+			}
+		},
+		"faq": {
+			"title": "FAQ",
+			"items": [
+				{
+					"question": "What is the health index?",
+					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time"
+				},
+				{
+					"question": "What is the health index?",
+					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+				},
+				{
+					"question": "What is the health index?",
+					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+				},
+				{
+					"question": "What is the health index?",
+					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+				},
+				{
+					"question": "What is the health index?",
+					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+				}
+			]
+		},
+		"security": {
+			"title": "Your health data is private by default",
+			"description": "Only you can access your personal health information. We don't share, sell, or expose your data — ever."
+		},
+		"getStarted": {
+			"title": "Ready to get started?",
+			"description": "Create your account and see your health as a whole.",
+			"actions": {
+				"getStarted": "Get started"
+			}
+		}
+	},
+	"layout": {
+		"header": {
+			"nav": {
+				"home": "Home",
+				"problem": "The problem",
+				"features": "Features",
+				"healthIndex": "Health index",
+				"faq": "FAQ",
+				"security": "Security"
+			},
+			"actions": {
+				"tryFree": "Try for free",
+				"languages": "Languages",
+				"signIn": "Sign in"
+			}
+		},
+		"footer": {
+			"copyright": "©{year} IK. All rights reserved."
+		}
+	},
+	"user": {
+		"firstName": "John",
+		"lastName": "Doe",
+		"welcome": "Welcome,",
+		"healthIndexLabel": "+3% in 1 week",
+		"goalTitle": "Improve heart",
+		"reportTitle": "Nervous system",
+		"reportLabel": "+3% in 1 week",
+		"infoCards": [
+			{
+				"title": "Food",
+				"text": "1680kcal"
+			},
+			{
+				"title": "Water",
+				"text": "1.76L"
+			},
+			{
+				"title": "Sleep",
+				"text": "8h 30m"
+			}
+		]
+	}
+}

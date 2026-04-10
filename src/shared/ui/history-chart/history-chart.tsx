@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef, useState } from "react";
 import { Chart } from "../chart/chart";
 import { getHistoryChartOptions } from "./history-chart.options";

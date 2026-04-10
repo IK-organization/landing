@@ -3,11 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { BurgerMenuContentProps, BurgerMenuTriggerProps } from "./burger-menu.props";
 import { cn } from "@/styles/classname";
-import { LINKS } from "@/shared/constants/layout";
+import { NAV_LINKS } from "@/shared/constants/layout";
 import { Link } from "../link/link";
 import { Button } from "../button/button";
 import NextLink from "next/link";
 import { PLATFORM_DOMAIN } from "@/shared/constants/links";
+import { useTranslations } from "next-intl";
 
 export const BurgerMenu = () => {
 	const [isOpen, setIsOpen] = useState(false);
@@ -73,6 +74,8 @@ const BurgerMenuTrigger = ({ isOpen, className, ...props }: BurgerMenuTriggerPro
 const BurgerMenuContent = ({ isOpen, className, close, ...props }: BurgerMenuContentProps) => {
 	const contentRef = useRef<HTMLDivElement>(null);
 
+	const t = useTranslations("layout.header");
+
 	return (
 		<div
 			{...props}
@@ -87,20 +90,20 @@ const BurgerMenuContent = ({ isOpen, className, close, ...props }: BurgerMenuCon
 		>
 			<div className={cn("space-y-1", "xs:hidden")}>
 				<NextLink className="block" href={`${PLATFORM_DOMAIN}/login`}>
-					<Button className="w-full">Sign in</Button>
+					<Button className="w-full">{t("actions.signIn")}</Button>
 				</NextLink>
 
 				<NextLink className="block" href={`${PLATFORM_DOMAIN}/register`}>
 					<Button className="w-full" variant="outline">
-						Try for free
+						{t("actions.tryFree")}
 					</Button>
 				</NextLink>
 			</div>
 
-			{LINKS.map((link) => (
+			{NAV_LINKS.map((link) => (
 				<div className="px-2" key={link.href}>
 					<Link className="text-sm" href={link.href} onClick={close}>
-						{link.label}
+						{t(`nav.${link.labelKey}`)}
 					</Link>
 				</div>
 			))}

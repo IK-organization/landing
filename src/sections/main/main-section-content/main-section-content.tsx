@@ -1,11 +1,16 @@
+"use client";
+
 import { PLATFORM_DOMAIN } from "@/shared/constants/links";
 import { Button } from "@/shared/ui/button/button";
 import { HeartIcon } from "@/shared/ui/icons/heart-icon";
 import { WhiteGradient } from "@/shared/ui/icons/white-gradient";
 import { cn } from "@/styles/classname";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 export const MainSectionContent = () => {
+	const t = useTranslations("sections.main");
+
 	return (
 		<div
 			className={cn(
@@ -30,16 +35,16 @@ export const MainSectionContent = () => {
 			>
 				<div className={cn("space-y-2 text-center", "xs:space-y-3", "sm:space-y-6")}>
 					<p className={cn("text-2xl/6 font-bold text-light", "xs:text-4xl", "sm:text-5xl", "lg:text-6xl")}>
-						Turn health data into clarity
+						{t("title")}
 					</p>
 
 					<p className={cn("text-sm/4 text-light", "xs:text-base", "md:text-xl")}>
-						A structured way to see your health as a whole — not as scattered numbers.
+						{t("description")}
 					</p>
 				</div>
 
 				<Link href={`${PLATFORM_DOMAIN}/register`}>
-					<Button size="lg">Get started</Button>
+					<Button size="lg">{t("actions.getStarted")}</Button>
 				</Link>
 			</div>
 		</div>

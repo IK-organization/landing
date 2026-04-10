@@ -1,4 +1,6 @@
-import { LINKS } from "@/shared/constants/layout";
+"use client";
+
+import { NAV_LINKS } from "@/shared/constants/layout";
 import { Button } from "@/shared/ui/button/button";
 import { Link } from "@/shared/ui/link/link";
 import { Logo } from "@/shared/ui/logo/logo";
@@ -7,8 +9,12 @@ import { BurgerMenu } from "@/shared/ui/burger-menu/burger-menu";
 import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
 import NextLink from "next/link";
 import { PLATFORM_DOMAIN } from "@/shared/constants/links";
+import { LanguageSelect } from "@/shared/ui/language-select/language-select";
+import { useTranslations } from "next-intl";
 
 export const Header = () => {
+	const t = useTranslations("layout.header");
+
 	return (
 		<ContentWrapper
 			className={cn(
@@ -21,19 +27,19 @@ export const Header = () => {
 			<Logo className="w-16" />
 
 			<div className={cn("items-center gap-6 hidden", "xl:flex")}>
-				{LINKS.map((link) => (
+				{NAV_LINKS.map((link) => (
 					<Link href={link.href} key={link.href}>
-						{link.label}
+						{t(`nav.${link.labelKey}`)}
 					</Link>
 				))}
 			</div>
 
 			<div className={cn(" justify-end hidden", "xs:flex")}>
 				<div className="flex items-center gap-2">
-					<Button variant="outline">🇬🇧 English</Button>
+					<LanguageSelect />
 
 					<NextLink href={`${PLATFORM_DOMAIN}/register`}>
-						<Button>Try for free</Button>
+						<Button>{t("actions.tryFree")}</Button>
 					</NextLink>
 				</div>
 			</div>

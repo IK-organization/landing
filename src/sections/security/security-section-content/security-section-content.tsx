@@ -1,8 +1,13 @@
+"use client";
+
 import { HeartIcon } from "@/shared/ui/icons/heart-icon";
 import { PrimaryGradient } from "@/shared/ui/icons/primary-gradient";
 import { cn } from "@/styles/classname";
+import { useTranslations } from "next-intl";
 
 export const SecuritySectionContent = () => {
+	const t = useTranslations("sections.security");
+
 	return (
 		<div className={cn("w-72 relative flex justify-center", "xs:w-104", "sm:w-124", "md:w-xl")}>
 			<HeartIcon
@@ -21,7 +26,7 @@ export const SecuritySectionContent = () => {
 				)}
 			>
 				<p className={cn("text-xl/6 font-bold text-dark", "xs:text-2xl", "sm:text-3xl", "md:text-4xl md:px-0")}>
-					Your health data is private by default
+					{t("title")}
 				</p>
 
 				<p
@@ -32,8 +37,7 @@ export const SecuritySectionContent = () => {
 						"md:text-xl md:px-0",
 					)}
 				>
-					Only you can access your personal health information. We don’t share, sell, or expose your data —
-					ever.
+					{t("description")}
 				</p>
 			</div>
 		</div>

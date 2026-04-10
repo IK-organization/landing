@@ -1,8 +1,9 @@
-import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-  reactStrictMode: true,
+const nextConfig = {
+	reactStrictMode: false,
 };
 
-export default nextConfig;
+const withNextIntlPlugin = createNextIntlPlugin();
+
+export default withNextIntlPlugin(nextConfig);

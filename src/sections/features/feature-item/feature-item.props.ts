@@ -1,5 +1,6 @@
-import { FeatureItem } from "../features.types";
-
-export interface FeatureItemProps extends FeatureItem {
+export interface FeatureItemProps {
+	title: string;
+	text: string[];
+	content: React.ComponentType;
 	reverse?: boolean;
 }

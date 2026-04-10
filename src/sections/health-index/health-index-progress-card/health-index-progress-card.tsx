@@ -1,9 +1,14 @@
+"use client";
+
 import { ProgressLabel } from "@/shared/ui/progress-label/progress-label";
 import { ProgressChart } from "@/shared/ui/progress-chart/progress-chart";
 import { HEALTH_INDEX, HEALTH_INDEX_LABEL } from "@/shared/constants/user";
 import { cn } from "@/styles/classname";
+import { useTranslations } from "next-intl";
 
 export const HealthIndexProgressCard = () => {
+	const t = useTranslations();
+
 	return (
 		<div
 			className={cn(
@@ -11,7 +16,7 @@ export const HealthIndexProgressCard = () => {
 				"sm:py-6 sm:gap-3",
 			)}
 		>
-			<ProgressLabel {...HEALTH_INDEX_LABEL} />
+			<ProgressLabel text={t(HEALTH_INDEX_LABEL.text)} direction={HEALTH_INDEX_LABEL.direction} />
 
 			<ProgressChart
 				className={cn("size-36", "sm:size-48")}

@@ -1,3 +1,4 @@
-import { FEATURES_LIST } from "./features.config";
-
-export type FeatureItem = (typeof FEATURES_LIST)[number];
+export interface FeatureItem {
+	title: string;
+	text: string[];
+}

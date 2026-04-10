@@ -1,19 +1,18 @@
 import { formatMonth, subMonths } from "@/shared/utils/date.utils";
 import { IterationItem } from "../types/chart";
-import { Label } from "../types/label";
 import { AppleIcon, BedDoubleIcon, GlassWaterIcon } from "lucide-react";
 
 export const USER = {
-	firstName: "John",
-	lastName: "Doe",
+	firstName: "user.firstName",
+	lastName: "user.lastName",
 	icon: "😊",
 };
 
 export const HEALTH_INDEX = 96 as const;
 
-export const HEALTH_INDEX_LABEL: Label = {
-	text: "+3% in 1 week",
-	direction: "up",
+export const HEALTH_INDEX_LABEL = {
+	text: "user.healthIndexLabel",
+	direction: "up" as const,
 };
 
 export const HEALTH_INDEX_ITERATIONS: IterationItem[] = [
@@ -38,29 +37,29 @@ export const REPORT_DATES = {
 
 export const INFO_CARDS = [
 	{
-		title: "Food",
-		text: "1680kcal",
+		title: "user.infoCards.0.title",
+		text: "user.infoCards.0.text",
 		icon: AppleIcon,
 	},
 	{
-		title: "Water",
-		text: "1.76L",
+		title: "user.infoCards.1.title",
+		text: "user.infoCards.1.text",
 		icon: GlassWaterIcon,
 	},
 	{
-		title: "Sleep",
-		text: "8h 30m",
+		title: "user.infoCards.2.title",
+		text: "user.infoCards.2.text",
 		icon: BedDoubleIcon,
 	},
 ];
 
 export const USER_GOAL = {
-	title: "Improve heart",
+	title: "user.goalTitle",
 	progress: 93,
 };
 
 export const USER_REPORT = {
-	title: "Nervous system",
+	title: "user.reportTitle",
 	progress: 98,
 	iterations: [
 		{
@@ -90,7 +89,7 @@ export const USER_REPORT = {
 	],
 };
 
-export const USER_REPORT_LABEL: Label = {
-	text: "+3% in 1 week",
-	direction: "up",
+export const USER_REPORT_LABEL = {
+	text: "user.reportLabel",
+	direction: "up" as const,
 };

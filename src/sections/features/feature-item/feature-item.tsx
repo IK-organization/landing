@@ -1,3 +1,5 @@
+"use client";
+
 import { cn } from "@/styles/classname";
 import { FeatureItemProps } from "./feature-item.props";
 import { ProcessorIcon } from "@/shared/ui/icons/processor-icon";

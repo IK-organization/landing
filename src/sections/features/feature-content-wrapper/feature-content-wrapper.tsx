@@ -1,8 +1,13 @@
+"use client";
+
 import { USER } from "@/shared/constants/user";
 import { Logo } from "@/shared/ui/logo/logo";
 import { cn } from "@/styles/classname";
+import { useTranslations } from "next-intl";
 
 export const FeatureContentWrapper = ({ children }: React.PropsWithChildren) => {
+	const t = useTranslations();
+
 	return (
 		<div
 			className={cn(
@@ -22,9 +27,9 @@ export const FeatureContentWrapper = ({ children }: React.PropsWithChildren) => 
 					</div>
 
 					<div>
-						<p className="text-sm/4 text-dark">Welcome,</p>
+						<p className="text-sm/4 text-dark">{t("user.welcome")}</p>
 						<p className="text-sm/4 text-dark">
-							{USER.firstName} {USER.lastName} ✋
+							{t(USER.firstName)} {t(USER.lastName)} ✋
 						</p>
 					</div>
 				</div>
