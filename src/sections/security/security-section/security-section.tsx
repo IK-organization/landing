@@ -3,7 +3,7 @@ import { SecuritySectionProcessors } from "../security-section-processors/securi
 
 export const SecuritySection = () => {
 	return (
-		<div className="relative flex items-center justify-center">
+		<div className="relative flex items-center justify-center" id="security">
 			<SecuritySectionContent />
 
 			<SecuritySectionProcessors />

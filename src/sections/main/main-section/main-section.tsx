@@ -5,7 +5,7 @@ import { MainSectionProcessors } from "../main-section-processors/main-section-p
 
 export const MainSection = () => {
 	return (
-		<div className={cn("relative pt-2 flex justify-center", "xl:pt-6")}>
+		<div className={cn("relative pt-2 flex justify-center", "xl:pt-6")} id="home">
 			<MainSectionContent />
 
 			<MainSectionBlur />

@@ -11,6 +11,7 @@ export const HealthIndexSection = () => {
 				"xl:flex-row-reverse xl:gap-8",
 				"2xl:gap-32",
 			)}
+			id="health-index"
 		>
 			<HealthIndexContent />
 

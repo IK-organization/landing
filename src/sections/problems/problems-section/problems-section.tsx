@@ -5,7 +5,7 @@ import { cn } from "@/styles/classname";
 
 export const ProblemsSection = () => {
 	return (
-		<ContentWrapper className={cn("flex flex-col gap-5 items-center", "sm:gap-6", "lg:gap-8")}>
+		<ContentWrapper className={cn("flex flex-col gap-5 items-center", "sm:gap-6", "lg:gap-8")} id="problem">
 			<p className={cn("text-2xl font-bold text-center", "xs:text-4xl", "md:text-5xl")}>The problem</p>
 
 			<div
