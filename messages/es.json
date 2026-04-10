@@ -1,77 +1,77 @@
 {
 	"sections": {
 		"main": {
-			"title": "Turn health data into clarity",
-			"description": "A structured way to see your health as a whole — not as scattered numbers.",
+			"title": "Convierte los datos de tu salud en claridad",
+			"description": "Observa tu salud como un sistema conectado — no como una colección de métricas dispersas.",
 			"actions": {
-				"getStarted": "Get started 1"
+				"getStarted": "Comenzar"
 			}
 		},
 		"problems": {
-			"title": "The problem",
+			"title": "El problema",
 			"items": [
 				{
-					"title": "Fragmentation",
-					"content": "Health data comes from different sources and lives in isolation. It's hard to see how everything fits together."
+					"title": "Fragmentación",
+					"content": "Los datos de salud están dispersos entre aplicaciones y dispositivos, sin un lugar único para comprender el panorama completo."
 				},
 				{
-					"title": "Lack of context",
-					"content": "Single metrics don't explain how you're actually doing. Trends and relationships are easy to miss."
+					"title": "Falta de contexto",
+					"content": "Las métricas individuales no muestran cómo funciona realmente tu cuerpo. Los patrones y relaciones permanecen ocultos."
 				},
 				{
-					"title": "Unclear decisions",
-					"content": "Without context, it's hard to know what matters or what to focus on next."
+					"title": "Decisiones poco claras",
+					"content": "Sin estructura, es difícil saber qué es importante, qué está cambiando o qué hacer a continuación."
 				}
 			]
 		},
 		"features": {
 			"items": [
 				{
-					"title": "A structured system for understanding health",
+					"title": "Un sistema estructurado para entender la salud",
 					"text": [
-						"We built a platform that brings health signals together into one connected system — instead of treating them as isolated metrics.",
-						"By analyzing data in context, the system reveals patterns, trends, and relationships that individual numbers can't show on their own.",
-						"This creates a clear foundation for understanding what's changing and what truly matters over time."
+						"IK reúne tus señales de salud en un sistema conectado en lugar de tratarlas como entradas aisladas.",
+						"Al analizar los datos en contexto, revela patrones y relaciones que las métricas individuales no pueden mostrar.",
+						"Esto crea una base clara para entender los cambios y centrarse en lo que realmente importa."
 					],
 					"dashboard": {
-						"title": "Your health index",
+						"title": "Tu índice de salud",
 						"actions": {
-							"reports": "Reports"
+							"reports": "Informes"
 						}
 					}
 				},
 				{
-					"title": "One system. One clear picture",
+					"title": "Un sistema. Una imagen clara",
 					"text": [
-						"Health data is collected, organized, and analyzed as a whole — not as separate inputs.",
-						"Context turns raw metrics into insight, helping you move from uncertainty to clarity without information overload."
+						"Todos tus datos se recopilan y analizan como un todo — no como piezas desconectadas.",
+						"El contexto convierte los números en información útil, ayudándote a pasar de la confusión a la claridad."
 					],
 					"report": {
-						"title": "Reports",
-						"chartTitle": "Your health index"
+						"title": "Informes",
+						"chartTitle": "Tu índice de salud"
 					}
 				},
 				{
-					"title": "Structure before insight",
+					"title": "Estructura antes que información",
 					"text": [
-						"Instead of adding more data, we focused on structure.",
-						"Our system connects health signals into a single, coherent view — making it easier to understand changes, track progress, and build clarity over time.",
-						"This structure is what everything else is built on."
+						"En lugar de añadir más datos, nos enfocamos en cómo se organizan.",
+						"IK conecta tus señales de salud en una visión coherente — facilitando entender tendencias y progreso.",
+						"Esta estructura es la base de todo lo demás."
 					],
 					"info": {
-						"title": "Fill in details",
+						"title": "Completa los detalles",
 						"cards": [
 							{
-								"title": "Food",
-								"text": "1680kcal"
+								"title": "Alimentación",
+								"text": "1680 kcal"
 							},
 							{
-								"title": "Water",
-								"text": "1.76L"
+								"title": "Agua",
+								"text": "1.76 L"
 							},
 							{
-								"title": "Sleep",
-								"text": "8h 30m"
+								"title": "Sueño",
+								"text": "8 h 30 min"
 							}
 						]
 					}
@@ -79,19 +79,19 @@
 			]
 		},
 		"healthIndex": {
-			"title": "Health index",
+			"title": "Índice de salud",
 			"description": [
-				"We connect health signals into one clear view — making it easier to understand change and track progress over time. Everything else is built on this structure.",
-				"Your health works as a system. The Health Index brings signals together to show what's changing and what matters.",
-				"One system connects health signals into a single, coherent view. Clarity comes from structure."
+				"El Índice de Salud conecta tus datos en un solo sistema, facilitando el seguimiento de cambios y progreso.",
+				"Tu cuerpo funciona como un sistema. El índice refleja cómo todo interactúa — no solo métricas individuales.",
+				"La claridad proviene de la estructura. El índice muestra qué está cambiando y qué es lo más importante."
 			],
 			"cards": {
-				"chartTitle": "Your health index",
+				"chartTitle": "Tu índice de salud",
 				"goal": {
-					"important": "Important"
+					"important": "Importante"
 				},
 				"report": {
-					"label": "+3% in 1 week"
+					"label": "+3% en 1 semana"
 				}
 			}
 		},
@@ -99,79 +99,79 @@
 			"title": "FAQ",
 			"items": [
 				{
-					"question": "What is the health index?",
-					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time"
+					"question": "¿Qué es el Índice de Salud?",
+					"answer": "El Índice de Salud es una puntuación unificada que refleja tu estado general basado en múltiples señales y sus relaciones a lo largo del tiempo."
 				},
 				{
-					"question": "What is the health index?",
-					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+					"question": "¿Cómo se calcula?",
+					"answer": "Se calcula analizando patrones, tendencias e interacciones entre tus datos de salud — no solo métricas individuales."
 				},
 				{
-					"question": "What is the health index?",
-					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+					"question": "¿Necesito muchos datos para empezar?",
+					"answer": "No. Puedes comenzar con algunos datos, y el sistema será más preciso a medida que agregues más con el tiempo."
 				},
 				{
-					"question": "What is the health index?",
-					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+					"question": "¿Esto es asesoramiento médico?",
+					"answer": "No. IK proporciona información y estructura para entender tu salud, pero no sustituye el consejo médico profesional."
 				},
 				{
-					"question": "What is the health index?",
-					"answer": "The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time. The health index is a tool that helps you track your health over time."
+					"question": "¿Quién puede ver mis datos?",
+					"answer": "Solo tú. Tus datos son privados por defecto y nunca se comparten ni se venden."
 				}
 			]
 		},
 		"security": {
-			"title": "Your health data is private by default",
-			"description": "Only you can access your personal health information. We don't share, sell, or expose your data — ever."
+			"title": "Tus datos de salud son privados por defecto",
+			"description": "Tus datos te pertenecen. Nunca vendemos, compartimos ni exponemos tu información personal de salud."
 		},
 		"getStarted": {
-			"title": "Ready to get started?",
-			"description": "Create your account and see your health as a whole.",
+			"title": "¿Listo para comenzar?",
+			"description": "Crea tu cuenta y empieza a ver tu salud como un sistema.",
 			"actions": {
-				"getStarted": "Get started"
+				"getStarted": "Comenzar"
 			}
 		}
 	},
 	"layout": {
 		"header": {
 			"nav": {
-				"home": "Home",
-				"problem": "The problem",
-				"features": "Features",
-				"healthIndex": "Health index",
+				"home": "Inicio",
+				"problem": "El problema",
+				"features": "Funciones",
+				"healthIndex": "Índice de salud",
 				"faq": "FAQ",
-				"security": "Security"
+				"security": "Seguridad"
 			},
 			"actions": {
-				"tryFree": "Try for free",
-				"languages": "Languages",
-				"signIn": "Sign in"
+				"tryFree": "Probar gratis",
+				"languages": "Idiomas",
+				"signIn": "Iniciar sesión"
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK. All rights reserved."
+			"copyright": "©{year} IK. Todos los derechos reservados."
 		}
 	},
 	"user": {
 		"firstName": "John",
 		"lastName": "Doe",
-		"welcome": "Welcome,",
-		"healthIndexLabel": "+3% in 1 week",
-		"goalTitle": "Improve heart",
-		"reportTitle": "Nervous system",
-		"reportLabel": "+3% in 1 week",
+		"welcome": "Bienvenido,",
+		"healthIndexLabel": "+3% en 1 semana",
+		"goalTitle": "Mejorar el corazón",
+		"reportTitle": "Sistema nervioso",
+		"reportLabel": "+3% en 1 semana",
 		"infoCards": [
 			{
-				"title": "Food",
-				"text": "1680kcal"
+				"title": "Alimentación",
+				"text": "1680 kcal"
 			},
 			{
-				"title": "Water",
-				"text": "1.76L"
+				"title": "Agua",
+				"text": "1.76 L"
 			},
 			{
-				"title": "Sleep",
-				"text": "8h 30m"
+				"title": "Sueño",
+				"text": "8 h 30 min"
 			}
 		]
 	}

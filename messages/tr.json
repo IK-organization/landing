@@ -1,0 +1,178 @@
+{
+	"sections": {
+		"main": {
+			"title": "Sağlık verilerinizi netliğe dönüştürün",
+			"description": "Sağlığınızı dağınık metrikler olarak değil, bağlantılı bir sistem olarak görün.",
+			"actions": {
+				"getStarted": "Başla"
+			}
+		},
+		"problems": {
+			"title": "Sorun",
+			"items": [
+				{
+					"title": "Parçalanma",
+					"content": "Sağlık verileri farklı uygulamalar ve cihazlar arasında dağılmış durumda, tüm resmi anlamak için tek bir yer yok."
+				},
+				{
+					"title": "Bağlam eksikliği",
+					"content": "Tekil metrikler vücudunuzun nasıl çalıştığını göstermez. Kalıplar ve ilişkiler gizli kalır."
+				},
+				{
+					"title": "Belirsiz kararlar",
+					"content": "Yapı olmadan neyin önemli olduğunu, neyin değiştiğini veya sonraki adımın ne olması gerektiğini anlamak zordur."
+				}
+			]
+		},
+		"features": {
+			"items": [
+				{
+					"title": "Sağlığı anlamak için yapılandırılmış bir sistem",
+					"text": [
+						"IK, sağlık sinyallerinizi ayrı ayrı girdiler olarak ele almak yerine bağlantılı bir sistemde birleştirir.",
+						"Verileri bağlam içinde analiz ederek, tekil metriklerin gösteremediği kalıpları ve ilişkileri ortaya çıkarır.",
+						"Bu, değişimi anlamak ve gerçekten önemli olan şeylere odaklanmak için net bir temel oluşturur."
+					],
+					"dashboard": {
+						"title": "Sağlık indeksiniz",
+						"actions": {
+							"reports": "Raporlar"
+						}
+					}
+				},
+				{
+					"title": "Tek sistem. Tek net resim",
+					"text": [
+						"Tüm verileriniz parçalar halinde değil, bir bütün olarak toplanır ve analiz edilir.",
+						"Bağlam, ham sayıları içgörüye dönüştürerek sizi karmaşadan netliğe taşır."
+					],
+					"report": {
+						"title": "Raporlar",
+						"chartTitle": "Sağlık indeksiniz"
+					}
+				},
+				{
+					"title": "İçgörüden önce yapı",
+					"text": [
+						"Daha fazla veri eklemek yerine, verinin nasıl organize edildiğine odaklanıyoruz.",
+						"IK, sağlık sinyallerinizi tutarlı bir görünümde birleştirir — trendleri ve ilerlemeyi anlamayı kolaylaştırır.",
+						"Bu yapı, her şeyin temelidir."
+					],
+					"info": {
+						"title": "Detayları girin",
+						"cards": [
+							{
+								"title": "Beslenme",
+								"text": "1680 kcal"
+							},
+							{
+								"title": "Su",
+								"text": "1.76 L"
+							},
+							{
+								"title": "Uyku",
+								"text": "8 sa 30 dk"
+							}
+						]
+					}
+				}
+			]
+		},
+		"healthIndex": {
+			"title": "Sağlık indeksi",
+			"description": [
+				"Sağlık İndeksi, verilerinizi tek bir sistemde birleştirerek değişimi ve ilerlemeyi takip etmeyi kolaylaştırır.",
+				"Vücudunuz bir sistem olarak çalışır. İndeks, her şeyin nasıl etkileştiğini gösterir — sadece tekil metrikleri değil.",
+				"Netlik yapıdan gelir. İndeks, neyin değiştiğini ve neyin en önemli olduğunu gösterir."
+			],
+			"cards": {
+				"chartTitle": "Sağlık indeksiniz",
+				"goal": {
+					"important": "Önemli"
+				},
+				"report": {
+					"label": "1 haftada +3%"
+				}
+			}
+		},
+		"faq": {
+			"title": "SSS",
+			"items": [
+				{
+					"question": "Sağlık İndeksi nedir?",
+					"answer": "Sağlık İndeksi, zaman içinde birden fazla sinyal ve bunların ilişkilerine dayanarak genel sağlık durumunuzu yansıtan birleşik bir puandır."
+				},
+				{
+					"question": "Nasıl hesaplanır?",
+					"answer": "Sağlık verileriniz arasındaki kalıplar, trendler ve etkileşimler analiz edilerek hesaplanır — sadece tekil metriklere göre değil."
+				},
+				{
+					"question": "Başlamak için çok fazla veriye ihtiyacım var mı?",
+					"answer": "Hayır. Birkaç veriyle başlayabilirsiniz ve zamanla daha fazla veri eklendikçe sistem daha doğru hale gelir."
+				},
+				{
+					"question": "Bu tıbbi tavsiye midir?",
+					"answer": "Hayır. IK, sağlığınızı anlamanız için içgörü ve yapı sunar, ancak profesyonel tıbbi tavsiyenin yerini almaz."
+				},
+				{
+					"question": "Verilerimi kim görebilir?",
+					"answer": "Sadece siz. Verileriniz varsayılan olarak özeldir ve asla paylaşılmaz veya satılmaz."
+				}
+			]
+		},
+		"security": {
+			"title": "Sağlık verileriniz varsayılan olarak özeldir",
+			"description": "Verileriniz size aittir. Kişisel sağlık bilgilerinizi asla satmaz, paylaşmaz veya ifşa etmeyiz."
+		},
+		"getStarted": {
+			"title": "Başlamaya hazır mısınız?",
+			"description": "Hesabınızı oluşturun ve sağlığınızı bir sistem olarak görmeye başlayın.",
+			"actions": {
+				"getStarted": "Başla"
+			}
+		}
+	},
+	"layout": {
+		"header": {
+			"nav": {
+				"home": "Ana sayfa",
+				"problem": "Sorun",
+				"features": "Özellikler",
+				"healthIndex": "Sağlık indeksi",
+				"faq": "SSS",
+				"security": "Güvenlik"
+			},
+			"actions": {
+				"tryFree": "Ücretsiz dene",
+				"languages": "Diller",
+				"signIn": "Giriş yap"
+			}
+		},
+		"footer": {
+			"copyright": "©{year} IK. Tüm hakları saklıdır."
+		}
+	},
+	"user": {
+		"firstName": "John",
+		"lastName": "Doe",
+		"welcome": "Hoş geldiniz,",
+		"healthIndexLabel": "1 haftada +3%",
+		"goalTitle": "Kalbi iyileştir",
+		"reportTitle": "Sinir sistemi",
+		"reportLabel": "1 haftada +3%",
+		"infoCards": [
+			{
+				"title": "Beslenme",
+				"text": "1680 kcal"
+			},
+			{
+				"title": "Su",
+				"text": "1.76 L"
+			},
+			{
+				"title": "Uyku",
+				"text": "8 sa 30 dk"
+			}
+		]
+	}
+}
