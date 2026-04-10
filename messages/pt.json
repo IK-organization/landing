@@ -153,8 +153,8 @@
 		}
 	},
 	"user": {
-		"firstName": "John",
-		"lastName": "Doe",
+		"firstName": "Bruno",
+		"lastName": "Teixeira",
 		"welcome": "Bem-vindo,",
 		"healthIndexLabel": "+3% em 1 semana",
 		"goalTitle": "Melhorar o coração",

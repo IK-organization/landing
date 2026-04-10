@@ -22,7 +22,7 @@ export const LanguageSelect = () => {
 	return (
 		<>
 			<Button variant="outline" onClick={() => setIsOpen(true)}>
-				{`${language.icon} ${language.title}`}
+				<p className="whitespace-nowrap">{`${language.icon} ${language.title}`}</p>
 			</Button>
 
 			{isOpen && <LanguageSelectModal close={() => setIsOpen(false)} />}

@@ -153,8 +153,8 @@
 		}
 	},
 	"user": {
-		"firstName": "John",
-		"lastName": "Doe",
+		"firstName": "伟",
+		"lastName": "陈",
 		"welcome": "欢迎，",
 		"healthIndexLabel": "一周内 +3%",
 		"goalTitle": "改善心脏",

@@ -143,7 +143,7 @@
 				"security": "Безопасность"
 			},
 			"actions": {
-				"tryFree": "Попробовать бесплатно",
+				"tryFree": "Попробовать",
 				"languages": "Языки",
 				"signIn": "Войти"
 			}
@@ -153,8 +153,8 @@
 		}
 	},
 	"user": {
-		"firstName": "John",
-		"lastName": "Doe",
+		"firstName": "Александр",
+		"lastName": "Морозов",
 		"welcome": "Добро пожаловать,",
 		"healthIndexLabel": "+3% за 1 неделю",
 		"goalTitle": "Улучшить сердце",

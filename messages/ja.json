@@ -153,8 +153,8 @@
 		}
 	},
 	"user": {
-		"firstName": "John",
-		"lastName": "Doe",
+		"firstName": "太郎",
+		"lastName": "佐藤",
 		"welcome": "ようこそ、",
 		"healthIndexLabel": "1週間で+3%",
 		"goalTitle": "心臓の改善",

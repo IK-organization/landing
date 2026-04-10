@@ -153,8 +153,8 @@
 		}
 	},
 	"user": {
-		"firstName": "John",
-		"lastName": "Doe",
+		"firstName": "Mehmet",
+		"lastName": "Kaya",
 		"welcome": "Hoş geldiniz,",
 		"healthIndexLabel": "1 haftada +3%",
 		"goalTitle": "Kalbi iyileştir",
