@@ -174,5 +174,12 @@
 				"text": "8 Std. 30 Min."
 			}
 		]
+	},
+	"metadata": {
+		"title": "IK — KI-Gesundheitsplattform",
+		"description": "KI-gestützte Plattform zur Gesundheitsüberwachung und für klare, umsetzbare Erkenntnisse",
+		"openGraph": {
+			"description": "Verwandle deine Gesundheitsdaten in klare, strukturierte, KI-gestützte Erkenntnisse"
+		}
 	}
 }

@@ -174,5 +174,12 @@
 				"text": "8 h 30 min"
 			}
 		]
+	},
+	"metadata": {
+		"title": "IK — Piattaforma di salute basata su IA",
+		"description": "Piattaforma basata su IA per il monitoraggio della salute e per ottenere insight chiari e utilizzabili",
+		"openGraph": {
+			"description": "Trasforma i tuoi dati sanitari in insight chiari e strutturati grazie all’IA"
+		}
 	}
 }

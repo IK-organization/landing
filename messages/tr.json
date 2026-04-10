@@ -174,5 +174,12 @@
 				"text": "8 sa 30 dk"
 			}
 		]
+	},
+	"metadata": {
+		"title": "IK — Yapay zekâ destekli sağlık platformu",
+		"description": "Sağlık takibi ve net, uygulanabilir içgörüler için yapay zekâ destekli platform",
+		"openGraph": {
+			"description": "Sağlık verilerinizi yapay zekâ ile net ve yapılandırılmış içgörülere dönüştürün"
+		}
 	}
 }

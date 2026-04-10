@@ -174,5 +174,12 @@
 				"text": "8h 30m"
 			}
 		]
+	},
+	"metadata": {
+		"title": "IK — AI Health Platform",
+		"description": "AI-powered platform for health tracking and clear, actionable insights",
+		"openGraph": {
+			"description": "Turn your health data into clear, structured insights powered by AI"
+		}
 	}
 }

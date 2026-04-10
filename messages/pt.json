@@ -174,5 +174,12 @@
 				"text": "8 h 30 min"
 			}
 		]
+	},
+	"metadata": {
+		"title": "IK — Plataforma de saúde com IA",
+		"description": "Plataforma com IA para monitoramento da saúde e geração de insights claros e acionáveis",
+		"openGraph": {
+			"description": "Transforme seus dados de saúde em insights claros e estruturados com o poder da IA"
+		}
 	}
 }
