@@ -26,21 +26,19 @@ export const MainSectionContent = () => {
 
 			<div
 				className={cn(
-					"absolute flex flex-col gap-3 items-center px-8 top-8",
+					"absolute flex flex-col gap-3 items-center px-6 top-8",
 					"xs:top-14 xs:gap-6",
 					"sm:top-16 sm:gap-8",
-					"md:top-24",
+					"md:top-24 md:px-8",
 					"xl:top-28 xl:gap-10",
 				)}
 			>
-				<div className={cn("space-y-2 text-center", "xs:space-y-3", "sm:space-y-6")}>
-					<p className={cn("text-2xl/6 font-bold text-light", "xs:text-4xl", "sm:text-5xl", "lg:text-6xl")}>
+				<div className={cn("space-y-1 text-center", "xs:space-y-3", "sm:space-y-6")}>
+					<p className={cn("text-xl font-bold text-light", "xs:text-3xl", "sm:text-4xl", "lg:text-6xl")}>
 						{t("title")}
 					</p>
 
-					<p className={cn("text-sm/4 text-light", "xs:text-base", "md:text-xl")}>
-						{t("description")}
-					</p>
+					<p className={cn("text-xs text-light px-2", "xs:text-sm", "md:text-xl")}>{t("description")}</p>
 				</div>
 
 				<Link href={`${PLATFORM_DOMAIN}/register`}>

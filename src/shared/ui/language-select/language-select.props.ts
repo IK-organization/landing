@@ -1,3 +1,7 @@
+export interface LanguageSelectProps {
+	className?: string;
+}
+
 export interface LanguageSelectModalProps {
 	close(): void;
 }

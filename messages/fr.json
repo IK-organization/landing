@@ -1,7 +1,7 @@
 {
 	"sections": {
 		"main": {
-			"title": "Transformez vos données de santé en clarté",
+			"title": "Donnez un peu d'éclat à votre santé",
 			"description": "Voyez votre santé comme un système connecté — et non comme un ensemble de métriques dispersées.",
 			"actions": {
 				"getStarted": "Commencer"
@@ -143,7 +143,7 @@
 				"security": "Sécurité"
 			},
 			"actions": {
-				"tryFree": "Essayer gratuitement",
+				"tryFree": "Essayez-le",
 				"languages": "Langues",
 				"signIn": "Se connecter"
 			}

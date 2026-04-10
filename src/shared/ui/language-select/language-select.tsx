@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Button } from "../button/button";
-import { LanguageSelectModalProps, LanguagesListProps } from "./language-select.props";
+import { LanguageSelectModalProps, LanguageSelectProps, LanguagesListProps } from "./language-select.props";
 import { createPortal } from "react-dom";
 import { motion } from "framer-motion";
 import { cn } from "@/styles/classname";
@@ -12,7 +12,7 @@ import { useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { XIcon } from "lucide-react";
 
-export const LanguageSelect = () => {
+export const LanguageSelect = (props: LanguageSelectProps) => {
 	const [isOpen, setIsOpen] = useState(false);
 
 	const locale = useLocale();
@@ -21,7 +21,7 @@ export const LanguageSelect = () => {
 
 	return (
 		<>
-			<Button variant="outline" onClick={() => setIsOpen(true)}>
+			<Button {...props} variant="outline" onClick={() => setIsOpen(true)}>
 				<p className="whitespace-nowrap">{`${language.icon} ${language.title}`}</p>
 			</Button>
 

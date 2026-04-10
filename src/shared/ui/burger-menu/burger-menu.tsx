@@ -9,6 +9,7 @@ import { Button } from "../button/button";
 import NextLink from "next/link";
 import { PLATFORM_DOMAIN } from "@/shared/constants/links";
 import { useTranslations } from "next-intl";
+import { LanguageSelect } from "../language-select/language-select";
 
 export const BurgerMenu = () => {
 	const [isOpen, setIsOpen] = useState(false);
@@ -20,7 +21,13 @@ export const BurgerMenu = () => {
 			return;
 		}
 
-		setIsOpen(false);
+		toggleOpen(false);
+	};
+
+	const toggleOpen = (isOpen: boolean) => {
+		setIsOpen(isOpen);
+
+		document.body.style.overflow = isOpen ? "hidden" : "";
 	};
 
 	useEffect(() => {
@@ -34,9 +41,13 @@ export const BurgerMenu = () => {
 	return (
 		<>
 			<div className={cn("relative", "xl:hidden")} ref={menuRef}>
-				<BurgerMenuTrigger isOpen={isOpen} onClick={() => setIsOpen(!isOpen)} />
+				<BurgerMenuTrigger isOpen={isOpen} onClick={() => toggleOpen(!isOpen)} />
 
-				<BurgerMenuContent className="absolute right-0" isOpen={isOpen} close={() => setIsOpen(false)} />
+				<BurgerMenuContent
+					className={cn("absolute right-0", "rtl:left-0 rtl:right-auto")}
+					isOpen={isOpen}
+					close={() => toggleOpen(false)}
+				/>
 			</div>
 
 			{isOpen && <BurgerMenuBlur />}
@@ -88,14 +99,12 @@ const BurgerMenuContent = ({ isOpen, className, close, ...props }: BurgerMenuCon
 			)}
 			ref={contentRef}
 		>
-			<div className={cn("space-y-1", "xs:hidden")}>
-				<NextLink className="block" href={`${PLATFORM_DOMAIN}/login`}>
-					<Button className="w-full">{t("actions.signIn")}</Button>
-				</NextLink>
+			<div className={cn("space-y-1", "xs:hidden")} onClick={close}>
+				<LanguageSelect className="w-full" />
 
 				<NextLink className="block" href={`${PLATFORM_DOMAIN}/register`}>
 					<Button className="w-full" variant="outline">
-						{t("actions.tryFree")}
+						<p className="whitespace-nowrap">{t("actions.tryFree")}</p>
 					</Button>
 				</NextLink>
 			</div>
@@ -112,5 +121,5 @@ const BurgerMenuContent = ({ isOpen, className, close, ...props }: BurgerMenuCon
 };
 
 const BurgerMenuBlur = () => {
-	return <div className="fixed w-screen h-screen top-0 left-0 bg-[rgba(0,0,0,0.3)] z-2" />;
+	return <div className="fixed w-full h-full top-0 left-0 bg-[rgba(0,0,0,0.3)] z-2" />;
 };

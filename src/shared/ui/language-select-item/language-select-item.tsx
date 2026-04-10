@@ -14,8 +14,12 @@ export const LanguagesSelectItem = (props: LanguagesSelectItemProps) => {
 				<p className="text-3xl">{icon}</p>
 
 				<div>
-					<p className="text-dark text-xl font-bold">{title}</p>
-					<p className="text-gray text-sm">{code}</p>
+					<p className="text-dark text-xl font-bold" translate="no">
+						{title}
+					</p>
+					<p className="text-gray text-sm" translate="no">
+						{code}
+					</p>
 				</div>
 			</div>
 
