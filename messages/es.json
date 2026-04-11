@@ -1,0 +1,185 @@
+{
+	"sections": {
+		"main": {
+			"title": "Convierte los datos de tu salud en claridad",
+			"description": "Observa tu salud como un sistema conectado — no como una colección de métricas dispersas.",
+			"actions": {
+				"getStarted": "Comenzar"
+			}
+		},
+		"problems": {
+			"title": "El problema",
+			"items": [
+				{
+					"title": "Fragmentación",
+					"content": "Los datos de salud están dispersos entre aplicaciones y dispositivos, sin un lugar único para comprender el panorama completo."
+				},
+				{
+					"title": "Falta de contexto",
+					"content": "Las métricas individuales no muestran cómo funciona realmente tu cuerpo. Los patrones y relaciones permanecen ocultos."
+				},
+				{
+					"title": "Decisiones poco claras",
+					"content": "Sin estructura, es difícil saber qué es importante, qué está cambiando o qué hacer a continuación."
+				}
+			]
+		},
+		"features": {
+			"items": [
+				{
+					"title": "Un sistema estructurado para entender la salud",
+					"text": [
+						"IK reúne tus señales de salud en un sistema conectado en lugar de tratarlas como entradas aisladas.",
+						"Al analizar los datos en contexto, revela patrones y relaciones que las métricas individuales no pueden mostrar.",
+						"Esto crea una base clara para entender los cambios y centrarse en lo que realmente importa."
+					],
+					"dashboard": {
+						"title": "Tu índice de salud",
+						"actions": {
+							"reports": "Informes"
+						}
+					}
+				},
+				{
+					"title": "Un sistema. Una imagen clara",
+					"text": [
+						"Todos tus datos se recopilan y analizan como un todo — no como piezas desconectadas.",
+						"El contexto convierte los números en información útil, ayudándote a pasar de la confusión a la claridad."
+					],
+					"report": {
+						"title": "Informes",
+						"chartTitle": "Tu índice de salud"
+					}
+				},
+				{
+					"title": "Estructura antes que información",
+					"text": [
+						"En lugar de añadir más datos, nos enfocamos en cómo se organizan.",
+						"IK conecta tus señales de salud en una visión coherente — facilitando entender tendencias y progreso.",
+						"Esta estructura es la base de todo lo demás."
+					],
+					"info": {
+						"title": "Completa los detalles",
+						"cards": [
+							{
+								"title": "Alimentación",
+								"text": "1680 kcal"
+							},
+							{
+								"title": "Agua",
+								"text": "1.76 L"
+							},
+							{
+								"title": "Sueño",
+								"text": "8 h 30 min"
+							}
+						]
+					}
+				}
+			]
+		},
+		"healthIndex": {
+			"title": "Índice de salud",
+			"description": [
+				"El Índice de Salud conecta tus datos en un solo sistema, facilitando el seguimiento de cambios y progreso.",
+				"Tu cuerpo funciona como un sistema. El índice refleja cómo todo interactúa — no solo métricas individuales.",
+				"La claridad proviene de la estructura. El índice muestra qué está cambiando y qué es lo más importante."
+			],
+			"cards": {
+				"chartTitle": "Tu índice de salud",
+				"goal": {
+					"important": "Importante"
+				},
+				"report": {
+					"label": "+3% en 1 semana"
+				}
+			}
+		},
+		"faq": {
+			"title": "FAQ",
+			"items": [
+				{
+					"question": "¿Qué es el Índice de Salud?",
+					"answer": "El Índice de Salud es una puntuación unificada que refleja tu estado general basado en múltiples señales y sus relaciones a lo largo del tiempo."
+				},
+				{
+					"question": "¿Cómo se calcula?",
+					"answer": "Se calcula analizando patrones, tendencias e interacciones entre tus datos de salud — no solo métricas individuales."
+				},
+				{
+					"question": "¿Necesito muchos datos para empezar?",
+					"answer": "No. Puedes comenzar con algunos datos, y el sistema será más preciso a medida que agregues más con el tiempo."
+				},
+				{
+					"question": "¿Esto es asesoramiento médico?",
+					"answer": "No. IK proporciona información y estructura para entender tu salud, pero no sustituye el consejo médico profesional."
+				},
+				{
+					"question": "¿Quién puede ver mis datos?",
+					"answer": "Solo tú. Tus datos son privados por defecto y nunca se comparten ni se venden."
+				}
+			]
+		},
+		"security": {
+			"title": "Tus datos de salud son privados por defecto",
+			"description": "Tus datos te pertenecen. Nunca vendemos, compartimos ni exponemos tu información personal de salud."
+		},
+		"getStarted": {
+			"title": "¿Listo para comenzar?",
+			"description": "Crea tu cuenta y empieza a ver tu salud como un sistema.",
+			"actions": {
+				"getStarted": "Comenzar"
+			}
+		}
+	},
+	"layout": {
+		"header": {
+			"nav": {
+				"home": "Inicio",
+				"problem": "El problema",
+				"features": "Funciones",
+				"healthIndex": "Índice de salud",
+				"faq": "FAQ",
+				"security": "Seguridad"
+			},
+			"actions": {
+				"tryFree": "Probar gratis",
+				"languages": "Idiomas",
+				"signIn": "Iniciar sesión"
+			}
+		},
+		"footer": {
+			"copyright": "©{year} IK. Todos los derechos reservados."
+		}
+	},
+	"user": {
+		"firstName": "Carlos",
+		"lastName": "Navarro",
+		"welcome": "Bienvenido,",
+		"healthIndexLabel": "+3% en 1 semana",
+		"goalTitle": "Mejorar el corazón",
+		"reportTitle": "Sistema nervioso",
+		"reportLabel": "+3% en 1 semana",
+		"infoCards": [
+			{
+				"title": "Alimentación",
+				"text": "1680 kcal"
+			},
+			{
+				"title": "Agua",
+				"text": "1.76 L"
+			},
+			{
+				"title": "Sueño",
+				"text": "8 h 30 min"
+			}
+		]
+	},
+	"metadata": {
+		"title": "IK — Plataforma de salud con IA",
+		"description": "Plataforma impulsada por IA para el seguimiento de la salud y obtener insights claros y accionables",
+		"openGraph": {
+			"description": "Convierte tus datos de salud en insights claros y estructurados impulsados por IA"
+		}
+	}
+}

@@ -1,0 +1,185 @@
+{
+	"sections": {
+		"main": {
+			"title": "Mehr Klarheit für Ihre Gesundheit",
+			"description": "Sieh deine Gesundheit als ein verbundenes System — nicht als Sammlung verstreuter Kennzahlen.",
+			"actions": {
+				"getStarted": "Loslegen"
+			}
+		},
+		"problems": {
+			"title": "Das Problem",
+			"items": [
+				{
+					"title": "Fragmentierung",
+					"content": "Gesundheitsdaten sind über Apps und Geräte verteilt, ohne einen Ort, um das Gesamtbild zu verstehen."
+				},
+				{
+					"title": "Fehlender Kontext",
+					"content": "Einzelne Kennzahlen zeigen nicht, wie dein Körper tatsächlich funktioniert. Muster und Zusammenhänge bleiben verborgen."
+				},
+				{
+					"title": "Unklare Entscheidungen",
+					"content": "Ohne Struktur ist es schwer zu erkennen, was wichtig ist, was sich verändert oder was als Nächstes zu tun ist."
+				}
+			]
+		},
+		"features": {
+			"items": [
+				{
+					"title": "Ein strukturiertes System zum Verständnis der Gesundheit",
+					"text": [
+						"IK bringt deine Gesundheitssignale in ein verbundenes System, anstatt sie als isolierte Eingaben zu behandeln.",
+						"Durch die Analyse der Daten im Kontext werden Muster und Zusammenhänge sichtbar, die einzelne Kennzahlen nicht zeigen können.",
+						"Das schafft eine klare Grundlage, um Veränderungen zu verstehen und sich auf das Wesentliche zu konzentrieren."
+					],
+					"dashboard": {
+						"title": "Dein Gesundheitsindex",
+						"actions": {
+							"reports": "Berichte"
+						}
+					}
+				},
+				{
+					"title": "Ein System. Ein klares Bild",
+					"text": [
+						"Alle deine Daten werden als Ganzes gesammelt und analysiert — nicht als getrennte Teile.",
+						"Kontext verwandelt rohe Zahlen in Erkenntnisse und hilft dir, von Verwirrung zu Klarheit zu gelangen."
+					],
+					"report": {
+						"title": "Berichte",
+						"chartTitle": "Dein Gesundheitsindex"
+					}
+				},
+				{
+					"title": "Struktur vor Erkenntnis",
+					"text": [
+						"Anstatt mehr Daten hinzuzufügen, konzentrieren wir uns darauf, wie sie organisiert sind.",
+						"IK verbindet deine Gesundheitssignale zu einer kohärenten Gesamtansicht — wodurch Trends und Fortschritte leichter verständlich werden.",
+						"Diese Struktur ist die Grundlage für alles Weitere."
+					],
+					"info": {
+						"title": "Details ausfüllen",
+						"cards": [
+							{
+								"title": "Ernährung",
+								"text": "1680 kcal"
+							},
+							{
+								"title": "Wasser",
+								"text": "1,76 L"
+							},
+							{
+								"title": "Schlaf",
+								"text": "8 Std. 30 Min."
+							}
+						]
+					}
+				}
+			]
+		},
+		"healthIndex": {
+			"title": "Gesundheitsindex",
+			"description": [
+				"Der Gesundheitsindex verbindet deine Daten zu einem System und erleichtert es, Veränderungen und Fortschritte zu verfolgen.",
+				"Dein Körper funktioniert als System. Der Index zeigt, wie alles zusammenwirkt — nicht nur einzelne Kennzahlen.",
+				"Klarheit entsteht durch Struktur. Der Index zeigt, was sich verändert und was am wichtigsten ist."
+			],
+			"cards": {
+				"chartTitle": "Dein Gesundheitsindex",
+				"goal": {
+					"important": "Wichtig"
+				},
+				"report": {
+					"label": "+3 % in 1 Woche"
+				}
+			}
+		},
+		"faq": {
+			"title": "FAQ",
+			"items": [
+				{
+					"question": "Was ist der Gesundheitsindex?",
+					"answer": "Der Gesundheitsindex ist ein einheitlicher Wert, der deine allgemeine Gesundheit auf Basis mehrerer Signale und deren Beziehungen im Zeitverlauf widerspiegelt."
+				},
+				{
+					"question": "Wie wird er berechnet?",
+					"answer": "Er wird durch die Analyse von Mustern, Trends und Wechselwirkungen zwischen deinen Gesundheitsdaten berechnet — nicht nur anhand einzelner Kennzahlen."
+				},
+				{
+					"question": "Brauche ich viele Daten, um zu starten?",
+					"answer": "Nein. Du kannst mit wenigen Eingaben beginnen, und das System wird mit der Zeit und mehr Daten immer genauer."
+				},
+				{
+					"question": "Ist das medizinischer Rat?",
+					"answer": "Nein. IK bietet Einblicke und Struktur zum Verständnis deiner Gesundheit, ersetzt jedoch keine professionelle medizinische Beratung."
+				},
+				{
+					"question": "Wer kann meine Daten sehen?",
+					"answer": "Nur du. Deine Daten sind standardmäßig privat und werden weder geteilt noch verkauft."
+				}
+			]
+		},
+		"security": {
+			"title": "Deine Gesundheitsdaten sind standardmäßig privat",
+			"description": "Deine Daten gehören dir. Wir verkaufen, teilen oder offenbaren deine persönlichen Gesundheitsinformationen nicht."
+		},
+		"getStarted": {
+			"title": "Bereit loszulegen?",
+			"description": "Erstelle dein Konto und beginne, deine Gesundheit als System zu sehen.",
+			"actions": {
+				"getStarted": "Loslegen"
+			}
+		}
+	},
+	"layout": {
+		"header": {
+			"nav": {
+				"home": "Startseite",
+				"problem": "Das Problem",
+				"features": "Funktionen",
+				"healthIndex": "Gesundheitsindex",
+				"faq": "FAQ",
+				"security": "Sicherheit"
+			},
+			"actions": {
+				"tryFree": "Testen",
+				"languages": "Sprachen",
+				"signIn": "Anmelden"
+			}
+		},
+		"footer": {
+			"copyright": "©{year} IK. Alle Rechte vorbehalten."
+		}
+	},
+	"user": {
+		"firstName": "Max",
+		"lastName": "Becker",
+		"welcome": "Willkommen,",
+		"healthIndexLabel": "+3 % in 1 Woche",
+		"goalTitle": "Herz verbessern",
+		"reportTitle": "Nervensystem",
+		"reportLabel": "+3 % in 1 Woche",
+		"infoCards": [
+			{
+				"title": "Ernährung",
+				"text": "1680 kcal"
+			},
+			{
+				"title": "Wasser",
+				"text": "1,76 L"
+			},
+			{
+				"title": "Schlaf",
+				"text": "8 Std. 30 Min."
+			}
+		]
+	},
+	"metadata": {
+		"title": "IK — KI-Gesundheitsplattform",
+		"description": "KI-gestützte Plattform zur Gesundheitsüberwachung und für klare, umsetzbare Erkenntnisse",
+		"openGraph": {
+			"description": "Verwandle deine Gesundheitsdaten in klare, strukturierte, KI-gestützte Erkenntnisse"
+		}
+	}
+}
