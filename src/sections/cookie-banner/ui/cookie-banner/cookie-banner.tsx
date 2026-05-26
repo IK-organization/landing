@@ -1,0 +1,28 @@
+"use client";
+
+import { CookieIcon } from "lucide-react";
+import { useCookieBanner } from "../../modal/use-cookie-banner";
+import { Button } from "@/shared/ui/button/button";
+
+export const CookieBanner = () => {
+	const { isOpen, close } = useCookieBanner();
+
+	if (!isOpen) {
+		return null;
+	}
+
+	return (
+		<div className="fixed bottom-5 bg-white px-5 py-3 w-3xl rounded-2xl shadow-2xl left-1/2 -translate-x-1/2 flex items-center gap-4">
+			<CookieIcon className="text-primary size-9" />
+
+			<div className="flex-1">
+				<p className="font-bold text-base text-dark">We use cookies</p>
+				<p className="text-sm text-dark">
+					We use cookies to make the website work better and personalize your experience
+				</p>
+			</div>
+
+			<Button onClick={close}>OK</Button>
+		</div>
+	);
+};
