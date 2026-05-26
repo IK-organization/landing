@@ -130,6 +130,13 @@
 			"actions": {
 				"getStarted": "开始"
 			}
+		},
+		"cookieBanner": {
+			"title": "我们使用 Cookie",
+			"description": "我们使用 Cookie 来改善网站体验并为您提供个性化服务",
+			"actions": {
+				"ok": "好的"
+			}
 		}
 	},
 	"layout": {

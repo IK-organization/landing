@@ -3,9 +3,12 @@
 import { CookieIcon } from "lucide-react";
 import { useCookieBanner } from "../../modal/use-cookie-banner";
 import { Button } from "@/shared/ui/button/button";
+import { useTranslations } from "next-intl";
 
 export const CookieBanner = () => {
 	const { isOpen, close } = useCookieBanner();
+
+	const t = useTranslations();
 
 	if (!isOpen) {
 		return null;
@@ -16,13 +19,11 @@ export const CookieBanner = () => {
 			<CookieIcon className="text-primary size-9" />
 
 			<div className="flex-1">
-				<p className="font-bold text-base text-dark">We use cookies</p>
-				<p className="text-sm text-dark">
-					We use cookies to make the website work better and personalize your experience
-				</p>
+				<p className="font-bold text-base text-dark">{t("sections.cookieBanner.title")}</p>
+				<p className="text-sm text-dark">{t("sections.cookieBanner.description")}</p>
 			</div>
 
-			<Button onClick={close}>OK</Button>
+			<Button onClick={close}>{t("sections.cookieBanner.actions.ok")}</Button>
 		</div>
 	);
 };

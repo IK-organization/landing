@@ -130,6 +130,13 @@
 			"actions": {
 				"getStarted": "Comenzar"
 			}
+		},
+		"cookieBanner": {
+			"title": "Usamos cookies",
+			"description": "Usamos cookies para mejorar el funcionamiento del sitio y personalizar tu experiencia",
+			"actions": {
+				"ok": "Aceptar"
+			}
 		}
 	},
 	"layout": {
