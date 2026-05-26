@@ -6,7 +6,7 @@ export const LANGUAGES: Language[] = [
 	{
 		title: "English",
 		code: "en",
-		icon: "🇬🇧",
+		icon: "🇺🇸",
 	},
 	{
 		title: "Español",

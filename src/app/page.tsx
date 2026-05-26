@@ -1,5 +1,6 @@
 import { Footer } from "@/layout/footer/footer";
 import { Header } from "@/layout/header/header";
+import { CookieBanner } from "@/sections/cookie-banner";
 import { FaqSection } from "@/sections/faq";
 import { FeaturesSection } from "@/sections/features";
 import { GetStartedSection } from "@/sections/get-started";
@@ -25,6 +26,8 @@ const Home = () => {
 			</div>
 
 			<Footer />
+
+			<CookieBanner />
 		</div>
 	);
 };

@@ -130,6 +130,13 @@
 			"actions": {
 				"getStarted": "Başla"
 			}
+		},
+		"cookieBanner": {
+			"title": "Çerez kullanıyoruz",
+			"description": "Web sitesinin daha iyi çalışması ve deneyiminizi kişiselleştirmek için çerezler kullanıyoruz",
+			"actions": {
+				"ok": "Tamam"
+			}
 		}
 	},
 	"layout": {
