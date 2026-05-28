@@ -1,25 +1,24 @@
 "use client";
 
+import { useRef } from "react";
 import { SvgPathProps } from "@/shared/types/svg";
-import { motion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 
 export const ProcessorIcon = ({ pathId, pathColor, ...props }: SvgPathProps) => {
+	const svgRef = useRef<SVGSVGElement>(null);
+	const isInView = useInView(svgRef, { once: true });
+
 	const sharedProps = {
 		stroke: `url(#${pathId})`,
 		strokeWidth: 18,
 		initial: {
 			pathLength: 0,
 		},
-		whileInView: {
-			pathLength: 1,
-		},
+		animate: isInView ? { pathLength: 1 } : { pathLength: 0 },
 		transition: {
 			duration: 0.2,
 			repeatType: "reverse",
 			ease: "easeInOut",
-		},
-		viewport: {
-			once: true,
 		},
 	} as const;
 
@@ -48,7 +47,7 @@ export const ProcessorIcon = ({ pathId, pathColor, ...props }: SvgPathProps) => 
 	} as const;
 
 	return (
-		<svg {...props} opacity="0.075" viewBox="0 0 818 699" fill="none">
+		<svg ref={svgRef} {...props} opacity="0.075" viewBox="0 0 818 699" fill="none">
 			{/* core processor */}
 
 			<motion.path
