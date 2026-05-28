@@ -7,7 +7,10 @@ export const LanguagesSelectItem = (props: LanguagesSelectItemProps) => {
 
 	return (
 		<div
-			className={cn("flex h-14 w-full cursor-pointer items-center justify-between rounded-lg p-2", className)}
+			className={cn(
+				"flex h-14 w-full cursor-pointer items-center justify-between rounded-lg p-2 hover:bg-secondary-gradient",
+				className,
+			)}
 			{...rest}
 		>
 			<div className="flex items-center gap-2">
