@@ -27,54 +27,30 @@
 		"features": {
 			"items": [
 				{
+					"id": "dashboard",
 					"title": "Sağlığı anlamak için yapılandırılmış bir sistem",
 					"text": [
 						"IK, sağlık sinyallerinizi ayrı ayrı girdiler olarak ele almak yerine bağlantılı bir sistemde birleştirir.",
 						"Verileri bağlam içinde analiz ederek, tekil metriklerin gösteremediği kalıpları ve ilişkileri ortaya çıkarır.",
 						"Bu, değişimi anlamak ve gerçekten önemli olan şeylere odaklanmak için net bir temel oluşturur."
-					],
-					"dashboard": {
-						"title": "Sağlık indeksiniz",
-						"actions": {
-							"reports": "Raporlar"
-						}
-					}
+					]
 				},
 				{
+					"id": "report",
 					"title": "Tek sistem. Tek net resim",
 					"text": [
 						"Tüm verileriniz parçalar halinde değil, bir bütün olarak toplanır ve analiz edilir.",
 						"Bağlam, ham sayıları içgörüye dönüştürerek sizi karmaşadan netliğe taşır."
-					],
-					"report": {
-						"title": "Raporlar",
-						"chartTitle": "Sağlık indeksiniz"
-					}
+					]
 				},
 				{
+					"id": "info",
 					"title": "İçgörüden önce yapı",
 					"text": [
 						"Daha fazla veri eklemek yerine, verinin nasıl organize edildiğine odaklanıyoruz.",
 						"IK, sağlık sinyallerinizi tutarlı bir görünümde birleştirir — trendleri ve ilerlemeyi anlamayı kolaylaştırır.",
 						"Bu yapı, her şeyin temelidir."
-					],
-					"info": {
-						"title": "Detayları girin",
-						"cards": [
-							{
-								"title": "Beslenme",
-								"text": "1680 kcal"
-							},
-							{
-								"title": "Su",
-								"text": "1.76 L"
-							},
-							{
-								"title": "Uyku",
-								"text": "8 sa 30 dk"
-							}
-						]
-					}
+					]
 				}
 			]
 		},

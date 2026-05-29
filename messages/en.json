@@ -27,54 +27,30 @@
 		"features": {
 			"items": [
 				{
+					"id": "dashboard",
 					"title": "A structured system for understanding health",
 					"text": [
 						"IK brings your health signals into one connected system instead of treating them as isolated inputs.",
 						"By analyzing data in context, it reveals patterns and relationships that single metrics can’t show.",
 						"This creates a clear foundation to understand change and focus on what actually matters."
-					],
-					"dashboard": {
-						"title": "Your health index",
-						"actions": {
-							"reports": "Reports"
-						}
-					}
+					]
 				},
 				{
+					"id": "report",
 					"title": "One system. One clear picture",
 					"text": [
 						"All your data is collected and analyzed as a whole — not as disconnected pieces.",
 						"Context turns raw numbers into insight, helping you move from confusion to clarity."
-					],
-					"report": {
-						"title": "Reports",
-						"chartTitle": "Your health index"
-					}
+					]
 				},
 				{
+					"id": "info",
 					"title": "Structure before insight",
 					"text": [
 						"Instead of adding more data, we focus on how it’s organized.",
 						"IK connects your health signals into a single, coherent view — making trends and progress easier to understand.",
 						"This structure is the foundation for everything else."
-					],
-					"info": {
-						"title": "Fill in details",
-						"cards": [
-							{
-								"title": "Food",
-								"text": "1680kcal"
-							},
-							{
-								"title": "Water",
-								"text": "1.76L"
-							},
-							{
-								"title": "Sleep",
-								"text": "8h 30m"
-							}
-						]
-					}
+					]
 				}
 			]
 		},
