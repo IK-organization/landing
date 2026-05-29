@@ -4,8 +4,12 @@ import { cn } from "@/styles/classname";
 import { FeatureItemProps } from "./feature-item.props";
 import { ProcessorIcon } from "@/shared/ui/icons/processor-icon";
 import { LightPrimary } from "@/shared/ui/icons/light-primary";
+import Image from "next/image";
+import { useLocale } from "next-intl";
 
-export const FeatureItem = ({ title, text, content: Content, reverse }: FeatureItemProps) => {
+export const FeatureItem = ({ title, text, id, reverse }: FeatureItemProps) => {
+	const locale = useLocale();
+
 	return (
 		<div
 			className={cn("flex flex-col items-center gap-8", "lg:flex-row lg:gap-16", {
@@ -27,18 +31,14 @@ export const FeatureItem = ({ title, text, content: Content, reverse }: FeatureI
 			</div>
 
 			<div className={cn("relative w-full flex justify-center", "lg:flex-1")}>
-				<div
-					className={cn(
-						"w-36 p-2 bg-secondary-gradient rounded-xl",
-						"xs:w-52",
-						"lg:w-56",
-						"xl:w-96 xl:p-4 xl:rounded-3xl",
-					)}
-				>
-					<div className={cn("w-full rounded-lg overflow-hidden", "xl:rounded-2xl")}>
-						<Content />
-					</div>
-				</div>
+				<Image
+					src={`/features/${id}/${id}-${locale}.png`}
+					alt={title}
+					width={0}
+					height={0}
+					sizes="(min-width: 1280px) 448px, (min-width: 1024px) 256px, (min-width: 480px) 240px, 160px"
+					className={cn("w-40 h-auto", "xs:w-60", "lg:w-64", "xl:w-md")}
+				/>
 
 				<ProcessorIcon
 					className={cn("-z-1 top-2 w-54 absolute", "xs:w-84", "sm:w-md", "xl:w-164")}

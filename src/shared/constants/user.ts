@@ -2,12 +2,6 @@ import { formatMonth, subMonths } from "@/shared/utils/date.utils";
 import { IterationItem } from "../types/chart";
 import { AppleIcon, BedDoubleIcon, GlassWaterIcon } from "lucide-react";
 
-export const USER = {
-	firstName: "user.firstName",
-	lastName: "user.lastName",
-	icon: "😊",
-};
-
 export const HEALTH_INDEX = 96 as const;
 
 export const HEALTH_INDEX_LABEL = {
@@ -27,29 +21,6 @@ export const HEALTH_INDEX_ITERATIONS: IterationItem[] = [
 	{
 		period: formatMonth(new Date()),
 		value: 96,
-	},
-];
-
-export const REPORT_DATES = {
-	to: new Date(),
-	from: subMonths(new Date(), HEALTH_INDEX_ITERATIONS.length - 1),
-};
-
-export const INFO_CARDS = [
-	{
-		title: "user.infoCards.0.title",
-		text: "user.infoCards.0.text",
-		icon: AppleIcon,
-	},
-	{
-		title: "user.infoCards.1.title",
-		text: "user.infoCards.1.text",
-		icon: GlassWaterIcon,
-	},
-	{
-		title: "user.infoCards.2.title",
-		text: "user.infoCards.2.text",
-		icon: BedDoubleIcon,
 	},
 ];
 

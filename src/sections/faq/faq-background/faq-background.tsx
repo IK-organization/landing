@@ -1,11 +1,16 @@
 "use client";
 
+import { useRef } from "react";
 import { cn } from "@/styles/classname";
-import { motion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 
 export const FaqBackground = () => {
+	const svgRef = useRef<SVGSVGElement>(null);
+	const isInView = useInView(svgRef, { once: true });
+
 	return (
 		<svg
+			ref={svgRef}
 			className={cn("absolute top-8 left-0 w-full -z-1 opacity-50 hidden h-auto", "xs:block")}
 			width="1440"
 			height="454"
@@ -20,16 +25,11 @@ export const FaqBackground = () => {
 				initial={{
 					fillOpacity: 0,
 				}}
-				whileInView={{
-					fillOpacity: 0.4,
-				}}
+				animate={isInView ? { fillOpacity: 0.4 } : { fillOpacity: 0 }}
 				transition={{
 					duration: 2,
 					repeatType: "reverse",
 					ease: "easeInOut",
-				}}
-				viewport={{
-					once: true,
 				}}
 			/>
 

@@ -27,54 +27,30 @@
 		"features": {
 			"items": [
 				{
+					"id": "dashboard",
 					"title": "Ein strukturiertes System zum Verständnis der Gesundheit",
 					"text": [
 						"IK bringt deine Gesundheitssignale in ein verbundenes System, anstatt sie als isolierte Eingaben zu behandeln.",
 						"Durch die Analyse der Daten im Kontext werden Muster und Zusammenhänge sichtbar, die einzelne Kennzahlen nicht zeigen können.",
 						"Das schafft eine klare Grundlage, um Veränderungen zu verstehen und sich auf das Wesentliche zu konzentrieren."
-					],
-					"dashboard": {
-						"title": "Dein Gesundheitsindex",
-						"actions": {
-							"reports": "Berichte"
-						}
-					}
+					]
 				},
 				{
+					"id": "report",
 					"title": "Ein System. Ein klares Bild",
 					"text": [
 						"Alle deine Daten werden als Ganzes gesammelt und analysiert — nicht als getrennte Teile.",
 						"Kontext verwandelt rohe Zahlen in Erkenntnisse und hilft dir, von Verwirrung zu Klarheit zu gelangen."
-					],
-					"report": {
-						"title": "Berichte",
-						"chartTitle": "Dein Gesundheitsindex"
-					}
+					]
 				},
 				{
+					"id": "info",
 					"title": "Struktur vor Erkenntnis",
 					"text": [
 						"Anstatt mehr Daten hinzuzufügen, konzentrieren wir uns darauf, wie sie organisiert sind.",
 						"IK verbindet deine Gesundheitssignale zu einer kohärenten Gesamtansicht — wodurch Trends und Fortschritte leichter verständlich werden.",
 						"Diese Struktur ist die Grundlage für alles Weitere."
-					],
-					"info": {
-						"title": "Details ausfüllen",
-						"cards": [
-							{
-								"title": "Ernährung",
-								"text": "1680 kcal"
-							},
-							{
-								"title": "Wasser",
-								"text": "1,76 L"
-							},
-							{
-								"title": "Schlaf",
-								"text": "8 Std. 30 Min."
-							}
-						]
-					}
+					]
 				}
 			]
 		},

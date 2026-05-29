@@ -27,54 +27,30 @@
 		"features": {
 			"items": [
 				{
+					"id": "dashboard",
 					"title": "Un sistema strutturato per comprendere la salute",
 					"text": [
 						"IK riunisce i tuoi segnali di salute in un sistema connesso invece di trattarli come input isolati.",
 						"Analizzando i dati nel contesto, rivela schemi e relazioni che le singole metriche non possono mostrare.",
 						"Questo crea una base chiara per comprendere i cambiamenti e concentrarsi su ciò che conta davvero."
-					],
-					"dashboard": {
-						"title": "Il tuo indice di salute",
-						"actions": {
-							"reports": "Report"
-						}
-					}
+					]
 				},
 				{
+					"id": "report",
 					"title": "Un sistema. Un quadro chiaro",
 					"text": [
 						"Tutti i tuoi dati vengono raccolti e analizzati nel loro insieme — non come parti scollegate.",
 						"Il contesto trasforma i numeri grezzi in informazioni utili, aiutandoti a passare dalla confusione alla chiarezza."
-					],
-					"report": {
-						"title": "Report",
-						"chartTitle": "Il tuo indice di salute"
-					}
+					]
 				},
 				{
+					"id": "info",
 					"title": "Struttura prima dell’analisi",
 					"text": [
 						"Invece di aggiungere più dati, ci concentriamo su come vengono organizzati.",
 						"IK collega i tuoi segnali di salute in una visione coerente — rendendo più facile comprendere tendenze e progressi.",
 						"Questa struttura è la base di tutto il resto."
-					],
-					"info": {
-						"title": "Inserisci i dettagli",
-						"cards": [
-							{
-								"title": "Alimentazione",
-								"text": "1680 kcal"
-							},
-							{
-								"title": "Acqua",
-								"text": "1,76 L"
-							},
-							{
-								"title": "Sonno",
-								"text": "8 h 30 min"
-							}
-						]
-					}
+					]
 				}
 			]
 		},
