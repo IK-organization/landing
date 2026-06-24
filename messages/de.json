@@ -107,6 +107,19 @@
 				"getStarted": "Loslegen"
 			}
 		},
+		"contactForm": {
+			"title": "Bereit für frühen Zugang?",
+			"fields": {
+				"firstName": "Name",
+				"lastName": "Nachname",
+				"optional": "Optional",
+				"email": "E-Mail"
+			},
+			"actions": {
+				"submit": "Absenden",
+				"submitted": "Erfolgreich gesendet"
+			}
+		},
 		"cookieBanner": {
 			"title": "Wir verwenden Cookies",
 			"description": "Wir verwenden Cookies, um die Website zu verbessern und Ihr Erlebnis zu personalisieren",

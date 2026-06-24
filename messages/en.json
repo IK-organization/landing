@@ -107,6 +107,19 @@
 				"getStarted": "Get started"
 			}
 		},
+		"contactForm": {
+			"title": "Ready to get early access?",
+			"fields": {
+				"firstName": "Name",
+				"lastName": "Last name",
+				"optional": "Optional",
+				"email": "Email"
+			},
+			"actions": {
+				"submit": "Submit",
+				"submitted": "Sent successfully"
+			}
+		},
 		"cookieBanner": {
 			"title": "We use cookies",
 			"description": "We use cookies to make the website work better and personalize your experience",
