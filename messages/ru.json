@@ -107,6 +107,19 @@
 				"getStarted": "Начать"
 			}
 		},
+		"contactForm": {
+			"title": "Готовы получить ранний доступ?",
+			"fields": {
+				"firstName": "Имя",
+				"lastName": "Фамилия",
+				"optional": "Необязательно",
+				"email": "Email"
+			},
+			"actions": {
+				"submit": "Отправить",
+				"submitted": "Успешно отправлено"
+			}
+		},
 		"cookieBanner": {
 			"title": "Мы используем cookies",
 			"description": "Мы используем cookies, чтобы сайт работал лучше и чтобы персонализировать ваш опыт",

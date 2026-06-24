@@ -1,9 +1,9 @@
 import { Footer } from "@/layout/footer/footer";
 import { Header } from "@/layout/header/header";
+import { ContactFormSection } from "@/sections/contact-form";
 import { CookieBanner } from "@/sections/cookie-banner";
 import { FaqSection } from "@/sections/faq";
 import { FeaturesSection } from "@/sections/features";
-import { GetStartedSection } from "@/sections/get-started";
 import { HealthIndexSection } from "@/sections/health-index";
 import { MainSection } from "@/sections/main";
 import { ProblemsSection } from "@/sections/problems";
@@ -22,7 +22,10 @@ const Home = () => {
 				<HealthIndexSection />
 				<FaqSection />
 				<SecuritySection />
-				<GetStartedSection />
+
+				<ContactFormSection />
+
+				{/* <GetStartedSection /> */}
 			</div>
 
 			<Footer />

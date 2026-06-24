@@ -107,6 +107,19 @@
 				"getStarted": "始める"
 			}
 		},
+		"contactForm": {
+			"title": "早期アクセスを取得する準備はできましたか？",
+			"fields": {
+				"firstName": "名前",
+				"lastName": "姓",
+				"optional": "任意",
+				"email": "メール"
+			},
+			"actions": {
+				"submit": "送信",
+				"submitted": "送信しました"
+			}
+		},
 		"cookieBanner": {
 			"title": "Cookieを使用しています",
 			"description": "ウェブサイトの改善とお客様の体験をパーソナライズするためにCookieを使用しています",

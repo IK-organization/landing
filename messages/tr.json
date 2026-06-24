@@ -107,6 +107,19 @@
 				"getStarted": "Başla"
 			}
 		},
+		"contactForm": {
+			"title": "Erken erişim almaya hazır mısınız?",
+			"fields": {
+				"firstName": "Ad",
+				"lastName": "Soyad",
+				"optional": "İsteğe bağlı",
+				"email": "E-posta"
+			},
+			"actions": {
+				"submit": "Gönder",
+				"submitted": "Başarıyla gönderildi"
+			}
+		},
 		"cookieBanner": {
 			"title": "Çerez kullanıyoruz",
 			"description": "Web sitesinin daha iyi çalışması ve deneyiminizi kişiselleştirmek için çerezler kullanıyoruz",

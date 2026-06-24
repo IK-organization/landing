@@ -107,6 +107,19 @@
 				"getStarted": "开始"
 			}
 		},
+		"contactForm": {
+			"title": "准备好获得抢先体验了吗？",
+			"fields": {
+				"firstName": "名字",
+				"lastName": "姓氏",
+				"optional": "可选",
+				"email": "电子邮件"
+			},
+			"actions": {
+				"submit": "提交",
+				"submitted": "发送成功"
+			}
+		},
 		"cookieBanner": {
 			"title": "我们使用 Cookie",
 			"description": "我们使用 Cookie 来改善网站体验并为您提供个性化服务",

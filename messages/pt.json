@@ -107,6 +107,19 @@
 				"getStarted": "Começar"
 			}
 		},
+		"contactForm": {
+			"title": "Pronto para obter acesso antecipado?",
+			"fields": {
+				"firstName": "Nome",
+				"lastName": "Sobrenome",
+				"optional": "Opcional",
+				"email": "E-mail"
+			},
+			"actions": {
+				"submit": "Enviar",
+				"submitted": "Enviado com sucesso"
+			}
+		},
 		"cookieBanner": {
 			"title": "Usamos cookies",
 			"description": "Usamos cookies para melhorar o funcionamento do site e personalizar sua experiência",
