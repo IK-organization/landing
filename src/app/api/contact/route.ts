@@ -9,6 +9,15 @@ export const POST = async (request: Request) => {
 		return NextResponse.json({ error: "Invalid contact payload." }, { status: 400 });
 	}
 
+	const properties: Record<string, string> = {
+		email: body.email,
+		firstname: body.firstName,
+	};
+
+	if (body.lastName) {
+		properties.lastname = body.lastName;
+	}
+
 	await fetch(HUBSPOT_CONTACTS_URL, {
 		method: "POST",
 		headers: {
@@ -16,11 +25,7 @@ export const POST = async (request: Request) => {
 			Authorization: `Bearer ${process.env.HUBSPOT_API_TOKEN}`,
 		},
 		body: JSON.stringify({
-			properties: {
-				email: body.email,
-				firstname: body.firstName,
-				...(body.lastName ? { lastname: body.lastName } : {}),
-			},
+			properties,
 		}),
 	}).catch((error) => {
 		console.log("HubSpot contact creation request failed.", error);
