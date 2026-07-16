@@ -1,8 +1,8 @@
 {
 	"sections": {
 		"main": {
-			"title": "Trasforma i dati della tua salute in chiarezza",
-			"description": "Vedi la tua salute come un sistema connesso — non come una raccolta di metriche sparse.",
+			"title": "Unisci le metriche sparse in un quadro chiaro",
+			"description": "Vedi la tua salute come un sistema unico, non come un insieme di metriche sparse.",
 			"actions": {
 				"getStarted": "Inizia"
 			}
@@ -12,15 +12,15 @@
 			"items": [
 				{
 					"title": "Frammentazione",
-					"content": "I dati sulla salute sono distribuiti tra app e dispositivi, senza un unico posto per comprendere il quadro completo."
+					"content": "I tuoi indicatori di salute sono sparsi in modo caotico in luoghi diversi, il che ti impedisce di guardare al tuo organismo nel suo insieme, di individuare le vere cause dei disturbi del tuo organismo e di costruire un percorso efficace verso la normalizzazione del suo funzionamento."
 				},
 				{
 					"title": "Mancanza di contesto",
-					"content": "Le singole metriche non mostrano come il tuo corpo funziona davvero. Schemi e relazioni restano nascosti."
+					"content": "Indicatori isolati e sparsi sulla tua salute non mostrano come funziona davvero il tuo organismo. Le relazioni tra gli elementi del sistema del tuo organismo restano nascoste e non permettono di individuare le vere cause dei disturbi."
 				},
 				{
-					"title": "Decisioni poco chiare",
-					"content": "Senza struttura, è difficile capire cosa conta, cosa sta cambiando o cosa fare dopo."
+					"title": "Diagnosi errata e percorso sbagliato verso la guarigione",
+					"content": "Senza comprendere e osservare i cambiamenti nell’intero organismo, la scelta della cura è quasi sempre errata."
 				}
 			]
 		},
@@ -31,7 +31,7 @@
 					"title": "Un sistema strutturato per comprendere la salute",
 					"text": [
 						"IK riunisce i tuoi segnali di salute in un sistema connesso invece di trattarli come input isolati.",
-						"Analizzando i dati nel contesto, rivela schemi e relazioni che le singole metriche non possono mostrare.",
+						"Analizzando i dati nel contesto, rivela le vulnerabilità di singoli organi e sistemi vitali — sia da soli sia nell’interazione con altri sistemi — che le singole metriche non possono mostrare.",
 						"Questo crea una base chiara per comprendere i cambiamenti e concentrarsi su ciò che conta davvero."
 					]
 				},
@@ -80,7 +80,7 @@
 				},
 				{
 					"question": "Come viene calcolato?",
-					"answer": "Viene calcolato analizzando schemi, tendenze e interazioni tra i tuoi dati di salute — non solo le singole metriche."
+					"answer": "Viene calcolato esclusivamente nel tempo, sulla base dell’analisi delle tendenze di come cambiano i tuoi dati di salute nell’intero spettro delle loro trasformazioni."
 				},
 				{
 					"question": "Ho bisogno di molti dati per iniziare?",

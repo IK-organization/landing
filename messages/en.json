@@ -1,8 +1,8 @@
 {
 	"sections": {
 		"main": {
-			"title": "Turn health data into clarity",
-			"description": "See your health as a connected system — not a collection of scattered metrics.",
+			"title": "Turn scattered metrics into one clear picture",
+			"description": "See your health as a single system, not a set of scattered metrics.",
 			"actions": {
 				"getStarted": "Get started"
 			}
@@ -12,15 +12,15 @@
 			"items": [
 				{
 					"title": "Fragmentation",
-					"content": "Health data is spread across apps and devices, with no single place to understand the full picture."
+					"content": "Your health metrics are chaotically scattered across different places, which prevents you from seeing your body as a whole, identifying the true causes of your body's ailments, and building an effective path toward normalizing how it functions."
 				},
 				{
 					"title": "Lack of context",
-					"content": "Individual metrics don’t show how your body actually works. Patterns and relationships remain hidden."
+					"content": "Separate, scattered metrics about your health don't show how your body actually works. The relationships between the elements of your body's system remain hidden and make it impossible to identify the true causes of illness."
 				},
 				{
-					"title": "Unclear decisions",
-					"content": "Without structure, it’s hard to know what matters, what’s changing, or what to do next."
+					"title": "Misdiagnosis and the wrong path to recovery",
+					"content": "Without understanding and seeing the changes across the whole body, the choice of treatment is almost always incorrect."
 				}
 			]
 		},
@@ -31,7 +31,7 @@
 					"title": "A structured system for understanding health",
 					"text": [
 						"IK brings your health signals into one connected system instead of treating them as isolated inputs.",
-						"By analyzing data in context, it reveals patterns and relationships that single metrics can’t show.",
+						"By analyzing data in context, it reveals the vulnerabilities of individual organs and life-support systems — both on their own and in interaction with other systems — which single metrics can’t show.",
 						"This creates a clear foundation to understand change and focus on what actually matters."
 					]
 				},
@@ -80,7 +80,7 @@
 				},
 				{
 					"question": "How is it calculated?",
-					"answer": "It’s calculated by analyzing patterns, trends, and interactions between your health data — not just individual metrics."
+					"answer": "It is calculated exclusively over time, based on analyzing the trends in how your health data changes across the full spectrum of its transformations."
 				},
 				{
 					"question": "Do I need a lot of data to start?",

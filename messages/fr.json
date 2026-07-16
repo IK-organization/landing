@@ -1,8 +1,8 @@
 {
 	"sections": {
 		"main": {
-			"title": "Donnez un peu d'éclat à votre santé",
-			"description": "Voyez votre santé comme un système connecté — et non comme un ensemble de métriques dispersées.",
+			"title": "Réunissez des métriques dispersées en une image claire",
+			"description": "Voyez votre santé comme un système unique, et non comme un ensemble de métriques dispersées.",
 			"actions": {
 				"getStarted": "Commencer"
 			}
@@ -12,15 +12,15 @@
 			"items": [
 				{
 					"title": "Fragmentation",
-					"content": "Les données de santé sont dispersées entre différentes applications et appareils, sans un endroit unique pour comprendre l’ensemble."
+					"content": "Vos indicateurs de santé sont dispersés de façon chaotique à différents endroits, ce qui vous empêche de voir votre organisme dans son ensemble, d’identifier les véritables causes des troubles de votre organisme et de construire un chemin efficace vers la normalisation de son fonctionnement."
 				},
 				{
 					"title": "Manque de contexte",
-					"content": "Les métriques individuelles ne montrent pas comment votre corps fonctionne réellement. Les schémas et relations restent cachés."
+					"content": "Des indicateurs isolés et dispersés sur votre santé ne montrent pas comment votre organisme fonctionne réellement. Les liens entre les éléments du système de votre organisme restent cachés et ne permettent pas d’identifier les véritables causes des maux."
 				},
 				{
-					"title": "Décisions peu claires",
-					"content": "Sans structure, il est difficile de savoir ce qui compte, ce qui change ou quoi faire ensuite."
+					"title": "Erreur de diagnostic et mauvaise voie de rétablissement",
+					"content": "Sans comprendre et observer les changements dans l’ensemble de l’organisme, le choix du traitement est presque toujours incorrect."
 				}
 			]
 		},
@@ -31,7 +31,7 @@
 					"title": "Un système structuré pour comprendre la santé",
 					"text": [
 						"IK rassemble vos signaux de santé dans un système connecté au lieu de les traiter comme des éléments isolés.",
-						"En analysant les données dans leur contexte, il révèle des schémas et des relations que des métriques individuelles ne peuvent pas montrer.",
+						"En analysant les données dans leur contexte, il révèle les vulnérabilités de certains organes et systèmes vitaux — aussi bien isolément qu’en interaction avec d’autres systèmes — que des métriques individuelles ne peuvent pas montrer.",
 						"Cela crée une base claire pour comprendre les changements et se concentrer sur ce qui compte vraiment."
 					]
 				},
@@ -80,7 +80,7 @@
 				},
 				{
 					"question": "Comment est-il calculé ?",
-					"answer": "Il est calculé en analysant les schémas, tendances et interactions entre vos données de santé — pas seulement des métriques individuelles."
+					"answer": "Il est calculé exclusivement dans la durée, à partir de l’analyse des tendances d’évolution de vos données de santé sur tout le spectre de leurs transformations."
 				},
 				{
 					"question": "Ai-je besoin de beaucoup de données pour commencer ?",

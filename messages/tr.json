@@ -1,8 +1,8 @@
 {
 	"sections": {
 		"main": {
-			"title": "Sağlık verilerinizi netliğe dönüştürün",
-			"description": "Sağlığınızı dağınık metrikler olarak değil, bağlantılı bir sistem olarak görün.",
+			"title": "Dağınık metrikleri tek bir net resimde birleştirin",
+			"description": "Sağlığınızı dağınık metriklerin toplamı olarak değil, tek bir sistem olarak görün.",
 			"actions": {
 				"getStarted": "Başla"
 			}
@@ -12,15 +12,15 @@
 			"items": [
 				{
 					"title": "Parçalanma",
-					"content": "Sağlık verileri farklı uygulamalar ve cihazlar arasında dağılmış durumda, tüm resmi anlamak için tek bir yer yok."
+					"content": "Sağlık göstergeleriniz farklı yerlere dağınık şekilde yayılmış durumda; bu da vücudunuza bir bütün olarak bakmanızı, organizmanızdaki rahatsızlıkların gerçek nedenlerini belirlemenizi ve işleyişini normale döndürecek etkili bir yol oluşturmanızı engelliyor."
 				},
 				{
 					"title": "Bağlam eksikliği",
-					"content": "Tekil metrikler vücudunuzun nasıl çalıştığını göstermez. Kalıplar ve ilişkiler gizli kalır."
+					"content": "Sağlığınıza dair ayrı ve dağınık göstergeler, vücudunuzun gerçekte nasıl çalıştığını göstermez. Organizmanızın sistem öğeleri arasındaki bağlantılar gizli kalır ve rahatsızlıkların gerçek nedenlerini belirlemeye izin vermez."
 				},
 				{
-					"title": "Belirsiz kararlar",
-					"content": "Yapı olmadan neyin önemli olduğunu, neyin değiştiğini veya sonraki adımın ne olması gerektiğini anlamak zordur."
+					"title": "Yanlış teşhis ve hatalı iyileşme yolu",
+					"content": "Tüm organizmadaki değişimleri anlamadan ve görmeden, tedavi yönteminin seçimi neredeyse her zaman hatalıdır."
 				}
 			]
 		},
@@ -31,7 +31,7 @@
 					"title": "Sağlığı anlamak için yapılandırılmış bir sistem",
 					"text": [
 						"IK, sağlık sinyallerinizi ayrı ayrı girdiler olarak ele almak yerine bağlantılı bir sistemde birleştirir.",
-						"Verileri bağlam içinde analiz ederek, tekil metriklerin gösteremediği kalıpları ve ilişkileri ortaya çıkarır.",
+						"Verileri bağlam içinde analiz ederek, tek tek organların ve yaşamsal sistemlerin — hem kendi başlarına hem de diğer sistemlerle etkileşim içinde — tekil metriklerin gösteremediği zayıf noktalarını ortaya çıkarır.",
 						"Bu, değişimi anlamak ve gerçekten önemli olan şeylere odaklanmak için net bir temel oluşturur."
 					]
 				},
@@ -80,7 +80,7 @@
 				},
 				{
 					"question": "Nasıl hesaplanır?",
-					"answer": "Sağlık verileriniz arasındaki kalıplar, trendler ve etkileşimler analiz edilerek hesaplanır — sadece tekil metriklere göre değil."
+					"answer": "Yalnızca zaman içinde, sağlık verilerinizin tüm dönüşüm ve değişim yelpazesindeki eğilimlerinin analizine dayanarak hesaplanır."
 				},
 				{
 					"question": "Başlamak için çok fazla veriye ihtiyacım var mı?",

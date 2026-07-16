@@ -1,8 +1,8 @@
 {
 	"sections": {
 		"main": {
-			"title": "Mehr Klarheit für Ihre Gesundheit",
-			"description": "Sieh deine Gesundheit als ein verbundenes System — nicht als Sammlung verstreuter Kennzahlen.",
+			"title": "Verstreute Kennzahlen zu einem Gesamtbild vereinen",
+			"description": "Sieh deine Gesundheit als ein einheitliches System, nicht als eine Ansammlung verstreuter Kennzahlen.",
 			"actions": {
 				"getStarted": "Loslegen"
 			}
@@ -12,15 +12,15 @@
 			"items": [
 				{
 					"title": "Fragmentierung",
-					"content": "Gesundheitsdaten sind über Apps und Geräte verteilt, ohne einen Ort, um das Gesamtbild zu verstehen."
+					"content": "Deine Gesundheitskennzahlen sind chaotisch über verschiedene Orte verteilt, was es dir unmöglich macht, deinen Körper als Ganzes zu betrachten, die wahren Ursachen der Beschwerden deines Organismus zu erkennen und einen wirksamen Weg zur Normalisierung seiner Funktionen zu gestalten."
 				},
 				{
 					"title": "Fehlender Kontext",
-					"content": "Einzelne Kennzahlen zeigen nicht, wie dein Körper tatsächlich funktioniert. Muster und Zusammenhänge bleiben verborgen."
+					"content": "Einzelne, verstreute Kennzahlen über deine Gesundheit zeigen nicht, wie dein Körper tatsächlich funktioniert. Die Zusammenhänge zwischen den Elementen deines Organismus bleiben verborgen und lassen die wahren Ursachen von Beschwerden nicht erkennen."
 				},
 				{
-					"title": "Unklare Entscheidungen",
-					"content": "Ohne Struktur ist es schwer zu erkennen, was wichtig ist, was sich verändert oder was als Nächstes zu tun ist."
+					"title": "Fehldiagnose und falscher Weg zur Genesung",
+					"content": "Ohne Verständnis und Blick auf die Veränderungen im gesamten Organismus ist die Wahl der Behandlung fast immer falsch."
 				}
 			]
 		},
@@ -31,7 +31,7 @@
 					"title": "Ein strukturiertes System zum Verständnis der Gesundheit",
 					"text": [
 						"IK bringt deine Gesundheitssignale in ein verbundenes System, anstatt sie als isolierte Eingaben zu behandeln.",
-						"Durch die Analyse der Daten im Kontext werden Muster und Zusammenhänge sichtbar, die einzelne Kennzahlen nicht zeigen können.",
+						"Durch die Analyse der Daten im Kontext deckt es die Schwachstellen einzelner Organe und lebenswichtiger Systeme auf — sowohl für sich allein als auch im Zusammenspiel mit anderen Systemen —, die einzelne Kennzahlen nicht zeigen können.",
 						"Das schafft eine klare Grundlage, um Veränderungen zu verstehen und sich auf das Wesentliche zu konzentrieren."
 					]
 				},
@@ -80,7 +80,7 @@
 				},
 				{
 					"question": "Wie wird er berechnet?",
-					"answer": "Er wird durch die Analyse von Mustern, Trends und Wechselwirkungen zwischen deinen Gesundheitsdaten berechnet — nicht nur anhand einzelner Kennzahlen."
+					"answer": "Er wird ausschließlich im Zeitverlauf berechnet, auf Basis der Analyse der Trends, wie sich deine Gesundheitsdaten über das gesamte Spektrum ihrer Veränderungen entwickeln."
 				},
 				{
 					"question": "Brauche ich viele Daten, um zu starten?",
