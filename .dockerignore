@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.gitignore
+.idea
+.DS_Store
+*.tsbuildinfo
+
+.env*
+
+Dockerfile
+.dockerignore
+README.md
