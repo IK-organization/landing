@@ -23,8 +23,6 @@ const Home = () => {
 				<FaqSection />
 				<SecuritySection />
 
-				{/* <ContactFormSection /> */}
-
 				<GetStartedSection />
 			</div>
 
