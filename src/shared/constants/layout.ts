@@ -1,26 +1,26 @@
 export const NAV_LINKS = [
 	{
 		labelKey: "home",
-		href: "#home",
+		href: "/#home",
 	},
 	{
 		labelKey: "problem",
-		href: "#problem",
+		href: "/#problem",
 	},
 	{
 		labelKey: "features",
-		href: "#features",
+		href: "/#features",
 	},
 	{
 		labelKey: "healthIndex",
-		href: "#health-index",
+		href: "/#health-index",
 	},
 	{
 		labelKey: "faq",
-		href: "#faq",
+		href: "/#faq",
 	},
 	{
 		labelKey: "security",
-		href: "#security",
+		href: "/#security",
 	},
 ];

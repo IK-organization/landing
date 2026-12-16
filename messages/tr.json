@@ -126,6 +126,64 @@
 			"actions": {
 				"ok": "Tamam"
 			}
+		},
+		"accountDeletion": {
+			"title": "The IK hesabınızı silin",
+			"appInfo": "Uygulama: The IK · Geliştirici: Oleksandr Poliarush",
+			"intro": "The IK hesabınızı ve hesabınıza bağlı verileri istediğiniz zaman silebilirsiniz. Bu sayfada silme talebinin nasıl yapılacağı, neleri sildiğimiz, neleri ve ne kadar süreyle saklayabileceğimiz açıklanmaktadır.",
+			"inApp": {
+				"title": "Seçenek 1: hesabınızı uygulamadan silin",
+				"steps": [
+					"The IK uygulamasını açın ve oturum açın.",
+					"Ayarlar sekmesini açın ve Hesabı Sil'e dokunun.",
+					"Onay ifadesini yazın, ardından e-posta adresinize gönderdiğimiz 6 haneli kodu girin."
+				],
+				"note": "Ardından hesabınız silinmek üzere planlanır ve oturumunuz kapatılır. Fikrinizi değiştirirseniz hesabınızı geri yüklemek için 30 gün içinde <link>{email}</link> adresinden bize ulaşın."
+			},
+			"web": {
+				"title": "Seçenek 2: bu sayfadan silme talebinde bulunun",
+				"description": "Uygulamayı kullanamıyorsanız The IK hesabınızın e-posta adresini girin. Herhangi bir şeyi silmeden önce talebi onaylamak için bu adresten sizinle iletişime geçeceğiz.",
+				"form": {
+					"label": "Hesabınızın e-posta adresi",
+					"placeholder": "siz@ornek.com",
+					"submit": "Silme talebinde bulun",
+					"success": "Talebiniz alındı. Onaylamak için <strong>{email}</strong> adresinden sizinle iletişime geçeceğiz.",
+					"errors": {
+						"invalidEmail": "Geçerli bir e-posta adresi girin.",
+						"generic": "Bir sorun oluştu. Lütfen daha sonra tekrar deneyin veya <link>{email}</link> adresine e-posta gönderin.",
+						"genericWithoutContact": "Bir sorun oluştu. Lütfen daha sonra tekrar deneyin."
+					}
+				}
+			},
+			"deleted": {
+				"title": "Neleri siliyoruz",
+				"description": "Hesabınız silindiğinde aşağıdakileri kalıcı olarak sileriz:",
+				"items": [
+					"Hesabınız ve profiliniz: ad, e-posta adresi, doğum tarihi, cinsiyet, profil fotoğrafı, oturum açma bilgileri ve ayarlar",
+					"Sağlık, biyometrik ve yaşam tarzı verileriniz: boy, kilo, tıbbi geçmiş, sağlık durumları, beslenme, su, uyku, adım ve antrenmanlar",
+					"Yapay zekâ sohbet konuşmalarınız, yapay zekâ yanıtlarına verdiğiniz puanlar ve yapay zekâ sohbet belleği",
+					"Sağlık endeksleriniz ve yapay zekâ tarafından oluşturulan öneriler (bildirdiğiniz öneriler dahil)"
+				]
+			},
+			"timing": {
+				"title": "Ne kadar sürer",
+				"description": "Silme işlemi onaylandıktan sonra verileriniz, hesabın geri yüklenebilmesi için 30 gün boyunca aktif sistemlerimizde kalır ve ardından kalıcı olarak silinir. Şifrelenmiş yedek kopyaların üzerine en fazla 7 gün içinde yazılır; bu nedenle tüm kopyalar, silme işleminin onaylanmasından en geç 37 gün sonra yok edilir."
+			},
+			"kept": {
+				"title": "Neleri saklayabiliriz",
+				"description": "Hesabınız silindikten sonra sınırlı miktarda veriyi saklayabiliriz:",
+				"items": [
+					"Faturalandırma kayıtları (abonelik durumu, faturalandırma tarihleri ve işlem tanımlayıcıları): vergi, muhasebe ve finansal kayıt tutma mevzuatının gerektirdiği süre boyunca. Ayrıca abonelik hizmeti sağlayıcımız RevenueCat'ten müşteri kaydınızı silmesini talep ederiz.",
+					"Ödeme bilgileri: Apple veya Google tarafından kendi saklama politikaları kapsamında işlenir ve saklanır. Kart bilgilerinizin tamamını hiçbir zaman almayız.",
+					"Güvenlik ve sunucu kayıtları: güvenlik izleme ve sorun teşhisi için sınırlı bir süre saklanır; bu kayıtlardaki kişisel veriler en aza indirilir.",
+					"Yasa gereği saklamamız gereken veya hukuki taleplerin tespiti, kullanılması ya da savunulması için gereken veriler: yalnızca gerekli olan en kısa süre boyunca."
+				]
+			},
+			"contact": {
+				"title": "Sorularınız mı var?",
+				"description": "Bize <link>{email}</link> adresinden e-posta gönderin.",
+				"privacyPolicy": "Gizlilik Politikamızı okuyun"
+			}
 		}
 	},
 	"layout": {
@@ -176,6 +234,10 @@
 		"description": "Sağlık takibi ve net, uygulanabilir içgörüler için yapay zekâ destekli platform",
 		"openGraph": {
 			"description": "Sağlık verilerinizi yapay zekâ ile net ve yapılandırılmış içgörülere dönüştürün"
+		},
+		"deleteAccount": {
+			"title": "The IK hesabınızı silin",
+			"description": "The IK hesabınızı ve verilerinizi nasıl silersiniz: uygulamada veya web üzerinden talep ederek; neler silinir, neler saklanır ve ne kadar süreyle."
 		}
 	}
 }

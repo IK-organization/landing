@@ -126,6 +126,64 @@
 			"actions": {
 				"ok": "OK"
 			}
+		},
+		"accountDeletion": {
+			"title": "Eliminar a sua conta The IK",
+			"appInfo": "App: The IK · Programador: Oleksandr Poliarush",
+			"intro": "Pode eliminar a sua conta The IK e os dados associados a qualquer momento. Esta página explica como pedir a eliminação, o que eliminamos, o que podemos conservar e durante quanto tempo.",
+			"inApp": {
+				"title": "Opção 1: eliminar a conta na app",
+				"steps": [
+					"Abra a app The IK e inicie sessão.",
+					"Abra o separador Definições e toque em Eliminar conta.",
+					"Escreva a frase de confirmação e, em seguida, introduza o código de 6 dígitos que enviamos para o seu email."
+				],
+				"note": "A sua conta fica então agendada para eliminação e a sessão é terminada. Se mudar de ideias, contacte-nos através de <link>{email}</link> no prazo de 30 dias para a restaurar."
+			},
+			"web": {
+				"title": "Opção 2: pedir a eliminação nesta página",
+				"description": "Se não conseguir usar a app, introduza o endereço de email da sua conta The IK. Vamos contactá-lo através desse endereço para confirmar o pedido antes de eliminar o que quer que seja.",
+				"form": {
+					"label": "Endereço de email da sua conta",
+					"placeholder": "voce@exemplo.com",
+					"submit": "Pedir eliminação",
+					"success": "Pedido recebido. Vamos contactá-lo através de <strong>{email}</strong> para o confirmar.",
+					"errors": {
+						"invalidEmail": "Introduza um endereço de email válido.",
+						"generic": "Ocorreu um erro. Tente novamente mais tarde ou envie-nos um email para <link>{email}</link>.",
+						"genericWithoutContact": "Ocorreu um erro. Tente novamente mais tarde."
+					}
+				}
+			},
+			"deleted": {
+				"title": "O que eliminamos",
+				"description": "Quando a sua conta é eliminada, eliminamos permanentemente:",
+				"items": [
+					"A sua conta e perfil: nome, endereço de email, data de nascimento, género, foto de perfil, credenciais de início de sessão e definições",
+					"Os seus dados de saúde, biométricos e de estilo de vida: altura, peso, historial médico, condições de saúde, alimentação, água, sono, passos e treinos",
+					"As suas conversas com o chat de IA, as suas avaliações das respostas da IA e a memória do chat de IA",
+					"Os seus índices de saúde e as recomendações geradas por IA, incluindo as que denunciou"
+				]
+			},
+			"timing": {
+				"title": "Quanto tempo demora",
+				"description": "Depois de a eliminação ser confirmada, os seus dados permanecem nos nossos sistemas ativos durante 30 dias para que a conta possa ser restaurada e, depois, são eliminados permanentemente. As cópias de segurança encriptadas são substituídas no prazo máximo de mais 7 dias, pelo que todas as cópias são destruídas, no máximo, 37 dias após a confirmação da eliminação."
+			},
+			"kept": {
+				"title": "O que podemos conservar",
+				"description": "Após a eliminação da sua conta, podemos conservar uma quantidade limitada de dados:",
+				"items": [
+					"Registos de faturação (estado da subscrição, datas de faturação e identificadores de transação): durante o tempo exigido pelas leis fiscais, contabilísticas e de conservação de registos financeiros. Pedimos também à RevenueCat, o nosso fornecedor de gestão de subscrições, que elimine o seu registo de cliente.",
+					"Dados de pagamento: tratados e armazenados pela Apple ou pela Google de acordo com as respetivas políticas de conservação. Nunca recebemos os dados completos do seu cartão.",
+					"Registos de segurança e do servidor: conservados durante um período limitado para monitorização da segurança e diagnóstico, com o mínimo de dados pessoais.",
+					"Dados que temos de conservar por lei ou para declarar, exercer ou defender direitos num processo judicial: apenas durante o tempo mínimo necessário."
+				]
+			},
+			"contact": {
+				"title": "Tem dúvidas?",
+				"description": "Envie-nos um email para <link>{email}</link>.",
+				"privacyPolicy": "Leia a nossa Política de Privacidade"
+			}
 		}
 	},
 	"layout": {
@@ -176,6 +234,10 @@
 		"description": "Plataforma com IA para monitoramento da saúde e geração de insights claros e acionáveis",
 		"openGraph": {
 			"description": "Transforme seus dados de saúde em insights claros e estruturados com o poder da IA"
+		},
+		"deleteAccount": {
+			"title": "Eliminar a sua conta The IK",
+			"description": "Como eliminar a sua conta e os seus dados The IK: na app ou através de um pedido na web, o que é eliminado, o que é conservado e durante quanto tempo."
 		}
 	}
 }

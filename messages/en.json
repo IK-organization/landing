@@ -126,6 +126,64 @@
 			"actions": {
 				"ok": "OK"
 			}
+		},
+		"accountDeletion": {
+			"title": "Delete your The IK account",
+			"appInfo": "App: The IK · Developer: Oleksandr Poliarush",
+			"intro": "You can delete your The IK account and the data linked to it at any time. This page explains how to request deletion, what we delete, what we may keep and for how long.",
+			"inApp": {
+				"title": "Option 1: delete your account in the app",
+				"steps": [
+					"Open The IK app and sign in.",
+					"Open the Settings tab and tap Delete account.",
+					"Type the confirmation phrase, then enter the 6-digit code we send to your email."
+				],
+				"note": "Your account is then scheduled for deletion and you are signed out. If you change your mind, contact us at <link>{email}</link> within 30 days to restore it."
+			},
+			"web": {
+				"title": "Option 2: request deletion on this page",
+				"description": "If you can't use the app, enter the email address of your The IK account. We will contact you at that address to confirm the request before deleting anything.",
+				"form": {
+					"label": "Email address of your account",
+					"placeholder": "you@example.com",
+					"submit": "Request deletion",
+					"success": "Request received. We'll contact you at <strong>{email}</strong> to confirm.",
+					"errors": {
+						"invalidEmail": "Enter a valid email address.",
+						"generic": "Something went wrong. Please try again later or email us at <link>{email}</link>.",
+						"genericWithoutContact": "Something went wrong. Please try again later."
+					}
+				}
+			},
+			"deleted": {
+				"title": "What we delete",
+				"description": "When your account is deleted, we permanently delete:",
+				"items": [
+					"Your account and profile: name, email address, date of birth, gender, profile photo, sign-in credentials and settings",
+					"Your health, biometric and lifestyle data: height, weight, medical history, health conditions, food, water, sleep, steps and workouts",
+					"Your AI chat conversations, your ratings of AI responses and AI chat memory",
+					"Your health indices and AI-generated recommendations, including recommendations you reported"
+				]
+			},
+			"timing": {
+				"title": "How long it takes",
+				"description": "After the deletion is confirmed, your data stays in our active systems for 30 days so that the account can be restored, and is then permanently deleted. Encrypted backup copies are overwritten within up to 7 more days, so all copies are destroyed no later than 37 days after the deletion is confirmed."
+			},
+			"kept": {
+				"title": "What we may keep",
+				"description": "We may keep a limited amount of data after your account is deleted:",
+				"items": [
+					"Billing records (subscription status, billing dates and transaction identifiers): for as long as tax, accounting and financial record-keeping laws require. We also ask RevenueCat, our subscription service provider, to delete your customer record.",
+					"Payment details: processed and stored by Apple or Google under their own retention policies. We never receive your full card details.",
+					"Security and server logs: kept for a limited period for security monitoring and diagnostics, with personal data kept to a minimum.",
+					"Data we must keep by law or to establish, exercise or defend legal claims: only for the minimum time required."
+				]
+			},
+			"contact": {
+				"title": "Questions?",
+				"description": "Email us at <link>{email}</link>.",
+				"privacyPolicy": "Read our Privacy Policy"
+			}
 		}
 	},
 	"layout": {
@@ -176,6 +234,10 @@
 		"description": "AI-powered platform for health tracking and clear, actionable insights",
 		"openGraph": {
 			"description": "Turn your health data into clear, structured insights powered by AI"
+		},
+		"deleteAccount": {
+			"title": "Delete your The IK account",
+			"description": "How to delete your The IK account and data: in the app or by request on the web, what is deleted, what is kept and for how long."
 		}
 	}
 }

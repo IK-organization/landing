@@ -126,6 +126,64 @@
 			"actions": {
 				"ok": "OK"
 			}
+		},
+		"accountDeletion": {
+			"title": "Lösche dein The IK-Konto",
+			"appInfo": "App: The IK · Entwickler: Oleksandr Poliarush",
+			"intro": "Du kannst dein The IK-Konto und die damit verbundenen Daten jederzeit löschen. Auf dieser Seite erfährst du, wie du die Löschung beantragst, was wir löschen, was wir aufbewahren dürfen und wie lange.",
+			"inApp": {
+				"title": "Option 1: Konto in der App löschen",
+				"steps": [
+					"Öffne die App The IK und melde dich an.",
+					"Öffne den Tab Einstellungen und tippe auf Konto löschen.",
+					"Gib die Bestätigungsphrase ein und dann den 6-stelligen Code, den wir dir per E-Mail senden."
+				],
+				"note": "Dein Konto wird dann zur Löschung vorgemerkt und du wirst abgemeldet. Falls du es dir anders überlegst, schreib uns innerhalb von 30 Tagen an <link>{email}</link>, um es wiederherzustellen."
+			},
+			"web": {
+				"title": "Option 2: Löschung auf dieser Seite beantragen",
+				"description": "Wenn du die App nicht nutzen kannst, gib die E-Mail-Adresse deines The IK-Kontos ein. Wir kontaktieren dich unter dieser Adresse, um die Anfrage zu bestätigen, bevor wir etwas löschen.",
+				"form": {
+					"label": "E-Mail-Adresse deines Kontos",
+					"placeholder": "du@beispiel.de",
+					"submit": "Löschung beantragen",
+					"success": "Anfrage erhalten. Wir kontaktieren dich unter <strong>{email}</strong>, um sie zu bestätigen.",
+					"errors": {
+						"invalidEmail": "Gib eine gültige E-Mail-Adresse ein.",
+						"generic": "Etwas ist schiefgelaufen. Bitte versuche es später erneut oder schreib uns an <link>{email}</link>.",
+						"genericWithoutContact": "Etwas ist schiefgelaufen. Bitte versuche es später erneut."
+					}
+				}
+			},
+			"deleted": {
+				"title": "Was wir löschen",
+				"description": "Wenn dein Konto gelöscht wird, löschen wir dauerhaft:",
+				"items": [
+					"Dein Konto und Profil: Name, E-Mail-Adresse, Geburtsdatum, Geschlecht, Profilfoto, Anmeldedaten und Einstellungen",
+					"Deine Gesundheits-, biometrischen und Lebensstildaten: Größe, Gewicht, Krankengeschichte, Erkrankungen, Ernährung, Wasser, Schlaf, Schritte und Trainings",
+					"Deine KI-Chatverläufe, deine Bewertungen von KI-Antworten und das KI-Chat-Gedächtnis",
+					"Deine Gesundheitsindizes und KI-generierten Empfehlungen, einschließlich der von dir gemeldeten Empfehlungen"
+				]
+			},
+			"timing": {
+				"title": "Wie lange es dauert",
+				"description": "Nach der Bestätigung der Löschung bleiben deine Daten 30 Tage in unseren aktiven Systemen, damit das Konto wiederhergestellt werden kann, und werden danach dauerhaft gelöscht. Verschlüsselte Sicherungskopien werden innerhalb von bis zu 7 weiteren Tagen überschrieben, sodass spätestens 37 Tage nach der Bestätigung der Löschung alle Kopien vernichtet sind."
+			},
+			"kept": {
+				"title": "Was wir aufbewahren dürfen",
+				"description": "Nach der Löschung deines Kontos können wir eine begrenzte Menge an Daten aufbewahren:",
+				"items": [
+					"Abrechnungsdaten (Abostatus, Abrechnungsdaten und Transaktionskennungen): so lange, wie es steuer-, handels- und buchführungsrechtliche Vorschriften verlangen. Außerdem bitten wir RevenueCat, unseren Abo-Dienstleister, deinen Kundendatensatz zu löschen.",
+					"Zahlungsdaten: werden von Apple oder Google gemäß deren eigenen Aufbewahrungsrichtlinien verarbeitet und gespeichert. Wir erhalten nie deine vollständigen Kartendaten.",
+					"Sicherheits- und Serverprotokolle: werden für einen begrenzten Zeitraum zur Sicherheitsüberwachung und Fehlerdiagnose aufbewahrt, mit so wenig personenbezogenen Daten wie möglich.",
+					"Daten, die wir gesetzlich aufbewahren müssen oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigen: nur für die erforderliche Mindestdauer."
+				]
+			},
+			"contact": {
+				"title": "Fragen?",
+				"description": "Schreib uns an <link>{email}</link>.",
+				"privacyPolicy": "Unsere Datenschutzerklärung lesen"
+			}
 		}
 	},
 	"layout": {
@@ -176,6 +234,10 @@
 		"description": "KI-gestützte Plattform zur Gesundheitsüberwachung und für klare, umsetzbare Erkenntnisse",
 		"openGraph": {
 			"description": "Verwandle deine Gesundheitsdaten in klare, strukturierte, KI-gestützte Erkenntnisse"
+		},
+		"deleteAccount": {
+			"title": "Lösche dein The IK-Konto",
+			"description": "So löschst du dein The IK-Konto und deine Daten: in der App oder per Anfrage im Web, was gelöscht wird, was aufbewahrt wird und wie lange."
 		}
 	}
 }

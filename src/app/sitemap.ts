@@ -1,7 +1,13 @@
+import { DELETE_ACCOUNT_PATH, SITE_URL } from "@/shared/constants/links";
+
 const sitemap = () => {
 	return [
 		{
-			url: "https://theik.org",
+			url: SITE_URL,
+			lastModified: new Date(),
+		},
+		{
+			url: `${SITE_URL}${DELETE_ACCOUNT_PATH}`,
 			lastModified: new Date(),
 		},
 	];

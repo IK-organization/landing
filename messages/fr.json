@@ -126,6 +126,64 @@
 			"actions": {
 				"ok": "OK"
 			}
+		},
+		"accountDeletion": {
+			"title": "Supprimer votre compte The IK",
+			"appInfo": "Application : The IK · Développeur : Oleksandr Poliarush",
+			"intro": "Vous pouvez supprimer votre compte The IK et les données qui y sont associées à tout moment. Cette page explique comment demander la suppression, ce que nous supprimons, ce que nous pouvons conserver et pendant combien de temps.",
+			"inApp": {
+				"title": "Option 1 : supprimer votre compte dans l’application",
+				"steps": [
+					"Ouvrez l’application The IK et connectez-vous.",
+					"Ouvrez l’onglet Réglages et touchez Supprimer le compte.",
+					"Saisissez la phrase de confirmation, puis le code à 6 chiffres que nous envoyons à votre adresse e-mail."
+				],
+				"note": "Votre compte est alors programmé pour suppression et vous êtes déconnecté. Si vous changez d’avis, contactez-nous à <link>{email}</link> dans un délai de 30 jours pour le restaurer."
+			},
+			"web": {
+				"title": "Option 2 : demander la suppression sur cette page",
+				"description": "Si vous ne pouvez pas utiliser l’application, saisissez l’adresse e-mail de votre compte The IK. Nous vous contacterons à cette adresse pour confirmer la demande avant de supprimer quoi que ce soit.",
+				"form": {
+					"label": "Adresse e-mail de votre compte",
+					"placeholder": "vous@exemple.com",
+					"submit": "Demander la suppression",
+					"success": "Demande reçue. Nous vous contacterons à l’adresse <strong>{email}</strong> pour la confirmer.",
+					"errors": {
+						"invalidEmail": "Saisissez une adresse e-mail valide.",
+						"generic": "Une erreur s’est produite. Réessayez plus tard ou écrivez-nous à <link>{email}</link>.",
+						"genericWithoutContact": "Une erreur s’est produite. Réessayez plus tard."
+					}
+				}
+			},
+			"deleted": {
+				"title": "Ce que nous supprimons",
+				"description": "Lorsque votre compte est supprimé, nous supprimons définitivement :",
+				"items": [
+					"Votre compte et votre profil : nom, adresse e-mail, date de naissance, genre, photo de profil, identifiants de connexion et réglages",
+					"Vos données de santé, biométriques et de mode de vie : taille, poids, antécédents médicaux, problèmes de santé, alimentation, eau, sommeil, pas et entraînements",
+					"Vos conversations avec le chat IA, vos évaluations des réponses de l’IA et la mémoire du chat IA",
+					"Vos indices de santé et les recommandations générées par l’IA, y compris celles que vous avez signalées"
+				]
+			},
+			"timing": {
+				"title": "Combien de temps cela prend",
+				"description": "Une fois la suppression confirmée, vos données restent dans nos systèmes actifs pendant 30 jours afin que le compte puisse être restauré, puis elles sont définitivement supprimées. Les copies de sauvegarde chiffrées sont écrasées dans un délai maximal de 7 jours supplémentaires : toutes les copies sont donc détruites au plus tard 37 jours après la confirmation de la suppression."
+			},
+			"kept": {
+				"title": "Ce que nous pouvons conserver",
+				"description": "Après la suppression de votre compte, nous pouvons conserver une quantité limitée de données :",
+				"items": [
+					"Données de facturation (statut de l’abonnement, dates de facturation et identifiants de transaction) : aussi longtemps que l’exigent les lois fiscales, comptables et relatives à la tenue des registres financiers. Nous demandons également à RevenueCat, notre prestataire de gestion des abonnements, de supprimer votre fiche client.",
+					"Données de paiement : traitées et conservées par Apple ou Google selon leurs propres politiques de conservation. Nous ne recevons jamais les données complètes de votre carte.",
+					"Journaux de sécurité et du serveur : conservés pendant une durée limitée à des fins de surveillance de la sécurité et de diagnostic, avec un minimum de données personnelles.",
+					"Données que nous devons conserver en vertu de la loi ou pour la constatation, l’exercice ou la défense de droits en justice : uniquement pendant la durée minimale nécessaire."
+				]
+			},
+			"contact": {
+				"title": "Des questions ?",
+				"description": "Écrivez-nous à <link>{email}</link>.",
+				"privacyPolicy": "Lire notre Politique de confidentialité"
+			}
 		}
 	},
 	"layout": {
@@ -176,6 +234,10 @@
 		"description": "Plateforme alimentée par l’IA pour le suivi de la santé et des insights clairs et exploitables",
 		"openGraph": {
 			"description": "Transformez vos données de santé en insights clairs et structurés grâce à l’IA"
+		},
+		"deleteAccount": {
+			"title": "Supprimer votre compte The IK",
+			"description": "Comment supprimer votre compte The IK et vos données : dans l’application ou sur demande en ligne, ce qui est supprimé, ce qui est conservé et pendant combien de temps."
 		}
 	}
 }
