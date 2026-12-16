@@ -42,11 +42,7 @@ export const HeartIcon = ({ pathId, pathColor, animationDuration = 3, ...props }
 					scale: 0,
 					opacity: 0,
 				}}
-				animate={
-					isInView
-						? { scale: [0, 1.2, 1], opacity: [0, 1, 1, 0] }
-						: { scale: 0, opacity: 0 }
-				}
+				animate={isInView ? { scale: [0, 1.2, 1], opacity: [0, 1, 1, 0] } : { scale: 0, opacity: 0 }}
 				transition={{
 					duration: 0.6,
 					times: [0, 0.2, 0.6, 1],

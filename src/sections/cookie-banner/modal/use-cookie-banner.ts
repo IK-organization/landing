@@ -1,21 +1,20 @@
-import { useEffect, useState } from "react";
+import { useState, useSyncExternalStore } from "react";
+import { getIsAcceptedInStorage, getIsAcceptedOnServer, subscribeToNothing } from "../cookie-banner.utils";
 import { COOKIE_BANNER_KEY } from "../config";
 
 export const useCookieBanner = () => {
-	const [isOpen, setIsOpen] = useState(false);
+	const [isClosed, setIsClosed] = useState(false);
 
-	useEffect(() => {
-		setIsOpen(localStorage.getItem(COOKIE_BANNER_KEY) !== "true");
-	}, []);
+	const isAcceptedInStorage = useSyncExternalStore(subscribeToNothing, getIsAcceptedInStorage, getIsAcceptedOnServer);
 
 	const close = () => {
 		localStorage.setItem(COOKIE_BANNER_KEY, "true");
 
-		setIsOpen(false);
+		setIsClosed(true);
 	};
 
 	return {
-		isOpen,
+		isOpen: !isClosed && !isAcceptedInStorage,
 		close,
 	};
 };

@@ -21,7 +21,7 @@ const eslintConfig = defineConfig([
 			],
 			semi: ["error", "always"],
 			"comma-dangle": ["error", "always-multiline"],
-			"no-img-element": "ignore",
+			"@next/next/no-img-element": "off",
 		},
 	},
 	// Override default ignores of eslint-config-next.

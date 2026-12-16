@@ -6,7 +6,8 @@ import { LanguageSelectModalProps, LanguageSelectProps, LanguagesListProps } fro
 import { createPortal } from "react-dom";
 import { motion } from "framer-motion";
 import { cn } from "@/styles/classname";
-import { LANGUAGES, LOCALIZATION_COOKIE_NAME } from "@/shared/constants/localization";
+import { LANGUAGES } from "@/shared/constants/localization";
+import { saveLocaleCookie } from "@/shared/utils/localization.utils";
 import { LanguagesSelectItem } from "../language-select-item/language-select-item";
 import { useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
@@ -84,7 +85,7 @@ const LanguagesList = ({ close }: LanguagesListProps) => {
 	const locale = useLocale();
 
 	const changeLanguage = (locale: string) => {
-		document.cookie = `${LOCALIZATION_COOKIE_NAME}=${locale};`;
+		saveLocaleCookie(locale);
 
 		router.refresh();
 

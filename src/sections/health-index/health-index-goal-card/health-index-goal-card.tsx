@@ -34,7 +34,9 @@ export const HealthIndexGoalCard = () => {
 				</div>
 
 				<div className={cn("px-3 py-0.5 rounded-full bg-warning", "sm:px-5 sm:py-1")}>
-					<p className={cn("text-light text-sm", "xl:text-base")}>{t("sections.healthIndex.cards.goal.important")}</p>
+					<p className={cn("text-light text-sm", "xl:text-base")}>
+						{t("sections.healthIndex.cards.goal.important")}
+					</p>
 				</div>
 			</div>
 		</div>
