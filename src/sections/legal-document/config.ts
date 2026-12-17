@@ -8,7 +8,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocumentKey, LegalDocument> = {
 	privacyPolicy: {
 		path: PRIVACY_POLICY_PATH,
 		text: PRIVACY_POLICY_TEXT,
-		lastUpdated: "2026-12-16",
+		lastUpdated: "2026-12-17",
 	},
 	termsOfUse: {
 		path: TERMS_OF_USE_PATH,
