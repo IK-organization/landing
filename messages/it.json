@@ -247,8 +247,20 @@
 			},
 			"links": {
 				"title": "Note legali",
-				"privacyPolicy": "Informativa sulla privacy"
+				"privacyPolicy": "Informativa sulla privacy",
+				"termsOfUse": "Termini di utilizzo",
+				"medicalDisclaimer": "Avvertenza medica"
 			}
+		},
+		"legalDocument": {
+			"titles": {
+				"privacyPolicy": "Informativa sulla privacy",
+				"termsOfUse": "Termini di utilizzo",
+				"medicalDisclaimer": "Avvertenza medica"
+			},
+			"lastUpdated": "Ultimo aggiornamento: {date}",
+			"contents": "Indice",
+			"englishOnly": "Questo documento è disponibile solo in inglese."
 		}
 	},
 	"layout": {
@@ -271,7 +283,10 @@
 			"copyright": "©{year} IK. Tutti i diritti riservati.",
 			"links": {
 				"support": "Assistenza",
-				"deleteAccount": "Elimina account"
+				"deleteAccount": "Elimina account",
+				"privacyPolicy": "Informativa sulla privacy",
+				"termsOfUse": "Termini di utilizzo",
+				"medicalDisclaimer": "Avvertenza medica"
 			}
 		}
 	},
@@ -311,6 +326,18 @@
 		"support": {
 			"title": "Assistenza The IK",
 			"description": "Ricevi aiuto con The IK: contatta l’assistenza, gestisci o annulla il tuo abbonamento, ripristina gli acquisti, richiedi un rimborso o elimina il tuo account."
+		},
+		"privacyPolicy": {
+			"title": "Informativa sulla privacy di The IK",
+			"description": "Come The IK raccoglie, utilizza, condivide e protegge i tuoi dati personali e sanitari, e quali diritti hai."
+		},
+		"termsOfUse": {
+			"title": "Termini di utilizzo di The IK",
+			"description": "I termini che regolano l’uso delle app di The IK, inclusi abbonamenti, funzioni di IA e avvertenze sulla salute."
+		},
+		"medicalDisclaimer": {
+			"title": "Avvertenza medica di The IK",
+			"description": "The IK è uno strumento per il benessere, non un dispositivo medico: indice di salute, consigli e chat IA non sono consulenza medica."
 		}
 	}
 }

@@ -247,8 +247,20 @@
 			},
 			"links": {
 				"title": "Yasal",
-				"privacyPolicy": "Gizlilik Politikası"
+				"privacyPolicy": "Gizlilik Politikası",
+				"termsOfUse": "Kullanım Koşulları",
+				"medicalDisclaimer": "Tıbbi Sorumluluk Reddi"
 			}
+		},
+		"legalDocument": {
+			"titles": {
+				"privacyPolicy": "Gizlilik Politikası",
+				"termsOfUse": "Kullanım Koşulları",
+				"medicalDisclaimer": "Tıbbi Sorumluluk Reddi"
+			},
+			"lastUpdated": "Son güncelleme: {date}",
+			"contents": "İçindekiler",
+			"englishOnly": "Bu belge yalnızca İngilizce olarak mevcuttur."
 		}
 	},
 	"layout": {
@@ -271,7 +283,10 @@
 			"copyright": "©{year} IK. Tüm hakları saklıdır.",
 			"links": {
 				"support": "Destek",
-				"deleteAccount": "Hesabı sil"
+				"deleteAccount": "Hesabı sil",
+				"privacyPolicy": "Gizlilik Politikası",
+				"termsOfUse": "Kullanım Koşulları",
+				"medicalDisclaimer": "Tıbbi Sorumluluk Reddi"
 			}
 		}
 	},
@@ -311,6 +326,18 @@
 		"support": {
 			"title": "The IK Destek",
 			"description": "The IK ile ilgili yardım alın: destekle iletişime geçin, aboneliğinizi yönetin veya iptal edin, satın alımları geri yükleyin, para iadesi talep edin ya da hesabınızı silin."
+		},
+		"privacyPolicy": {
+			"title": "The IK Gizlilik Politikası",
+			"description": "The IK’nin kişisel ve sağlık verilerinizi nasıl topladığı, kullandığı, paylaştığı ve koruduğu ile bu verilerle ilgili haklarınız."
+		},
+		"termsOfUse": {
+			"title": "The IK Kullanım Koşulları",
+			"description": "Abonelikler, yapay zekâ özellikleri ve sağlık uyarıları dahil olmak üzere The IK uygulamalarının kullanımını düzenleyen koşullar."
+		},
+		"medicalDisclaimer": {
+			"title": "The IK Tıbbi Sorumluluk Reddi",
+			"description": "The IK tıbbi bir cihaz değil, bir sağlıklı yaşam aracıdır: sağlık endeksi, öneriler ve yapay zekâ sohbeti tıbbi tavsiye değildir."
 		}
 	}
 }

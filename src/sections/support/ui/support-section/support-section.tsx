@@ -1,7 +1,13 @@
 "use client";
 
 import { SUPPORT_EMAIL } from "@/shared/constants/env";
-import { APPLE_REFUND_URL, DELETE_ACCOUNT_PATH, PRIVACY_POLICY_URL } from "@/shared/constants/links";
+import {
+	APPLE_REFUND_URL,
+	DELETE_ACCOUNT_PATH,
+	MEDICAL_DISCLAIMER_PATH,
+	PRIVACY_POLICY_PATH,
+	TERMS_OF_USE_PATH,
+} from "@/shared/constants/links";
 import { ContentBlock } from "@/shared/ui/content-block/content-block";
 import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
 import { cn } from "@/styles/classname";
@@ -9,6 +15,12 @@ import { useTranslations } from "next-intl";
 import NextLink from "next/link";
 import { FAQ_KEYS } from "../../config";
 import { SupportForm } from "../support-form/support-form";
+
+const LEGAL_LINKS = [
+	{ key: "privacyPolicy", href: PRIVACY_POLICY_PATH },
+	{ key: "termsOfUse", href: TERMS_OF_USE_PATH },
+	{ key: "medicalDisclaimer", href: MEDICAL_DISCLAIMER_PATH },
+] as const;
 
 export const SupportSection = () => {
 	const t = useTranslations("sections.support");
@@ -73,20 +85,17 @@ export const SupportSection = () => {
 					</div>
 				</ContentBlock>
 
-				{PRIVACY_POLICY_URL && (
-					<ContentBlock title={t("links.title")}>
-						<p>
-							<a
-								className="font-semibold text-primary underline"
-								href={PRIVACY_POLICY_URL}
-								target="_blank"
-								rel="noopener noreferrer"
-							>
-								{t("links.privacyPolicy")}
-							</a>
-						</p>
-					</ContentBlock>
-				)}
+				<ContentBlock title={t("links.title")}>
+					<ul className="space-y-1">
+						{LEGAL_LINKS.map(({ key, href }) => (
+							<li key={key}>
+								<NextLink className="font-semibold text-primary underline" href={href}>
+									{t(`links.${key}`)}
+								</NextLink>
+							</li>
+						))}
+					</ul>
+				</ContentBlock>
 			</div>
 		</ContentWrapper>
 	);

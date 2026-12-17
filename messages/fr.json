@@ -247,8 +247,20 @@
 			},
 			"links": {
 				"title": "Informations légales",
-				"privacyPolicy": "Politique de confidentialité"
+				"privacyPolicy": "Politique de confidentialité",
+				"termsOfUse": "Conditions d’utilisation",
+				"medicalDisclaimer": "Avertissement médical"
 			}
+		},
+		"legalDocument": {
+			"titles": {
+				"privacyPolicy": "Politique de confidentialité",
+				"termsOfUse": "Conditions d’utilisation",
+				"medicalDisclaimer": "Avertissement médical"
+			},
+			"lastUpdated": "Dernière mise à jour : {date}",
+			"contents": "Sommaire",
+			"englishOnly": "Ce document est disponible uniquement en anglais."
 		}
 	},
 	"layout": {
@@ -271,7 +283,10 @@
 			"copyright": "©{year} IK. Tous droits réservés.",
 			"links": {
 				"support": "Assistance",
-				"deleteAccount": "Supprimer le compte"
+				"deleteAccount": "Supprimer le compte",
+				"privacyPolicy": "Politique de confidentialité",
+				"termsOfUse": "Conditions d’utilisation",
+				"medicalDisclaimer": "Avertissement médical"
 			}
 		}
 	},
@@ -311,6 +326,18 @@
 		"support": {
 			"title": "Assistance The IK",
 			"description": "Obtenez de l’aide pour The IK : contactez l’assistance, gérez ou résiliez votre abonnement, restaurez vos achats, demandez un remboursement ou supprimez votre compte."
+		},
+		"privacyPolicy": {
+			"title": "Politique de confidentialité de The IK",
+			"description": "Comment The IK collecte, utilise, partage et protège vos données personnelles et de santé, et quels sont vos droits."
+		},
+		"termsOfUse": {
+			"title": "Conditions d’utilisation de The IK",
+			"description": "Les conditions qui régissent l’utilisation des applications The IK, notamment les abonnements, les fonctionnalités d’IA et les avertissements de santé."
+		},
+		"medicalDisclaimer": {
+			"title": "Avertissement médical de The IK",
+			"description": "The IK est un outil de bien-être, pas un dispositif médical : son indice de santé, ses recommandations et son chat IA ne constituent pas un avis médical."
 		}
 	}
 }

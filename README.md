@@ -22,9 +22,9 @@ The site is deployed on Netlify. Set these in Netlify (Site configuration → En
 
 ### Public (build time)
 
-| Variable                    | Example             | Notes                                                     |
-| --------------------------- | ------------------- | --------------------------------------------------------- |
-| `NEXT_PUBLIC_SUPPORT_EMAIL` | `support@theik.org` | Shown on `/support` and `/delete-account`; receives their form submissions |
+| Variable                    | Example             | Notes                                                                                     |
+| --------------------------- | ------------------- | ----------------------------------------------------------------------------------------- |
+| `NEXT_PUBLIC_SUPPORT_EMAIL` | `support@theik.org` | Shown on `/support`, `/delete-account` and the legal documents; receives form submissions |
 
 Next.js inlines `NEXT_PUBLIC_*` values into the bundle at build time, so this variable must be set (with a scope that
 includes Builds) before the site is built; changing it requires a new deploy. It is read only in
@@ -54,7 +54,12 @@ Both endpoints respond with 202 when the email is sent, 400 for invalid input (e
 a topic that is not one of `SUPPORT_TOPICS` or an empty message or one longer than 5000 characters) and 500 if a required
 variable is missing (they log which ones) or sending fails.
 
-The Privacy Policy link on `/support` and `/delete-account` is hidden until `PRIVACY_POLICY_URL` in `src/shared/constants/links.ts` is set.
+## Legal documents
+
+`/privacy-policy`, `/terms-of-use` and `/medical-disclaimer` show the same documents as the mobile app. Their text is
+English only and lives in `src/sections/legal-document/content/`, copied from `mobile/src/screens/*/content/*.md`. When a
+document changes, update it in both repositories and bump its `lastUpdated` date in `src/sections/legal-document/config.ts`.
+The `{{supportEmail}}` placeholder is replaced with `NEXT_PUBLIC_SUPPORT_EMAIL` (or a link to `/support` if it is not set).
 
 You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
 

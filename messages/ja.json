@@ -247,8 +247,20 @@
 			},
 			"links": {
 				"title": "法的情報",
-				"privacyPolicy": "プライバシーポリシー"
+				"privacyPolicy": "プライバシーポリシー",
+				"termsOfUse": "利用規約",
+				"medicalDisclaimer": "医療に関する免責事項"
 			}
+		},
+		"legalDocument": {
+			"titles": {
+				"privacyPolicy": "プライバシーポリシー",
+				"termsOfUse": "利用規約",
+				"medicalDisclaimer": "医療に関する免責事項"
+			},
+			"lastUpdated": "最終更新日：{date}",
+			"contents": "目次",
+			"englishOnly": "この文書は英語版のみご利用いただけます。"
 		}
 	},
 	"layout": {
@@ -271,7 +283,10 @@
 			"copyright": "©{year} IK. 無断転載を禁じます。",
 			"links": {
 				"support": "サポート",
-				"deleteAccount": "アカウント削除"
+				"deleteAccount": "アカウント削除",
+				"privacyPolicy": "プライバシーポリシー",
+				"termsOfUse": "利用規約",
+				"medicalDisclaimer": "医療に関する免責事項"
 			}
 		}
 	},
@@ -311,6 +326,18 @@
 		"support": {
 			"title": "The IK サポート",
 			"description": "The IK のヘルプ：サポートへのお問い合わせ、サブスクリプションの管理・解約、購入の復元、返金のリクエスト、アカウントの削除。"
+		},
+		"privacyPolicy": {
+			"title": "The IK プライバシーポリシー",
+			"description": "The IK が個人データと健康データをどのように収集・利用・共有・保護するか、またお客様の権利について説明します。"
+		},
+		"termsOfUse": {
+			"title": "The IK 利用規約",
+			"description": "サブスクリプション、AI 機能、健康に関する免責事項を含む、The IK アプリの利用条件です。"
+		},
+		"medicalDisclaimer": {
+			"title": "The IK 医療に関する免責事項",
+			"description": "The IK はウェルネスツールであり、医療機器ではありません。ヘルスインデックス、おすすめ、AI チャットは医学的助言ではありません。"
 		}
 	}
 }

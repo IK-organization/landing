@@ -247,8 +247,20 @@
 			},
 			"links": {
 				"title": "法律信息",
-				"privacyPolicy": "隐私政策"
+				"privacyPolicy": "隐私政策",
+				"termsOfUse": "使用条款",
+				"medicalDisclaimer": "医疗免责声明"
 			}
+		},
+		"legalDocument": {
+			"titles": {
+				"privacyPolicy": "隐私政策",
+				"termsOfUse": "使用条款",
+				"medicalDisclaimer": "医疗免责声明"
+			},
+			"lastUpdated": "最后更新：{date}",
+			"contents": "目录",
+			"englishOnly": "本文件仅提供英文版本。"
 		}
 	},
 	"layout": {
@@ -271,7 +283,10 @@
 			"copyright": "©{year} IK。保留所有权利。",
 			"links": {
 				"support": "客户支持",
-				"deleteAccount": "删除账户"
+				"deleteAccount": "删除账户",
+				"privacyPolicy": "隐私政策",
+				"termsOfUse": "使用条款",
+				"medicalDisclaimer": "医疗免责声明"
 			}
 		}
 	},
@@ -311,6 +326,18 @@
 		"support": {
 			"title": "The IK 客户支持",
 			"description": "获取 The IK 帮助：联系客服、管理或取消订阅、恢复购买、申请退款或删除账户。"
+		},
+		"privacyPolicy": {
+			"title": "The IK 隐私政策",
+			"description": "The IK 如何收集、使用、共享和保护你的个人数据和健康数据，以及你对这些数据享有的权利。"
+		},
+		"termsOfUse": {
+			"title": "The IK 使用条款",
+			"description": "适用于你使用 The IK 应用的条款，包括订阅、AI 功能和健康免责声明。"
+		},
+		"medicalDisclaimer": {
+			"title": "The IK 医疗免责声明",
+			"description": "The IK 是健康生活工具，而非医疗器械：其健康指数、建议和 AI 聊天均不构成医疗建议。"
 		}
 	}
 }

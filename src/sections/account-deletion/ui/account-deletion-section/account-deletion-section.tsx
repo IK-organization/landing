@@ -1,7 +1,8 @@
 "use client";
 
 import { SUPPORT_EMAIL } from "@/shared/constants/env";
-import { PRIVACY_POLICY_URL } from "@/shared/constants/links";
+import { PRIVACY_POLICY_PATH } from "@/shared/constants/links";
+import NextLink from "next/link";
 import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
 import { cn } from "@/styles/classname";
 import { useTranslations } from "next-intl";
@@ -72,26 +73,17 @@ export const AccountDeletionSection = () => {
 					</ul>
 				</ContentBlock>
 
-				{(SUPPORT_EMAIL || PRIVACY_POLICY_URL) && (
-					<ContentBlock title={t("contact.title")}>
-						{SUPPORT_EMAIL && (
-							<p>{t.rich("contact.description", { email: SUPPORT_EMAIL, link: supportLink })}</p>
-						)}
+				<ContentBlock title={t("contact.title")}>
+					{SUPPORT_EMAIL && (
+						<p>{t.rich("contact.description", { email: SUPPORT_EMAIL, link: supportLink })}</p>
+					)}
 
-						{PRIVACY_POLICY_URL && (
-							<p>
-								<a
-									className="font-semibold text-primary underline"
-									href={PRIVACY_POLICY_URL}
-									target="_blank"
-									rel="noopener noreferrer"
-								>
-									{t("contact.privacyPolicy")}
-								</a>
-							</p>
-						)}
-					</ContentBlock>
-				)}
+					<p>
+						<NextLink className="font-semibold text-primary underline" href={PRIVACY_POLICY_PATH}>
+							{t("contact.privacyPolicy")}
+						</NextLink>
+					</p>
+				</ContentBlock>
 			</div>
 		</ContentWrapper>
 	);
