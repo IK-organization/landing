@@ -184,6 +184,71 @@
 				"description": "<link>{email}</link> までメールでお問い合わせください。",
 				"privacyPolicy": "プライバシーポリシーを読む"
 			}
+		},
+		"support": {
+			"title": "The IK サポート",
+			"appInfo": "アプリ：The IK · 開発者：Oleksandr Poliarush",
+			"intro": "ご質問がある場合、不具合を見つけた場合、またはアカウントやサブスクリプションについてお困りの場合は、メッセージをお送りください。メールで返信いたします。",
+			"contact": {
+				"title": "お問い合わせ",
+				"description": "ご質問や問題の内容をご記入ください。不具合の報告の場合は、ご使用のデバイス、OS のバージョン、アプリのバージョンもお知らせください。",
+				"directEmail": "<link>{email}</link> まで直接メールでお問い合わせいただくこともできます。",
+				"form": {
+					"email": {
+						"label": "メールアドレス",
+						"placeholder": "you@example.com"
+					},
+					"topic": {
+						"label": "お問い合わせの種類",
+						"options": {
+							"account": "アカウントとサインイン",
+							"subscription": "サブスクリプションとお支払い",
+							"bug": "不具合の報告",
+							"feedback": "ご意見・ご要望",
+							"other": "その他"
+						}
+					},
+					"message": {
+						"label": "メッセージ",
+						"placeholder": "どのようなことでお困りですか？"
+					},
+					"submit": "メッセージを送信",
+					"success": "メッセージを送信しました。<strong>{email}</strong> 宛てに返信いたします。",
+					"errors": {
+						"invalidEmail": "有効なメールアドレスを入力してください。",
+						"emptyMessage": "メッセージを入力してください。",
+						"generic": "問題が発生しました。しばらくしてからもう一度お試しいただくか、<link>{email}</link> までメールでご連絡ください。",
+						"genericWithoutContact": "問題が発生しました。しばらくしてからもう一度お試しください。"
+					}
+				}
+			},
+			"faq": {
+				"title": "よくある質問",
+				"cancelSubscription": {
+					"question": "サブスクリプションを解約・変更するには？",
+					"answer": "サブスクリプションの請求は Apple または Google が行い、各ストアのアカウントで管理されます。アプリでは「設定」→「サブスクリプション管理」を開き、「サブスクリプション管理」をタップします。iPhone では「設定」→ ユーザ名 →「サブスクリプション」、Android では Google Play → プロフィールアイコン →「お支払いと定期購入」→「定期購入」からも操作できます。アプリを削除してもサブスクリプションは解約されません。"
+				},
+				"restorePurchases": {
+					"question": "Premium を購入したのにアプリに反映されない",
+					"answer": "購入時と同じ The IK アカウント、および同じ Apple ID または Google アカウントでサインインしていることを確認してください。そのうえで「設定」→「サブスクリプション管理」を開き、「購入を復元」をタップします。それでも解決しない場合は、お問い合わせください。"
+				},
+				"refund": {
+					"question": "返金を受けるには？",
+					"answer": "お支払いは Apple または Google が処理するため、返金は各社のポリシーに従います。App Store での購入は <link>reportaproblem.apple.com</link> から返金をリクエストしてください。Google Play での購入は Google Play の注文履歴からリクエストするか、当社までお問い合わせください。"
+				},
+				"deleteAccount": {
+					"question": "アカウントを削除するには？",
+					"answer": "アプリで「設定」を開き、「アカウント削除」をタップします。アプリを使用できない場合は、<link>アカウント削除ページ</link>から削除を申請してください。"
+				},
+				"medicalAdvice": {
+					"question": "The IK は医師の代わりになりますか？",
+					"answer": "いいえ。AI チャット、ヘルスインデックス、おすすめを含め、The IK が提供するのは一般的な情報のみであり、医学的な助言、診断、治療を提供するものではありません。健康に関することは、必ず資格を持つ医療専門家にご相談ください。緊急時は、お住まいの地域の緊急通報番号に電話してください。"
+				}
+			},
+			"links": {
+				"title": "法的情報",
+				"privacyPolicy": "プライバシーポリシー"
+			}
 		}
 	},
 	"layout": {
@@ -203,7 +268,11 @@
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK. 無断転載を禁じます。"
+			"copyright": "©{year} IK. 無断転載を禁じます。",
+			"links": {
+				"support": "サポート",
+				"deleteAccount": "アカウント削除"
+			}
 		}
 	},
 	"user": {
@@ -238,6 +307,10 @@
 		"deleteAccount": {
 			"title": "The IK アカウントを削除する",
 			"description": "The IK アカウントとデータの削除方法：アプリ内またはウェブでの申請、削除されるデータ、保持されるデータとその期間。"
+		},
+		"support": {
+			"title": "The IK サポート",
+			"description": "The IK のヘルプ：サポートへのお問い合わせ、サブスクリプションの管理・解約、購入の復元、返金のリクエスト、アカウントの削除。"
 		}
 	}
 }

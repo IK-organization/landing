@@ -184,6 +184,71 @@
 				"description": "Email us at <link>{email}</link>.",
 				"privacyPolicy": "Read our Privacy Policy"
 			}
+		},
+		"support": {
+			"title": "The IK Support",
+			"appInfo": "App: The IK · Developer: Oleksandr Poliarush",
+			"intro": "Have a question, found a bug or need help with your account or subscription? Send us a message and we'll reply by email.",
+			"contact": {
+				"title": "Contact us",
+				"description": "Describe your question or problem. If you're reporting a bug, tell us your device, operating system version and app version.",
+				"directEmail": "You can also email us directly at <link>{email}</link>.",
+				"form": {
+					"email": {
+						"label": "Your email address",
+						"placeholder": "you@example.com"
+					},
+					"topic": {
+						"label": "Topic",
+						"options": {
+							"account": "Account and sign-in",
+							"subscription": "Subscription and payments",
+							"bug": "Bug report",
+							"feedback": "Feedback and ideas",
+							"other": "Other"
+						}
+					},
+					"message": {
+						"label": "Message",
+						"placeholder": "How can we help?"
+					},
+					"submit": "Send message",
+					"success": "Message sent. We'll reply to <strong>{email}</strong>.",
+					"errors": {
+						"invalidEmail": "Enter a valid email address.",
+						"emptyMessage": "Enter your message.",
+						"generic": "Something went wrong. Please try again later or email us at <link>{email}</link>.",
+						"genericWithoutContact": "Something went wrong. Please try again later."
+					}
+				}
+			},
+			"faq": {
+				"title": "Frequently asked questions",
+				"cancelSubscription": {
+					"question": "How do I cancel or change my subscription?",
+					"answer": "Subscriptions are billed by Apple or Google and managed in your store account. In the app, open Settings → Manage Subscription → Manage subscription. You can also do it on iPhone in Settings → your name → Subscriptions, or on Android in Google Play → your profile icon → Payments & subscriptions → Subscriptions. Deleting the app does not cancel your subscription."
+				},
+				"restorePurchases": {
+					"question": "I bought Premium, but the app doesn't show it",
+					"answer": "Make sure you're signed in to the same The IK account and to the same Apple ID or Google account you used for the purchase. Then open Settings → Manage Subscription and tap Restore purchases. If that doesn't help, contact us."
+				},
+				"refund": {
+					"question": "How do I get a refund?",
+					"answer": "Payments are processed by Apple or Google, so refunds follow their policies. For App Store purchases, request a refund at <link>reportaproblem.apple.com</link>. For Google Play purchases, request it from your order history in Google Play or contact us."
+				},
+				"deleteAccount": {
+					"question": "How do I delete my account?",
+					"answer": "In the app, open Settings and tap Delete account. If you can't use the app, request deletion on the <link>account deletion page</link>."
+				},
+				"medicalAdvice": {
+					"question": "Can The IK replace a doctor?",
+					"answer": "No. The IK, including its AI chat, health index and recommendations, provides general information only and is not medical advice, diagnosis or treatment. Always consult a qualified healthcare professional about your health. In an emergency, call your local emergency number."
+				}
+			},
+			"links": {
+				"title": "Legal",
+				"privacyPolicy": "Privacy Policy"
+			}
 		}
 	},
 	"layout": {
@@ -203,7 +268,11 @@
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK. All rights reserved."
+			"copyright": "©{year} IK. All rights reserved.",
+			"links": {
+				"support": "Support",
+				"deleteAccount": "Delete account"
+			}
 		}
 	},
 	"user": {
@@ -238,6 +307,10 @@
 		"deleteAccount": {
 			"title": "Delete your The IK account",
 			"description": "How to delete your The IK account and data: in the app or by request on the web, what is deleted, what is kept and for how long."
+		},
+		"support": {
+			"title": "The IK Support",
+			"description": "Get help with The IK: contact support, manage or cancel your subscription, restore purchases, request a refund or delete your account."
 		}
 	}
 }

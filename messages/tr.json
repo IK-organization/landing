@@ -184,6 +184,71 @@
 				"description": "Bize <link>{email}</link> adresinden e-posta gönderin.",
 				"privacyPolicy": "Gizlilik Politikamızı okuyun"
 			}
+		},
+		"support": {
+			"title": "The IK Destek",
+			"appInfo": "Uygulama: The IK · Geliştirici: Oleksandr Poliarush",
+			"intro": "Bir sorunuz mu var, bir hata mı buldunuz ya da hesabınız veya aboneliğinizle ilgili yardıma mı ihtiyacınız var? Bize mesaj gönderin, size e-posta ile yanıt verelim.",
+			"contact": {
+				"title": "Bize ulaşın",
+				"description": "Sorunuzu veya yaşadığınız sorunu açıklayın. Bir hata bildiriyorsanız cihazınızı, işletim sistemi sürümünü ve uygulama sürümünü belirtin.",
+				"directEmail": "Bize doğrudan <link>{email}</link> adresinden de e-posta gönderebilirsiniz.",
+				"form": {
+					"email": {
+						"label": "E-posta adresiniz",
+						"placeholder": "siz@ornek.com"
+					},
+					"topic": {
+						"label": "Konu",
+						"options": {
+							"account": "Hesap ve oturum açma",
+							"subscription": "Abonelik ve ödemeler",
+							"bug": "Hata bildirimi",
+							"feedback": "Geri bildirim ve fikirler",
+							"other": "Diğer"
+						}
+					},
+					"message": {
+						"label": "Mesaj",
+						"placeholder": "Size nasıl yardımcı olabiliriz?"
+					},
+					"submit": "Mesaj gönder",
+					"success": "Mesajınız gönderildi. <strong>{email}</strong> adresine yanıt vereceğiz.",
+					"errors": {
+						"invalidEmail": "Geçerli bir e-posta adresi girin.",
+						"emptyMessage": "Mesajınızı girin.",
+						"generic": "Bir sorun oluştu. Lütfen daha sonra tekrar deneyin veya <link>{email}</link> adresine e-posta gönderin.",
+						"genericWithoutContact": "Bir sorun oluştu. Lütfen daha sonra tekrar deneyin."
+					}
+				}
+			},
+			"faq": {
+				"title": "Sıkça sorulan sorular",
+				"cancelSubscription": {
+					"question": "Aboneliğimi nasıl iptal eder veya değiştiririm?",
+					"answer": "Abonelikler Apple veya Google tarafından faturalandırılır ve mağaza hesabınızdan yönetilir. Uygulamada Ayarlar → Aboneliği Yönet'i açın ve Aboneliği yönet'e dokunun. Bunu iPhone'da Ayarlar → adınız → Abonelikler bölümünden veya Android'de Google Play → profil simgesi → Ödemeler ve abonelikler → Abonelikler bölümünden de yapabilirsiniz. Uygulamayı silmek aboneliğinizi iptal etmez."
+				},
+				"restorePurchases": {
+					"question": "Premium satın aldım ancak uygulamada görünmüyor",
+					"answer": "Satın alma için kullandığınız The IK hesabında ve aynı Apple ID ya da Google hesabında oturum açtığınızdan emin olun. Ardından Ayarlar → Aboneliği Yönet'i açın ve Satın alımları geri yükle'ye dokunun. Bu işe yaramazsa bizimle iletişime geçin."
+				},
+				"refund": {
+					"question": "Nasıl para iadesi alabilirim?",
+					"answer": "Ödemeler Apple veya Google tarafından işlendiği için iadeler onların politikalarına tabidir. App Store satın alımları için <link>reportaproblem.apple.com</link> adresinden iade talep edin. Google Play satın alımları için Google Play'deki sipariş geçmişinizden talepte bulunun veya bizimle iletişime geçin."
+				},
+				"deleteAccount": {
+					"question": "Hesabımı nasıl silerim?",
+					"answer": "Uygulamada Ayarlar'ı açın ve Hesabı Sil'e dokunun. Uygulamayı kullanamıyorsanız <link>hesap silme sayfasından</link> silme talebinde bulunun."
+				},
+				"medicalAdvice": {
+					"question": "The IK doktorun yerini tutabilir mi?",
+					"answer": "Hayır. Yapay zekâ sohbeti, sağlık endeksi ve öneriler dahil olmak üzere The IK yalnızca genel bilgi sağlar; tıbbi tavsiye, teşhis veya tedavi yerine geçmez. Sağlığınızla ilgili konularda her zaman yetkin bir sağlık uzmanına danışın. Acil bir durumda yerel acil durum numarasını arayın."
+				}
+			},
+			"links": {
+				"title": "Yasal",
+				"privacyPolicy": "Gizlilik Politikası"
+			}
 		}
 	},
 	"layout": {
@@ -203,7 +268,11 @@
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK. Tüm hakları saklıdır."
+			"copyright": "©{year} IK. Tüm hakları saklıdır.",
+			"links": {
+				"support": "Destek",
+				"deleteAccount": "Hesabı sil"
+			}
 		}
 	},
 	"user": {
@@ -238,6 +307,10 @@
 		"deleteAccount": {
 			"title": "The IK hesabınızı silin",
 			"description": "The IK hesabınızı ve verilerinizi nasıl silersiniz: uygulamada veya web üzerinden talep ederek; neler silinir, neler saklanır ve ne kadar süreyle."
+		},
+		"support": {
+			"title": "The IK Destek",
+			"description": "The IK ile ilgili yardım alın: destekle iletişime geçin, aboneliğinizi yönetin veya iptal edin, satın alımları geri yükleyin, para iadesi talep edin ya da hesabınızı silin."
 		}
 	}
 }

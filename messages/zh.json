@@ -184,6 +184,71 @@
 				"description": "请发送邮件至 <link>{email}</link>。",
 				"privacyPolicy": "阅读我们的隐私政策"
 			}
+		},
+		"support": {
+			"title": "The IK 客户支持",
+			"appInfo": "应用：The IK · 开发者：Oleksandr Poliarush",
+			"intro": "有问题、发现了错误，或者在账户或订阅方面需要帮助？给我们发送消息，我们会通过邮件回复你。",
+			"contact": {
+				"title": "联系我们",
+				"description": "请描述你的问题。如果你要报告错误，请告诉我们你的设备、操作系统版本和应用版本。",
+				"directEmail": "你也可以直接发送邮件至 <link>{email}</link>。",
+				"form": {
+					"email": {
+						"label": "你的邮箱地址",
+						"placeholder": "you@example.com"
+					},
+					"topic": {
+						"label": "主题",
+						"options": {
+							"account": "账户与登录",
+							"subscription": "订阅与付款",
+							"bug": "报告错误",
+							"feedback": "反馈与建议",
+							"other": "其他"
+						}
+					},
+					"message": {
+						"label": "消息",
+						"placeholder": "有什么可以帮你？"
+					},
+					"submit": "发送消息",
+					"success": "消息已发送。我们将回复至 <strong>{email}</strong>。",
+					"errors": {
+						"invalidEmail": "请输入有效的邮箱地址。",
+						"emptyMessage": "请输入消息内容。",
+						"generic": "出现问题。请稍后重试，或发送邮件至 <link>{email}</link> 联系我们。",
+						"genericWithoutContact": "出现问题。请稍后重试。"
+					}
+				}
+			},
+			"faq": {
+				"title": "常见问题",
+				"cancelSubscription": {
+					"question": "如何取消或更改订阅？",
+					"answer": "订阅由 Apple 或 Google 收费，并在你的应用商店账户中管理。在应用中，打开“设置”→“管理订阅”，然后点击“管理订阅”。你也可以在 iPhone 上前往“设置”→ 你的姓名 →“订阅”，或在 Android 上前往 Google Play → 个人资料图标 →“付款和订阅”→“订阅”进行操作。删除应用不会取消订阅。"
+				},
+				"restorePurchases": {
+					"question": "我购买了 Premium，但应用中没有显示",
+					"answer": "请确认你登录的是购买时使用的同一个 The IK 账户，以及同一个 Apple ID 或 Google 账户。然后打开“设置”→“管理订阅”，点击“恢复购买”。如果仍未解决，请联系我们。"
+				},
+				"refund": {
+					"question": "如何申请退款？",
+					"answer": "付款由 Apple 或 Google 处理，因此退款遵循其各自的政策。App Store 购买的项目请在 <link>reportaproblem.apple.com</link> 申请退款。Google Play 购买的项目请在 Google Play 的订单记录中申请，或联系我们。"
+				},
+				"deleteAccount": {
+					"question": "如何删除我的账户？",
+					"answer": "在应用中打开“设置”，然后点击“删除账户”。如果你无法使用应用，请在<link>账户删除页面</link>申请删除。"
+				},
+				"medicalAdvice": {
+					"question": "The IK 能代替医生吗？",
+					"answer": "不能。The IK（包括其 AI 聊天、健康指数和建议）仅提供一般性信息，不构成医疗建议、诊断或治疗。有关健康问题，请务必咨询合格的医疗专业人员。如遇紧急情况，请拨打当地急救电话。"
+				}
+			},
+			"links": {
+				"title": "法律信息",
+				"privacyPolicy": "隐私政策"
+			}
 		}
 	},
 	"layout": {
@@ -203,7 +268,11 @@
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK。保留所有权利。"
+			"copyright": "©{year} IK。保留所有权利。",
+			"links": {
+				"support": "客户支持",
+				"deleteAccount": "删除账户"
+			}
 		}
 	},
 	"user": {
@@ -238,6 +307,10 @@
 		"deleteAccount": {
 			"title": "删除你的 The IK 账户",
 			"description": "如何删除你的 The IK 账户和数据：在应用中删除或在网页上提交申请，哪些数据会被删除、哪些会被保留以及保留多久。"
+		},
+		"support": {
+			"title": "The IK 客户支持",
+			"description": "获取 The IK 帮助：联系客服、管理或取消订阅、恢复购买、申请退款或删除账户。"
 		}
 	}
 }

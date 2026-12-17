@@ -184,6 +184,71 @@
 				"description": "Scrivici all’indirizzo <link>{email}</link>.",
 				"privacyPolicy": "Leggi la nostra Informativa sulla privacy"
 			}
+		},
+		"support": {
+			"title": "Assistenza The IK",
+			"appInfo": "App: The IK · Sviluppatore: Oleksandr Poliarush",
+			"intro": "Hai una domanda, hai trovato un bug o ti serve aiuto con il tuo account o abbonamento? Scrivici e ti risponderemo via email.",
+			"contact": {
+				"title": "Contattaci",
+				"description": "Descrivi la tua domanda o il problema. Se segnali un bug, indicaci il dispositivo, la versione del sistema operativo e la versione dell’app.",
+				"directEmail": "Puoi anche scriverci direttamente all’indirizzo <link>{email}</link>.",
+				"form": {
+					"email": {
+						"label": "Il tuo indirizzo email",
+						"placeholder": "tu@esempio.com"
+					},
+					"topic": {
+						"label": "Argomento",
+						"options": {
+							"account": "Account e accesso",
+							"subscription": "Abbonamento e pagamenti",
+							"bug": "Segnalazione di un bug",
+							"feedback": "Feedback e idee",
+							"other": "Altro"
+						}
+					},
+					"message": {
+						"label": "Messaggio",
+						"placeholder": "Come possiamo aiutarti?"
+					},
+					"submit": "Invia messaggio",
+					"success": "Messaggio inviato. Ti risponderemo all’indirizzo <strong>{email}</strong>.",
+					"errors": {
+						"invalidEmail": "Inserisci un indirizzo email valido.",
+						"emptyMessage": "Inserisci il tuo messaggio.",
+						"generic": "Si è verificato un errore. Riprova più tardi o scrivici all’indirizzo <link>{email}</link>.",
+						"genericWithoutContact": "Si è verificato un errore. Riprova più tardi."
+					}
+				}
+			},
+			"faq": {
+				"title": "Domande frequenti",
+				"cancelSubscription": {
+					"question": "Come posso annullare o modificare il mio abbonamento?",
+					"answer": "Gli abbonamenti vengono addebitati da Apple o Google e si gestiscono dal tuo account dello store. Nell’app, apri Impostazioni → Gestisci abbonamento e tocca Gestisci abbonamento. Puoi farlo anche su iPhone in Impostazioni → il tuo nome → Abbonamenti, oppure su Android in Google Play → icona del profilo → Pagamenti e abbonamenti → Abbonamenti. Eliminare l’app non annulla l’abbonamento."
+				},
+				"restorePurchases": {
+					"question": "Ho acquistato Premium, ma l’app non lo mostra",
+					"answer": "Assicurati di aver effettuato l’accesso con lo stesso account The IK e con lo stesso Apple ID o account Google che hai usato per l’acquisto. Poi apri Impostazioni → Gestisci abbonamento e tocca Ripristina acquisti. Se il problema persiste, contattaci."
+				},
+				"refund": {
+					"question": "Come posso ottenere un rimborso?",
+					"answer": "I pagamenti sono gestiti da Apple o Google, quindi i rimborsi seguono le loro politiche. Per gli acquisti sull’App Store, richiedi un rimborso su <link>reportaproblem.apple.com</link>. Per gli acquisti su Google Play, richiedilo dalla cronologia degli ordini di Google Play oppure contattaci."
+				},
+				"deleteAccount": {
+					"question": "Come posso eliminare il mio account?",
+					"answer": "Nell’app, apri Impostazioni e tocca Elimina account. Se non puoi usare l’app, richiedi l’eliminazione dalla <link>pagina di eliminazione dell’account</link>."
+				},
+				"medicalAdvice": {
+					"question": "The IK può sostituire un medico?",
+					"answer": "No. The IK, compresi la chat IA, l’indice di salute e i consigli, fornisce solo informazioni generali e non costituisce consulenza medica, diagnosi o trattamento. Rivolgiti sempre a un professionista sanitario qualificato per qualsiasi questione relativa alla tua salute. In caso di emergenza, chiama il numero di emergenza locale."
+				}
+			},
+			"links": {
+				"title": "Note legali",
+				"privacyPolicy": "Informativa sulla privacy"
+			}
 		}
 	},
 	"layout": {
@@ -203,7 +268,11 @@
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK. Tutti i diritti riservati."
+			"copyright": "©{year} IK. Tutti i diritti riservati.",
+			"links": {
+				"support": "Assistenza",
+				"deleteAccount": "Elimina account"
+			}
 		}
 	},
 	"user": {
@@ -238,6 +307,10 @@
 		"deleteAccount": {
 			"title": "Elimina il tuo account The IK",
 			"description": "Come eliminare il tuo account The IK e i tuoi dati: nell’app o tramite richiesta sul web, cosa viene eliminato, cosa viene conservato e per quanto tempo."
+		},
+		"support": {
+			"title": "Assistenza The IK",
+			"description": "Ricevi aiuto con The IK: contatta l’assistenza, gestisci o annulla il tuo abbonamento, ripristina gli acquisti, richiedi un rimborso o elimina il tuo account."
 		}
 	}
 }

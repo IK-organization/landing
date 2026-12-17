@@ -1,7 +1,7 @@
 import { cn } from "@/styles/classname";
-import { AccountDeletionBlockProps } from "./account-deletion-block.props";
+import { ContentBlockProps } from "./content-block.props";
 
-export const AccountDeletionBlock = ({ title, className, children, ...props }: AccountDeletionBlockProps) => {
+export const ContentBlock = ({ title, className, children, ...props }: ContentBlockProps) => {
 	return (
 		<section
 			{...props}

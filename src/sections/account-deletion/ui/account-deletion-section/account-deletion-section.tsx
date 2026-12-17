@@ -5,7 +5,7 @@ import { PRIVACY_POLICY_URL } from "@/shared/constants/links";
 import { ContentWrapper } from "@/shared/ui/content-wrapper/content-wrapper";
 import { cn } from "@/styles/classname";
 import { useTranslations } from "next-intl";
-import { AccountDeletionBlock } from "../account-deletion-block/account-deletion-block";
+import { ContentBlock } from "@/shared/ui/content-block/content-block";
 import { AccountDeletionForm } from "../account-deletion-form/account-deletion-form";
 
 export const AccountDeletionSection = () => {
@@ -32,7 +32,7 @@ export const AccountDeletionSection = () => {
 					<p className={cn("text-sm text-dark", "lg:text-lg")}>{t("intro")}</p>
 				</header>
 
-				<AccountDeletionBlock title={t("inApp.title")}>
+				<ContentBlock title={t("inApp.title")}>
 					<ol className="list-decimal space-y-1 ps-5">
 						{inAppSteps.map((step, index) => (
 							<li key={index}>{step}</li>
@@ -40,15 +40,15 @@ export const AccountDeletionSection = () => {
 					</ol>
 
 					{SUPPORT_EMAIL && <p>{t.rich("inApp.note", { email: SUPPORT_EMAIL, link: supportLink })}</p>}
-				</AccountDeletionBlock>
+				</ContentBlock>
 
-				<AccountDeletionBlock title={t("web.title")}>
+				<ContentBlock title={t("web.title")}>
 					<p>{t("web.description")}</p>
 
 					<AccountDeletionForm />
-				</AccountDeletionBlock>
+				</ContentBlock>
 
-				<AccountDeletionBlock title={t("deleted.title")}>
+				<ContentBlock title={t("deleted.title")}>
 					<p>{t("deleted.description")}</p>
 
 					<ul className="list-disc space-y-1 ps-5">
@@ -56,13 +56,13 @@ export const AccountDeletionSection = () => {
 							<li key={index}>{item}</li>
 						))}
 					</ul>
-				</AccountDeletionBlock>
+				</ContentBlock>
 
-				<AccountDeletionBlock title={t("timing.title")}>
+				<ContentBlock title={t("timing.title")}>
 					<p>{t("timing.description")}</p>
-				</AccountDeletionBlock>
+				</ContentBlock>
 
-				<AccountDeletionBlock title={t("kept.title")}>
+				<ContentBlock title={t("kept.title")}>
 					<p>{t("kept.description")}</p>
 
 					<ul className="list-disc space-y-1 ps-5">
@@ -70,10 +70,10 @@ export const AccountDeletionSection = () => {
 							<li key={index}>{item}</li>
 						))}
 					</ul>
-				</AccountDeletionBlock>
+				</ContentBlock>
 
 				{(SUPPORT_EMAIL || PRIVACY_POLICY_URL) && (
-					<AccountDeletionBlock title={t("contact.title")}>
+					<ContentBlock title={t("contact.title")}>
 						{SUPPORT_EMAIL && (
 							<p>{t.rich("contact.description", { email: SUPPORT_EMAIL, link: supportLink })}</p>
 						)}
@@ -90,7 +90,7 @@ export const AccountDeletionSection = () => {
 								</a>
 							</p>
 						)}
-					</AccountDeletionBlock>
+					</ContentBlock>
 				)}
 			</div>
 		</ContentWrapper>

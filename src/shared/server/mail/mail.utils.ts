@@ -1,9 +1,9 @@
 import { SUPPORT_EMAIL } from "@/shared/constants/env";
 import { createTransport } from "nodemailer";
-import { REQUIRED_SMTP_ENV_VARS, SMTP_TIMEOUT_MS } from "./config";
-import { DeletionRequestDetails, MailConfig } from "./types";
+import { REQUIRED_SMTP_ENV_VARS, SMTP_TIMEOUT_MS } from "./mail.config";
+import { MailConfig, SupportNotification } from "./mail.types";
 
-export const getMailConfig = (): MailConfig | null => {
+export const getMailConfig = (logContext: string): MailConfig | null => {
 	const missingEnvVars: string[] = REQUIRED_SMTP_ENV_VARS.filter((name) => !process.env[name]?.trim());
 	const port = Number(process.env.SMTP_PORT);
 
@@ -13,7 +13,7 @@ export const getMailConfig = (): MailConfig | null => {
 
 	if (missingEnvVars.length > 0 || !Number.isInteger(port) || port <= 0) {
 		console.error(
-			"Account deletion requests: email is not configured. Missing or invalid env vars:",
+			`${logContext}: email is not configured. Missing or invalid env vars:`,
 			missingEnvVars.length > 0 ? missingEnvVars.join(", ") : "SMTP_PORT",
 		);
 
@@ -32,7 +32,7 @@ export const getMailConfig = (): MailConfig | null => {
 	};
 };
 
-export const sendDeletionRequestNotification = async (config: MailConfig, details: DeletionRequestDetails) => {
+export const sendSupportNotification = async (config: MailConfig, notification: SupportNotification) => {
 	const transport = createTransport({
 		host: config.host,
 		port: config.port,
@@ -46,37 +46,51 @@ export const sendDeletionRequestNotification = async (config: MailConfig, detail
 		socketTimeout: SMTP_TIMEOUT_MS,
 	});
 
-	const fields = [
-		["Email", details.email],
-		["Requested at (UTC)", details.requestedAt.toISOString()],
-		["IP address", details.clientIp],
-		["User agent", details.userAgent],
-	];
-
-	const intro = "Someone asked to delete a The IK account via the delete-account page on theik.org.";
-	const outro = "Confirm the request with the account owner at this email address before deleting anything.";
-
-	const text = [intro, "", ...fields.map(([label, value]) => `${label}: ${value}`), "", outro].join("\n");
-
-	const html = [
-		`<p>${escapeHtml(intro)}</p>`,
-		"<ul>",
-		...fields.map(([label, value]) => `<li><strong>${escapeHtml(label)}:</strong> ${escapeHtml(value)}</li>`),
-		"</ul>",
-		`<p>${escapeHtml(outro)}</p>`,
-	].join("\n");
-
 	try {
 		await transport.sendMail({
 			from: { name: config.fromName, address: config.fromAddress },
 			to: config.recipient,
-			subject: `Account deletion request: ${details.email}`,
-			text,
-			html,
+			replyTo: notification.replyTo,
+			subject: notification.subject,
+			text: renderText(notification),
+			html: renderHtml(notification),
 		});
 	} finally {
 		transport.close();
 	}
+};
+
+const renderText = ({ intro, fields, message, outro }: SupportNotification) => {
+	const lines = [intro, "", ...fields.map(([label, value]) => `${label}: ${value}`)];
+
+	if (message !== undefined) {
+		lines.push("", "Message:", message);
+	}
+
+	if (outro) {
+		lines.push("", outro);
+	}
+
+	return lines.join("\n");
+};
+
+const renderHtml = ({ intro, fields, message, outro }: SupportNotification) => {
+	const parts = [
+		`<p>${escapeHtml(intro)}</p>`,
+		"<ul>",
+		...fields.map(([label, value]) => `<li><strong>${escapeHtml(label)}:</strong> ${escapeHtml(value)}</li>`),
+		"</ul>",
+	];
+
+	if (message !== undefined) {
+		parts.push("<p><strong>Message:</strong></p>", `<p style="white-space: pre-wrap">${escapeHtml(message)}</p>`);
+	}
+
+	if (outro) {
+		parts.push(`<p>${escapeHtml(outro)}</p>`);
+	}
+
+	return parts.join("\n");
 };
 
 const escapeHtml = (value: string) => {

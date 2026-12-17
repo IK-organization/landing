@@ -184,6 +184,71 @@
 				"description": "Schreib uns an <link>{email}</link>.",
 				"privacyPolicy": "Unsere Datenschutzerklärung lesen"
 			}
+		},
+		"support": {
+			"title": "The IK-Support",
+			"appInfo": "App: The IK · Entwickler: Oleksandr Poliarush",
+			"intro": "Hast du eine Frage, ist dir ein Fehler aufgefallen oder brauchst du Hilfe bei deinem Konto oder Abo? Schreib uns eine Nachricht, wir antworten per E-Mail.",
+			"contact": {
+				"title": "Kontakt",
+				"description": "Beschreibe deine Frage oder dein Problem. Wenn du einen Fehler meldest, nenne uns bitte dein Gerät, die Version des Betriebssystems und die App-Version.",
+				"directEmail": "Du kannst uns auch direkt an <link>{email}</link> schreiben.",
+				"form": {
+					"email": {
+						"label": "Deine E-Mail-Adresse",
+						"placeholder": "du@beispiel.de"
+					},
+					"topic": {
+						"label": "Thema",
+						"options": {
+							"account": "Konto und Anmeldung",
+							"subscription": "Abo und Zahlungen",
+							"bug": "Fehler melden",
+							"feedback": "Feedback und Ideen",
+							"other": "Sonstiges"
+						}
+					},
+					"message": {
+						"label": "Nachricht",
+						"placeholder": "Wie können wir dir helfen?"
+					},
+					"submit": "Nachricht senden",
+					"success": "Nachricht gesendet. Wir antworten an <strong>{email}</strong>.",
+					"errors": {
+						"invalidEmail": "Gib eine gültige E-Mail-Adresse ein.",
+						"emptyMessage": "Gib deine Nachricht ein.",
+						"generic": "Etwas ist schiefgelaufen. Bitte versuche es später erneut oder schreib uns an <link>{email}</link>.",
+						"genericWithoutContact": "Etwas ist schiefgelaufen. Bitte versuche es später erneut."
+					}
+				}
+			},
+			"faq": {
+				"title": "Häufige Fragen",
+				"cancelSubscription": {
+					"question": "Wie kann ich mein Abo kündigen oder ändern?",
+					"answer": "Abos werden über Apple oder Google abgerechnet und in deinem Store-Konto verwaltet. Öffne in der App Einstellungen → Abo verwalten und tippe auf Abo verwalten. Du kannst das auch auf dem iPhone unter Einstellungen → dein Name → Abonnements erledigen oder auf Android unter Google Play → Profilsymbol → Zahlungen & Abos → Abos. Durch das Löschen der App wird dein Abo nicht gekündigt."
+				},
+				"restorePurchases": {
+					"question": "Ich habe Premium gekauft, aber die App zeigt es nicht an",
+					"answer": "Achte darauf, dass du mit demselben The IK-Konto und derselben Apple ID bzw. demselben Google-Konto angemeldet bist, die du für den Kauf verwendet hast. Öffne dann Einstellungen → Abo verwalten und tippe auf Käufe wiederherstellen. Wenn das nicht hilft, kontaktiere uns."
+				},
+				"refund": {
+					"question": "Wie erhalte ich eine Rückerstattung?",
+					"answer": "Zahlungen werden von Apple oder Google abgewickelt, daher gelten für Rückerstattungen deren Richtlinien. Für Käufe im App Store kannst du unter <link>reportaproblem.apple.com</link> eine Rückerstattung anfordern. Für Käufe bei Google Play forderst du sie über deinen Bestellverlauf in Google Play an oder kontaktierst uns."
+				},
+				"deleteAccount": {
+					"question": "Wie lösche ich mein Konto?",
+					"answer": "Öffne in der App Einstellungen und tippe auf Konto löschen. Wenn du die App nicht nutzen kannst, beantrage die Löschung auf der <link>Seite zur Kontolöschung</link>."
+				},
+				"medicalAdvice": {
+					"question": "Kann The IK einen Arzt ersetzen?",
+					"answer": "Nein. The IK, einschließlich KI-Chat, Gesundheitsindex und Empfehlungen, bietet nur allgemeine Informationen und stellt keine medizinische Beratung, Diagnose oder Behandlung dar. Wende dich bei Fragen zu deiner Gesundheit immer an eine qualifizierte medizinische Fachkraft. Ruf im Notfall die örtliche Notrufnummer an."
+				}
+			},
+			"links": {
+				"title": "Rechtliches",
+				"privacyPolicy": "Datenschutzerklärung"
+			}
 		}
 	},
 	"layout": {
@@ -203,7 +268,11 @@
 			}
 		},
 		"footer": {
-			"copyright": "©{year} IK. Alle Rechte vorbehalten."
+			"copyright": "©{year} IK. Alle Rechte vorbehalten.",
+			"links": {
+				"support": "Support",
+				"deleteAccount": "Konto löschen"
+			}
 		}
 	},
 	"user": {
@@ -238,6 +307,10 @@
 		"deleteAccount": {
 			"title": "Lösche dein The IK-Konto",
 			"description": "So löschst du dein The IK-Konto und deine Daten: in der App oder per Anfrage im Web, was gelöscht wird, was aufbewahrt wird und wie lange."
+		},
+		"support": {
+			"title": "The IK-Support",
+			"description": "Hilfe zu The IK: Support kontaktieren, Abo verwalten oder kündigen, Käufe wiederherstellen, eine Rückerstattung anfordern oder dein Konto löschen."
 		}
 	}
 }

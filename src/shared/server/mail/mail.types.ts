@@ -9,9 +9,11 @@ export interface MailConfig {
 	recipient: string;
 }
 
-export interface DeletionRequestDetails {
-	email: string;
-	requestedAt: Date;
-	clientIp: string;
-	userAgent: string;
+export interface SupportNotification {
+	subject: string;
+	intro: string;
+	fields: [label: string, value: string][];
+	message?: string;
+	outro?: string;
+	replyTo?: string;
 }

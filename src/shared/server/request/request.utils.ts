@@ -1,18 +1,22 @@
 import { isValidEmailAddress, normalizeEmail } from "@/shared/utils/validation.utils";
-import { CLIENT_IP_HEADERS, MAX_USER_AGENT_LENGTH } from "./config";
+import { CLIENT_IP_HEADERS, MAX_USER_AGENT_LENGTH } from "./request.config";
 
-export const parseEmail = (body: unknown) => {
-	if (typeof body !== "object" || body === null) {
+export const readJsonObject = async (request: Request) => {
+	const body: unknown = await request.json().catch(() => null);
+
+	if (typeof body !== "object" || body === null || Array.isArray(body)) {
 		return null;
 	}
 
-	const { email } = body as Record<string, unknown>;
+	return body as Record<string, unknown>;
+};
 
-	if (typeof email !== "string") {
+export const parseEmail = (value: unknown) => {
+	if (typeof value !== "string") {
 		return null;
 	}
 
-	const normalizedEmail = normalizeEmail(email);
+	const normalizedEmail = normalizeEmail(value);
 
 	return isValidEmailAddress(normalizedEmail) ? normalizedEmail : null;
 };
