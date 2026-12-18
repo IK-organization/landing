@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import "@/styles/globals.css";
 import { cn } from "@/styles/classname";
+import { MetaPixel } from "@/shared/ui/meta-pixel/meta-pixel";
 
 export const generateMetadata = async (): Promise<Metadata> => {
 	const t = await getTranslations("metadata");
@@ -53,6 +54,8 @@ const RootLayout = async ({ children }: React.PropsWithChildren) => {
 		<html className={cn(inter.variable, arabic.variable)} lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
 			<body>
 				<NextIntlClientProvider>{children}</NextIntlClientProvider>
+
+				<MetaPixel />
 
 				<script
 					type="application/ld+json"
