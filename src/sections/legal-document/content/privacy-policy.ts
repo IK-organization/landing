@@ -127,7 +127,7 @@ We retain your personal information only for so long as is reasonably necessary 
 
 ## 8. Cookies and Similar Technologies
 
-The IK mobile applications do not use cookies. They store on your device the data that is strictly necessary for their operation, such as your authentication session (kept in the secure storage of your device), your language preference, and recently used entries for quicker input. This data is essential for the proper functioning of the Platform and is not used for marketing or advertising purposes.
+The IK mobile applications do not use cookies. They store on your device the data that is strictly necessary for their operation, such as your authentication session (kept in the secure storage of your device), your language preference, recently used entries for quicker input, and the reminders you create, including their text and schedule. Reminders are shown as local notifications by your device's operating system and are never sent to us or to any third party. This data is essential for the proper functioning of the Platform and is not used for marketing or advertising purposes.
 
 The mobile applications also include the PostHog software development kit, which stores on your device a randomly generated device identifier, your pseudonymous user identifier once you sign in, the feature flags that apply to you, and analytics data waiting to be sent. This software is used solely for the product analytics, error tracking, and feature flag purposes described in Section 3.3. It is an integral part of the Platform and is enabled for all users.
 
